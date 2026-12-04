@@ -1,0 +1,30 @@
+{
+  "wikibooks": {
+    "first_token": 0,
+    "end_token_exclusive": 5223481,
+    "stream_tokens": 5223481,
+    "eligible_next_token_positions": 5223480,
+    "documents": 4759
+  },
+  "wikinews": {
+    "first_token": 5223481,
+    "end_token_exclusive": 8988453,
+    "stream_tokens": 3764972,
+    "eligible_next_token_positions": 3764972,
+    "documents": 7767
+  },
+  "wikisource": {
+    "first_token": 8988453,
+    "end_token_exclusive": 9099843,
+    "stream_tokens": 111390,
+    "eligible_next_token_positions": 111390,
+    "documents": 18
+  },
+  "wikipedia": {
+    "first_token": 9099843,
+    "end_token_exclusive": 25999463,
+    "stream_tokens": 16899620,
+    "eligible_next_token_positions": 16899620,
+    "documents": 21548
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "all_file_hashes_match": true,
+  "unique_training_documents": 34092,
+  "all_train_document_boundaries_match": true,
+  "training_and_heldout_ids_disjoint": true,
+  "heldout_text_hashes_disjoint": true,
+  "source_training_tokens": {
+    "wikibooks": 5223481,
+    "wikinews": 3764972,
+    "wikisource": 111390,
+    "wikipedia": 16899620
+  },
+  "source_training_documents": {
+    "wikibooks": 4759,
+    "wikinews": 7767,
+    "wikisource": 18,
+    "wikipedia": 21548
+  },
+  "heldout": {
+    "dev": {
+      "sources": {
+        "wikibooks": 120,
+        "wikinews": 120,
+        "wikipedia": 120
+      },
+      "target_tokens": 406936
+    },
+    "test": {
+      "sources": {
+        "wikibooks": 120,
+        "wikinews": 120,
+        "wikipedia": 120
+      },
+      "target_tokens": 451392
+    },
+    "external": {
+      "sources": {
+        "wikivoyage": 300
+      },
+      "target_tokens": 466043
+    }
+  },
+  "wikipedia_fraction": 0.6499988345912696
+}

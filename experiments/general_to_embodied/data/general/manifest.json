@@ -1,0 +1,325 @@
+{
+  "target_limit": 120000001,
+  "stream_tokens": 25999463,
+  "unique_prediction_positions": 25999462,
+  "replay_prediction_positions": 0,
+  "wikipedia_fraction_prediction_positions": 0.6499988345912696,
+  "heldout_dataset_documents": {
+    "dev": 360,
+    "test": 360,
+    "external": 300
+  },
+  "tokenizer_sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "hashes": {
+    "train.u16": "74a05156a36ef6abd84799a116b6b4ce79b1df972b737b4028c1576d606d52b6",
+    "train_documents.jsonl": "25c74f72a422ae36b6d645c08650a6b3658cd20c0195cca6c85f03a66a108b06",
+    "dev.jsonl": "69b9f4ed9b8340624cf0114d576ba59844ed5207e503956d7660e6e9710b1bed",
+    "test.jsonl": "e436a4e5329e5d4fdcdfda798a8b564f6614676fd8c9a4f9f91af4dfb6bc6c61",
+    "external.jsonl": "c3f5ae872a3c97fa91b7c18b5270dba1df3af91568eb7888290cacff94c310d8"
+  },
+  "source_stats": {
+    "wikivoyage": {
+      "external_documents": 300,
+      "external_characters": 601353,
+      "external_outside_fixed_evaluation_sample": 2909
+    },
+    "wikisource": {
+      "train_documents": 18,
+      "train_characters": 115432
+    },
+    "wikibooks": {
+      "train_documents": 4759,
+      "train_characters": 6787617,
+      "dev_documents": 120,
+      "dev_characters": 143512,
+      "test_documents": 120,
+      "test_characters": 127185,
+      "near_document": 57,
+      "exact_document": 27,
+      "near_document_or_short_after_sentence_dedup": 60,
+      "test_outside_fixed_evaluation_sample": 177,
+      "dev_outside_fixed_evaluation_sample": 147
+    },
+    "wikinews": {
+      "train_documents": 7767,
+      "train_characters": 5008577,
+      "dev_documents": 120,
+      "dev_characters": 60005,
+      "test_documents": 120,
+      "test_characters": 56864,
+      "near_document_or_short_after_sentence_dedup": 4,
+      "test_outside_fixed_evaluation_sample": 389,
+      "dev_outside_fixed_evaluation_sample": 438,
+      "near_document": 31,
+      "exact_document": 3
+    },
+    "wikipedia": {
+      "train_documents": 163723,
+      "train_characters": 113678478,
+      "test_documents": 120,
+      "test_characters": 398810,
+      "dev_documents": 120,
+      "dev_characters": 342664,
+      "near_document": 1199,
+      "dev_outside_fixed_evaluation_sample": 11269,
+      "near_document_or_short_after_sentence_dedup": 1196,
+      "test_outside_fixed_evaluation_sample": 11115,
+      "exact_document": 23
+    }
+  },
+  "available_training_after_cleaning": {
+    "wikibooks": {
+      "encoded_tokens": 5223481,
+      "encoded_documents": 4759
+    },
+    "wikinews": {
+      "encoded_tokens": 3764972,
+      "encoded_documents": 7767
+    },
+    "wikisource": {
+      "encoded_tokens": 111390,
+      "encoded_documents": 18
+    },
+    "wikipedia": {
+      "encoded_tokens": 78001711,
+      "encoded_documents": 130373
+    }
+  },
+  "training_source_ranges": {
+    "wikibooks": {
+      "first_token": 0,
+      "end_token_exclusive": 5223481,
+      "stream_tokens": 5223481,
+      "eligible_next_token_positions": 5223480,
+      "documents": 4759
+    },
+    "wikinews": {
+      "first_token": 5223481,
+      "end_token_exclusive": 8988453,
+      "stream_tokens": 3764972,
+      "eligible_next_token_positions": 3764972,
+      "documents": 7767
+    },
+    "wikisource": {
+      "first_token": 8988453,
+      "end_token_exclusive": 9099843,
+      "stream_tokens": 111390,
+      "eligible_next_token_positions": 111390,
+      "documents": 18
+    },
+    "wikipedia": {
+      "first_token": 9099843,
+      "end_token_exclusive": 25999463,
+      "stream_tokens": 16899620,
+      "eligible_next_token_positions": 16899620,
+      "documents": 21548
+    }
+  },
+  "sources": {
+    "wikivoyage": {
+      "genre": "travel guide",
+      "license": "CC BY-SA 4.0 subject to Wikivoyage exceptions",
+      "license_url": "https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft",
+      "revision": "20261101",
+      "provenance": [
+        {
+          "file": "zhwikivoyage-20261101-pages-articles.xml.bz2",
+          "sha256": "5d6e604f8f8f6e571be38b67c8572660e48f3056f0a75721dffbd7f05292cfa1",
+          "sha1": "f8e4b3c9f88b74aeffb5427d97b9d2712f0761a4",
+          "bytes": 14449233,
+          "url": "https://dumps.wikimedia.org/zhwikivoyage/20261101/zhwikivoyage-20261101-pages-articles.xml.bz2",
+          "checksums": "https://dumps.wikimedia.org/zhwikivoyage/20261101/zhwikivoyage-20261101-sha1sums.txt"
+        }
+      ],
+      "scan": {
+        "xml_pages": 16129,
+        "clean_ns0_pages": 3209
+      },
+      "clean_before_dedup": 3209,
+      "clean_chars_before_dedup": 3762465,
+      "wikipedia_cap_chars_per_shard": null
+    },
+    "wikisource": {
+      "genre": "premodern literature and history",
+      "license": "Public-domain historical original; Wikimedia editorial contribution CC BY-SA 4.0/GFDL",
+      "license_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息/全文",
+      "revision": "per-page pinned revision",
+      "provenance": [
+        {
+          "endpoint": "https://zh.wikisource.org/w/api.php",
+          "policy": "https://zh.wikisource.org/wiki/Wikisource:版权信息/全文",
+          "revisions_acquired": 18,
+          "complete": false,
+          "actual_works": [
+            "紅樓夢"
+          ],
+          "requested_works": [
+            {
+              "title": "紅樓夢",
+              "author": "前八十回署曹雪芹",
+              "publication": "1791年程甲本首次印行，取前八十回",
+              "split": "train"
+            },
+            {
+              "title": "三國演義",
+              "author": "羅貫中",
+              "publication": "1522年已見嘉靖刊本",
+              "split": "train"
+            },
+            {
+              "title": "西遊記",
+              "author": "吳承恩",
+              "publication": "1592年世德堂刊本",
+              "split": "train"
+            },
+            {
+              "title": "資治通鑑",
+              "author": "司馬光",
+              "publication": "1084年成書",
+              "split": "train"
+            },
+            {
+              "title": "史記",
+              "author": "司馬遷",
+              "publication": "西漢古籍",
+              "split": "train"
+            },
+            {
+              "title": "古文觀止",
+              "author": "吳楚材、吳調侯編",
+              "publication": "1695年刊行",
+              "split": "dev"
+            },
+            {
+              "title": "論語",
+              "author": "孔子弟子及再傳弟子編",
+              "publication": "先秦古籍",
+              "split": "test"
+            }
+          ],
+          "excluded": "The public revision endpoint returned HTTP 429 after the first successful batch. The frozen input preserves the verified, completed batch. Other chapters and the 10 GiB mixed-rights dump stay unused.",
+          "raw_sha256": "df5b8895cfdb8ae78ef9c8d0c7bd96824bb5f93860eb9cae37a3c1ee0efc977d"
+        }
+      ],
+      "scan": {
+        "revisions_seen": 18,
+        "revisions_clean": 18
+      },
+      "clean_before_dedup": 18,
+      "clean_chars_before_dedup": 115432,
+      "wikipedia_cap_chars_per_shard": null
+    },
+    "wikibooks": {
+      "genre": "textbook",
+      "license": "CC BY-SA 4.0 / GFDL subject to Wikibooks exceptions",
+      "license_url": "https://en.wikibooks.org/wiki/Wikibooks:Copyrights",
+      "revision": "20261101",
+      "provenance": [
+        {
+          "file": "zhwikibooks-20261101-pages-articles.xml.bz2",
+          "sha256": "1db3e7ab78deff32f2f5061889febd05acb0c062799201d016de0e47013964ed",
+          "sha1": "905823ff0d8963bf676409008238e3ab46c3fa42",
+          "bytes": 20019071,
+          "url": "https://dumps.wikimedia.org/zhwikibooks/20261101/zhwikibooks-20261101-pages-articles.xml.bz2",
+          "checksums": "https://dumps.wikimedia.org/zhwikibooks/20261101/zhwikibooks-20261101-sha1sums.txt"
+        }
+      ],
+      "scan": {
+        "xml_pages": 14277,
+        "clean_ns0_pages": 5467
+      },
+      "clean_before_dedup": 5467,
+      "clean_chars_before_dedup": 7640618,
+      "wikipedia_cap_chars_per_shard": null
+    },
+    "wikinews": {
+      "genre": "news",
+      "license": "CC BY 4.0 (Chinese Wikinews, prior CC BY 2.5)",
+      "license_url": "https://zh.wikinews.org/wiki/Wikinews:版权信息",
+      "revision": "20261101",
+      "provenance": [
+        {
+          "file": "zhwikinews-20261101-pages-articles.xml.bz2",
+          "sha256": "fbe8b706c9859f42b434400e3aa8a34a748fea64639b4636609399ddf97b969b",
+          "sha1": "f37cbb301e6bb965f8dd70eb3afdd628c370deab",
+          "bytes": 33815460,
+          "url": "https://dumps.wikimedia.org/zhwikinews/20261101/zhwikinews-20261101-pages-articles.xml.bz2",
+          "checksums": "https://dumps.wikimedia.org/zhwikinews/20261101/zhwikinews-20261101-sha1sums.txt"
+        }
+      ],
+      "scan": {
+        "xml_pages": 42259,
+        "clean_ns0_pages": 8872
+      },
+      "clean_before_dedup": 8872,
+      "clean_chars_before_dedup": 5990309,
+      "wikipedia_cap_chars_per_shard": null
+    },
+    "wikipedia": {
+      "genre": "encyclopedia",
+      "license": "CC BY-SA 3.0 / GFDL per 20231101 dataset card",
+      "license_url": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/README.md",
+      "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+      "provenance": [
+        {
+          "file": "train-00000-of-00006.parquet",
+          "sha256": "853ddf4a138c792ad7386d6de831788f96326c03e1e3349f7a315498392e8b56",
+          "bytes": 587109027,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00000-of-00006.parquet"
+        },
+        {
+          "file": "train-00001-of-00006.parquet",
+          "sha256": "038b08e5aae38b5a1671794cee3fa0d4952c0d00fa0890a903d2de3f3fe5f703",
+          "bytes": 263629009,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00001-of-00006.parquet"
+        },
+        {
+          "file": "train-00002-of-00006.parquet",
+          "sha256": "ec8f6c0dd1418b8fcd454278fb4f2bc7cd0ce8312f29c80b672533942601338f",
+          "bytes": 126796358,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00002-of-00006.parquet"
+        },
+        {
+          "file": "train-00003-of-00006.parquet",
+          "sha256": "4884e4933fa91f46dc9bf711db8be07f368da59b8cfc2e00e895a65a3284cbb1",
+          "bytes": 262039932,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00003-of-00006.parquet"
+        },
+        {
+          "file": "train-00004-of-00006.parquet",
+          "sha256": "415a5cd235a359a009c6bd6d488c3d9ee81ed3220b9f33fd04214558bc5150cd",
+          "bytes": 256719920,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00004-of-00006.parquet"
+        },
+        {
+          "file": "train-00005-of-00006.parquet",
+          "sha256": "803ae27118b1daf9be4403b57b679b8ce065fbffdfdea0c33c517255c17478df",
+          "bytes": 224856014,
+          "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00005-of-00006.parquet"
+        }
+      ],
+      "scan": {
+        "seen:train-00000-of-00006.parquet": 11059,
+        "accepted:train-00000-of-00006.parquet": 9579,
+        "seen:train-00001-of-00006.parquet": 42986,
+        "accepted:train-00001-of-00006.parquet": 29751,
+        "seen:train-00002-of-00006.parquet": 104369,
+        "accepted:train-00002-of-00006.parquet": 53294,
+        "seen:train-00003-of-00006.parquet": 48074,
+        "accepted:train-00003-of-00006.parquet": 32652,
+        "seen:train-00004-of-00006.parquet": 41586,
+        "accepted:train-00004-of-00006.parquet": 31459,
+        "seen:train-00005-of-00006.parquet": 49372,
+        "accepted:train-00005-of-00006.parquet": 32030
+      },
+      "clean_before_dedup": 188765,
+      "clean_chars_before_dedup": 132010846,
+      "wikipedia_cap_chars_per_shard": 22000000
+    }
+  },
+  "train_text_redistribution": "Retain per-document attribution and honor its own terms; package excludes upstream texts where unnecessary.",
+  "format": "little endian uint16. Source segments and document BOS/EOS are recorded; training sampler may permute windows.",
+  "measured_capped_target_shortfall": 94000538,
+  "policy": "Only text in namespace 0 and pinned snapshots is used. Source and page-level attribution\nare retained. Broad general sources can mention technical topics outside the title filter.\nA fresh source-level holdout evaluates travel writing, not training on another wiki mirror.\nParagraph and sentence exact deduplication plus anchored document containment filters reduce\nleakage. Candidate anchors do not guarantee detection of translation, paraphrase, or every near duplicate.",
+  "wikimedia_terms": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+}

@@ -1,0 +1,60 @@
+{
+  "api": "https://zh.wikisource.org/w/api.php",
+  "policy": "https://zh.wikisource.org/wiki/Wikisource:版权信息/全文",
+  "immutable_core_hashes": {
+    "manifest.json": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+    "train.u16": "74a05156a36ef6abd84799a116b6b4ce79b1df972b737b4028c1576d606d52b6",
+    "dev.jsonl": "69b9f4ed9b8340624cf0114d576ba59844ed5207e503956d7660e6e9710b1bed",
+    "test.jsonl": "e436a4e5329e5d4fdcdfda798a8b564f6614676fd8c9a4f9f91af4dfb6bc6c61",
+    "tokenizer.json": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+    "external.jsonl": "c3f5ae872a3c97fa91b7c18b5270dba1df3af91568eb7888290cacff94c310d8"
+  },
+  "source_raw_sha256": "909edaf48acbf208c2677f75e153ab7172367b85ed474d9168b73aa8417d3b59",
+  "cross_checked_docs": 177287,
+  "removed": {},
+  "partitions": {
+    "dev": {
+      "n": 12,
+      "works": [
+        "古文觀止"
+      ],
+      "sha256": "b34ad6c3efb4f9b6e42ddf726d57725dab5d15f54bdb8d4885160d3cae0ac29a",
+      "revision_ids": [
+        2373867,
+        1997797,
+        8733746,
+        2376552,
+        2531758,
+        5978490,
+        5978452,
+        2085401,
+        2520741,
+        7119469,
+        6936099,
+        5978504
+      ]
+    },
+    "test": {
+      "n": 12,
+      "works": [
+        "論語"
+      ],
+      "sha256": "689ecff91716b0b1e4e4ef8e3954d4072111cf34e695be750b69c54397e560b4",
+      "revision_ids": [
+        12807585,
+        2200702,
+        973596,
+        11118097,
+        2018157,
+        11118105,
+        11118102,
+        12969978,
+        11118099,
+        1311661,
+        1075051,
+        2175814
+      ]
+    }
+  },
+  "cross_check": "All curated training candidates and frozen dev/test/external: exact full and >=80% anchored long-sentence containment; remove shared long sentences."
+}
