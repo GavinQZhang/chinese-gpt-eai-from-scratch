@@ -1,0 +1,29 @@
+{
+  "kind": "train-only byte-level BPE",
+  "vocab": 8192,
+  "special_tokens": {
+    "[PAD]": 0,
+    "[BOS]": 1,
+    "[EOS]": 2,
+    "[UNK]": 3
+  },
+  "document_counts": {
+    "wikipedia": 4472,
+    "wikibooks": 2693,
+    "wikinews": 5744,
+    "wikisource": 18
+  },
+  "character_counts": {
+    "wikipedia": 7001528,
+    "wikibooks": 3000196,
+    "wikinews": 3000130,
+    "wikisource": 115432
+  },
+  "validation_hashes": {
+    "dev": "69b9f4ed9b8340624cf0114d576ba59844ed5207e503956d7660e6e9710b1bed",
+    "test": "e436a4e5329e5d4fdcdfda798a8b564f6614676fd8c9a4f9f91af4dfb6bc6c61",
+    "external": "c3f5ae872a3c97fa91b7c18b5270dba1df3af91568eb7888290cacff94c310d8"
+  },
+  "sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "roundtrip": "模型以冻结词表处理 ROS 2、PID、逆运动学、Jacobian，α² 和繁體中文。\n"
+}
