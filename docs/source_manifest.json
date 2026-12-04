@@ -1,0 +1,743 @@
+[
+  {
+    "path": "model/gpt.py",
+    "sha256": "231de0377466429b3c974bca2e17da567928c0da949542805cb1812b9c67fde8",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "model/transformer.py",
+    "sha256": "7bb86624ebb5d81aa0fa99fc50ca5aab89c6dca1f948601081d37e10970ab9e0",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "tests/test_model.py",
+    "sha256": "0a0a428507bdc774ebaa04faf3f78e143e4434158da2a3f9df33968a045e3d72",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "data/tokenizer/bpe.json",
+    "sha256": "f61b6c7479190b556b14c25a165de9b3d0188036b71c2e7b925cbd92c95b4347",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "data/manifests/wiki_files.json",
+    "sha256": "d41718bd0675ab5b3ec3a7e4b035c5b4900566b06d4c5e10748e8664d38a4689",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/common.py",
+    "sha256": "6989f2397bfe6844a249dd1e6d42b55b0ce3a02d921ed487aa28b8288a2d9bbe",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/train_chain.py",
+    "kind": "adapted: historical checkpoint comparison is optional",
+    "original_sha256": "c1ce578c2d90741286dedf2b2ac5e4892386c9ac154bd985bf49a5e859abc000",
+    "sha256": "8c8a54466ff25ff5789d329013ef79118f15cf60ae73fbba64267fe998349e41"
+  },
+  {
+    "path": "experiments/general_to_embodied/runtime.py",
+    "sha256": "0fdbfd407fb35544e7863737107ebc5ea59925003fd6f1db259ea0ed702eb362",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/ask.py",
+    "sha256": "f97b6e02570b6cffbf039c52dc0128437c25b3dff73252f230c87e07b640188c",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/assess.py",
+    "sha256": "627bdcaa431aa3fda1714227ef5f1f9750a452932fb5462c1b05fb50117f5d54",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/lm_eval.py",
+    "sha256": "2778e5a26de644462ea7b2c71368bbc8d44c65377bfc214b52672fb820eacc13",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/build_qa.py",
+    "sha256": "ef3ba0d9c3a1a79b419ef200178257673410bb5808671ac5b08f9e4f8bd651ca",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/ai_qa.py",
+    "sha256": "c423e7bc1775e0e1bf2c2e89952216534aa07602bc8b2a0d37d856c47540b6f8",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/embodied_qa.py",
+    "sha256": "5f13dce463e6e8c094bc86f5f9692a318d6f52700bce34e7ff94ace197ce3c0f",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/prepare_general.py",
+    "sha256": "b462eadb607918ec6509c4e9705d0a0bc95bc50c92bd587f480ef9cfd6974bac",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/prepare_domain.py",
+    "sha256": "72510123b4dfbada9369644e3164c741469e9cb08112674eed1270d801dc7291",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/general_sources.py",
+    "sha256": "89ce20c0f582ffd8a6e545bac002630aba18707f5db63d4d1ec6bf4b686a1bc4",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/general_sources_holdout.py",
+    "sha256": "3a7e15a006b33087a7632c7ec3c5d4651ba15fa75116867422440fe316f9abb1",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/verify_general.py",
+    "sha256": "572a661b6ac257fe42e353447b0f68d6b7b071871b0859bc2130f006d7741163",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/verify_run.py",
+    "sha256": "0335b74ea84b7967085c6ddba14765db2a4bbe90ac53377335486f7fd5f06244",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/matched_qa.py",
+    "sha256": "e3b92ada7c303c4a3a57f0d686dd84632bb4f9c4bf1167fcdcdc626f5e5c083c",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/export_run.py",
+    "sha256": "0e9a89cf2adec67bf736faf02b349e6cb01746750e140a1999aa770f4c07e381",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/recovery/prepare_extension.py",
+    "sha256": "ed6bded243b3536971395d9f130b424194fd447220eaca099c9b38d25f08fdeb",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/recovery/verify_extension.py",
+    "sha256": "562460681615824276e9b8df64dd841e33306974f966f7e11eee46b12ca5d601",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/tokenizer.json",
+    "sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/tokenizer_manifest.json",
+    "sha256": "edccde928886c46dfeedd7dd8dee29ae1c64824afa0fa66508a01b788d26a391",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/general/manifest.json",
+    "sha256": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/general/train_sources.json",
+    "sha256": "db099e2f4c68da57c3debdde0f10d364f8b494067958c4c9f29a3fda6c404386",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/general/verification.json",
+    "sha256": "334b4d4cfd425d0bcdcbaa928eb8b0bf71f220ff60e6cc07c11193c6ed033756",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/general/wikisource_holdout_manifest.json",
+    "sha256": "4dfdd776f5f5247138691a687e934bc0c0b2b4007ed3ea78e29d793adbb039d0",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/manifest.json",
+    "sha256": "7dac3e1995c5ddaf5951f261403414858ca86bc1830fa14e4dc193df0b5edbaf",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/SOURCES.md",
+    "sha256": "8a6fe6e35d826f2cbda2639d5733272602ab89ec7605c63b6ff2a17b803a5aab",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/recovery_extension/manifest.json",
+    "sha256": "0427f70d68bdf3afe854484ab5707dba300b161bf73fdca268b70a84e7db226a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/d2l.LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/docs.nav2.org.LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/every-embodied.LICENSE",
+    "sha256": "ba913ae9bc9e22a1ebaad42c06bbb2ec536254c5ffd91b3e9f2954940d4284d6",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/hf_course.LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/isaaclab.LICENSE",
+    "sha256": "932e8d7120d38062d68754314b8be64380bc8236eb012626f9c6c1353d6dc9df",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/lerobot.LICENSE",
+    "sha256": "9e108af26a7ae92a6d2cb0273856a4a0a84da8819c2cffee8b2657cc4f905718",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/mmdetection.LICENSE",
+    "sha256": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/mmengine.LICENSE",
+    "sha256": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/moveit.LICENSE.txt",
+    "sha256": "fc64969d5899b2a89b72a8db8b0e99ad82f456540e133c30e30395013f89a443",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/paddle.LICENSE",
+    "sha256": "ff6311c56c1b22c9209c96cc8afc16da91c24ee55a15e14ebc46fe1960dbd856",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/paddlenlp.LICENSE",
+    "sha256": "02fc5269d3a15ee057dab70a9040576f5d7b8f1b1ea31a7768a5b9d54834c139",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/ros2.LICENSE",
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/domain/source_notices/self_llm.LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/boundary.jsonl",
+    "sha256": "fb2333ff6610a040b3d83843ee245b53d6c1ecd6f77b5304d77477d9c4fff94f",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/dev.jsonl",
+    "sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/hard.jsonl",
+    "sha256": "2e608a098db70c35708be061c4f9cc3471b6d3e69e42cef8186c9a33c8b411f3",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/manifest.json",
+    "sha256": "dcd32d3550ec660d76d8c4cbac9fdc11efe4a83c4165ef9f1710879c96bc40aa",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/test.jsonl",
+    "sha256": "61cdc385bc7bad8aa8e2830b6e833adfc9dd88826a529f7e57f33d24d8f7c18e",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/general_to_embodied/data/qa/train.jsonl",
+    "sha256": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/shared.py",
+    "sha256": "29602dcb1385ff32a1b4c038a91c29f91b1a7447b29d07b9bf3582d02dbf55de",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/prepare.py",
+    "sha256": "3b67935bf2a7ea26ab9d7bbbf4cf435b466aa3f1ebe5e5c2350825abc1e84e46",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/cases.py",
+    "sha256": "ffd9b173a2dae1ff59cb78f847b98de02eab041fcd8c2d1ac8f21b020c07bcc7",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/build_exam.py",
+    "sha256": "ec41ce0ccc8abe0a3d96dae77fc8b52c82f442e9296bb224d6c1c3632f3bb1c8",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/freeze.py",
+    "sha256": "d15ea23bab3928134bbecc02fdd627e8f19a36e695284a5cb4e7d2660e144a30",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/train.py",
+    "sha256": "7e387853013eadf7b8394c6a7e310fabc14dfcb824d3d802bdd32e670d4ee2f4",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/infer.py",
+    "sha256": "30dab480cd5d122841bc796f9a2319121f3d00380541b1384eef1e73f788de67",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/evaluate.py",
+    "sha256": "90c8bdf1abafcadbe3cf0948da6ea660bbcebb83a36299d70cc8e940e8aa2848",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/verify.py",
+    "sha256": "183bba8ba77d819b3f019b1ea493d93c82d2d83dd2416980df53f6837b1479e4",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/review_packets.py",
+    "sha256": "405751062cd807ecbe88b9eb4f3509211113dbd3a60f6f6a3b2464eab5867847",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/record_review.py",
+    "sha256": "182bcc4abece3a1f8bafa1b9f2b3c35bfe33e3165b32003b9aa84cad616353e2",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/review_page.py",
+    "sha256": "dfb2c1d523559fea19c7786fe87353098f477b3ae25e8188ecd71413f267f86a",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/review_calibration.py",
+    "sha256": "09d2a5635e2ee91c36c93f0b2513317206cce028b5f499b238af8b40017cbecb",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/analyze.py",
+    "sha256": "405fc192b3105a4945b726a76c4e6062729127dd530eb3b21aa963bd91073c96",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/details.py",
+    "sha256": "568859137531c5aa034a54e7e1169ddb62b0b43692c47e27030851cdbafebf04",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/figures.py",
+    "sha256": "754f764b587c9a3cfb4e41653f0a3f94afdb9c869a30ff2e17b914ff2ca021ad",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/final_checks.py",
+    "sha256": "31fa4b9523f1e663f9d3fc3ce2365be5d3f14e835ade1ae48cfd024e2f3ab1ff",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/runtime_check.py",
+    "sha256": "29db1529dbee4ce08a4456e3be156e9130ec466fbbd30f03dbd23d9a5bb6d194",
+    "kind": "original experiment source"
+  },
+  {
+    "path": "experiments/scale_attribution/protocol.json",
+    "sha256": "679422b08d170f243b701a63b71363bc86aaa86a3115f3d93e9536215fe468f3",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/dapt_17.npy",
+    "sha256": "2bea2bdf55b81b0d699917173d80ec2284785a803bf6d3c9271dee3b0f8d17ee",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/dapt_43.npy",
+    "sha256": "b2f96d9c36f6ffd9de8bf5e71b8321e0fdce22783909ff2cf045390640f1f1bf",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/dapt_97.npy",
+    "sha256": "3e885d002326f926f14cdf8278e11553c1ca69b7003fa81ef0cc1487b3d75a53",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/general_17.npy",
+    "sha256": "ba158bbe5dde76e338611ec101888888c48e8688f3039ffae18ab703a62461df",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/general_43.npy",
+    "sha256": "011ab8010023706092c5b410ddf3ad26a841a9b3317d7fdcd233790a67e33007",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/general_97.npy",
+    "sha256": "c27f1b39c3d3f3a57f47dc5577ab502c3216f448b8cecb479e96ccfebb2d504f",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/general_pool.npy",
+    "sha256": "ffb8f29ebdaeb5b543f8507b6173fb202d192e70b6ef38a37ee2fcde33250407",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/lm_dev.json",
+    "sha256": "7f842b37666014421ace356e4836d41de0b5fb6957df70da08c0465d547ba3d6",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/lm_test.json",
+    "sha256": "f734d513f48614f3d16f816218dfb9b330a495afe2b55b3fc8d35c894323ae06",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/sft_17.npy",
+    "sha256": "553ccfa0e00b636463eb6e1454d8ea10293f055b951d189c8343241542e44827",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/sft_43.npy",
+    "sha256": "927f29c36c59d9fba1e5ecd428dfe8b5de8b2a7926401ae280c2e5c7de8ebd61",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/sft_97.npy",
+    "sha256": "4b0231234e0bb1acce46dfa933eb2481efa54ecb109d4d6166e38723e9d91a05",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/frozen/training_manifest.json",
+    "sha256": "d6a91eb9e815c96ed3939d7d60b6769c95b5c902d4da271c1ce2ffc66c53f0ec",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/research/questions.jsonl",
+    "sha256": "69789f760cdae16b4e5d699b927e6fdfdc7fb3cf2188446acb54ac00ab1a043d",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/research/sources.json",
+    "sha256": "6d3824440a5a2435e0937976e18c7afce5ac44de9e4b2b1bff1a30fccffe0511",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/research/SCORING.md",
+    "sha256": "9fd1f33f12f2b5872aba515833aa711b811adbd0139f544423348c30b26ea549",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/research/overlap.json",
+    "sha256": "bd4ddad1d1adc4d811ab8b9c736b2eb406eb70565778ffe265e0e06c4d30f047",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/research/calibration.jsonl",
+    "sha256": "2b52b219f1d75938e1851ed8a9e9c60df808692723bb035dbf54613c11716469",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/review/units.jsonl",
+    "sha256": "0eba8e8bda0678d50b104fab424496eaa694add54301026885c4de1e76d11856",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/review/key.json",
+    "sha256": "37106a93eb6223783efef1fea543bc9deed123502277a8ad89f9bb0909f431bb",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/review/ai_ratings.jsonl",
+    "sha256": "1ade4bf419e278b13889c1bdf73626508df945fcf6a26f88ec83c91764ebe6fa",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/scale_attribution/review/packet_manifest.json",
+    "sha256": "c671e34d06d8384a52ad3516eb5a8c1d9efde4a776637c8937d7459c13c0ce2a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/base_evaluation.json",
+    "sha256": "42a5c05c980768325a2de4cb3d47928542ab7199caa08491c9fe3c1958b47fa1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/dapt_evaluation.json",
+    "sha256": "3635911448de7c9fb9186f1e18aa207728a59e7bb09ff1df5fbc30a4f4f13c0b",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/qa_evaluation.json",
+    "sha256": "9306376a6b855a655fd09b3646879f3cc76b2659a965a4c7dc60323584de9b51",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/qa_matched_final.json",
+    "sha256": "0008d8d9b4971be5491608131ca4613458cd67ecbd7b2fc836ef3e4ae75634a5",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/semantic_review.jsonl",
+    "sha256": "0456d83aa75628120477bceff9131dd1ef02b752e3cbf0bed50757503ba84e7e",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/semantic_summary.json",
+    "sha256": "ccaf27d814c449e5c7b45f7a2ca3e54a269d75993bd573abdf5561b57583b3d9",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/chain_verification.json",
+    "sha256": "331175c344e5ccbabfe9a40ef093136d195253c22c88b5fc3dd4042b244530ef",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/extension_lm.json",
+    "sha256": "a4bb8584f49a6e0f9ad81f521d372f9a2ba464acf87f976d137c8a60653613e1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/sft_from_dapt/boundary.jsonl",
+    "sha256": "9181743306c383a5badf34291667371250a193e043ffd8cd1c253dd34834d953",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/sft_from_dapt/hard.jsonl",
+    "sha256": "d494233215ca6cc17ca13ffeaa2e82b1cba53f438e66fe7445d78e073a8d7125",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/sft_from_dapt/test.jsonl",
+    "sha256": "140e32f00311fc5f115321bd6e0327f281487e4a9a53787859ae898210affdc9",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/recovery_base_extension/config.json",
+    "sha256": "90d8b5ddf09a1a8f1ec6858c60d5699a700d84290509a99d75fefe8a879fc12c",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/recovery_base_extension/summary.json",
+    "sha256": "5ca00a7a57c8cf2ffda5de40d1144e601e50d59dd6d49fcecc34c93598c71e04",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/recovery_base_extension/steps.jsonl",
+    "sha256": "d04aeb8a16338e130a68211d0118f3ca0fc38d799c06320f2c32101397ae4f38",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/metrics.json",
+    "sha256": "341d7c48f40f7ec9df6b932c54720c66fbe8fc626fa0e69eec60a9f29ca8ab4a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/comparisons.json",
+    "sha256": "2b5e8aa7eff3c84a66b405e9b0e464a98b09ae7b8944a434296fb22179106d08",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/condition_summary.json",
+    "sha256": "488ad56428b283714f746e77d3548c54102e2010dd307d2867bed08599f1ef15",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/costs.json",
+    "sha256": "a3ab9cad30648f3bcb9e622899c7e3db41e604002675e514d866e2fd3651d659",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/paired_breakdown.json",
+    "sha256": "0823abbdb833fcd532c9ff46551263acf11b1075135bec021a16d56c4ecd8ae0",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/paired_items.jsonl",
+    "sha256": "4bc96242d21ae19506a297491304da0e29d252025b35b02ec47f89f62c201b0f",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/resource_totals.json",
+    "sha256": "78841bf057e7f1e01e9da227251da72c8123a0c886df218f48ecda7bfc910274",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/chain_audit.json",
+    "sha256": "351541ce0ef045471b6ab37d88017703107848dac4d1d2e3e1bacd5c56181d1a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/checkpoints.json",
+    "sha256": "ca813df6f9d72c157c08a9189d61f8d6b8e7ea89455d7cb3d3a0bdd48ede5261",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/final_consistency.json",
+    "sha256": "83898d3a9fc33ccbc972258f1e7cbf7689f4a5d26e8d2b987d22b0835954025c",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_25M_seed17/answers.jsonl",
+    "sha256": "221c367360e94a74a65c7aedd97a12b3f501a34b385a947e3f1218ecf0677be2",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_25M_seed43/answers.jsonl",
+    "sha256": "d6f0366ea7960f4fa92d7af19b6092b6e274a715571c0afa8dbecad985d17f2c",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_25M_seed97/answers.jsonl",
+    "sha256": "3a4937ee797285b09e0e6d699b4f5501f7db82b2509c6bbb80d8366aa556bd0d",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_50M_seed17/answers.jsonl",
+    "sha256": "1c223390ed11eba0db9d6ed73231d6a407905e90281619257be8d25bd08f7537",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_50M_seed43/answers.jsonl",
+    "sha256": "f61d16c4c514bc595ac05190db1e86e3fd61a331e7a997eb878664f189fe6438",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/L_50M_seed97/answers.jsonl",
+    "sha256": "3d34d9bf5eddff61e5b4d886c016ed6ac9e9e668b4006e89a4d9bf85784f51ad",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_25M_seed17/answers.jsonl",
+    "sha256": "5eb6d629085d3dada3d4825c6d28d817f9d284760f2351e38a7a79e8e147994b",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_25M_seed43/answers.jsonl",
+    "sha256": "b17debb30ac979a35f59b8142dc05ab8815010fef620fe1dad7ff04357de37e3",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_25M_seed97/answers.jsonl",
+    "sha256": "d4dce542f5c86d26d9f8d22e2490ab77c9c9f181d3a763cb644481b74d3cec1f",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_50M_seed17/answers.jsonl",
+    "sha256": "46ee67872ede6c05a986916cc25ed41b210b5939e6e828feaed54eabb55585cb",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_50M_seed43/answers.jsonl",
+    "sha256": "d41df2532cbe8b11895646f96e4807e7e817b5e3d14ed1de765064f0164502b0",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/scale/runs/S_50M_seed97/answers.jsonl",
+    "sha256": "2f8282b86ff46ea3460ecb1e21f57870b9f09c76a6a0e909d5080ec5165456fe",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "docs/figures/04_规模实验预训练损失.png",
+    "sha256": "219247eb65bc0074802b688db491ae99a6a1a1accd3892a88d4aa4e9843941fb",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "docs/figures/05_规模实验问答正确率.png",
+    "sha256": "0a76bca0185a77951514d519230a1e14f1132c719e818f4aaf9159136d778c8a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "docs/figures/06_配对差值区间.png",
+    "sha256": "07c652b73ce40f1e19b8d8952f4c5e8a4591ec6e4a113fbe42f21c7a4f984aba",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "docs/figures/09_主线累计预训练BPB.png",
+    "sha256": "a9dcf48c8092b4792c176666eccb9d844fffa6f7e2e0583cd9a67821b77fd8e7",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/base/config.json",
+    "sha256": "5a91a5beaf9dfedfe90c91c03a90adedf38fb07504821ab9c21fe06c074fec40",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/base/summary.json",
+    "sha256": "bda025d28283a8fb4bf52432760f7bc4317eecb294f0aa0f0439fe8ccdeff835",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/base/steps.jsonl",
+    "sha256": "a8c7a1b0c592210dedc8a6486486f36ef0a42dc01616c0b6ce798613a1dc5aed",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/general_continuation/config.json",
+    "sha256": "075bac4b06697017d165ca755565a9be88861663ec852cc12e6de9fe6c551fa6",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/general_continuation/summary.json",
+    "sha256": "b16e3a77774c0cb2a5412dfc3150b1018e0cb2007c219336817459d839730b9a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/general_continuation/steps.jsonl",
+    "sha256": "d5820b1f6bd6df6715a3d0290c6b32f22a5188397c9b47481ae3b7922a100e07",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/dapt_40_40_20/config.json",
+    "sha256": "0ca67031812334747cf102be1747f9dce820bfdd5b82f76459499e1ffb0d8e69",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/dapt_40_40_20/summary.json",
+    "sha256": "b62f3eb139bfdf401c739d84cf2c162742a6d56447fc7093f4020d84ed9da469",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/dapt_40_40_20/steps.jsonl",
+    "sha256": "a36a454a1fdcc54add5711177c88c7e309a711a081ecf9367c0aad2c09c748f1",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_base/config.json",
+    "sha256": "6151b99529b319ce33db096c0632bf1b2495b49de0503f1fe967441419fe793a",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_base/summary.json",
+    "sha256": "df9ff1ea85789cc24a0f71a7e2cc87cd54d0bab7cb6da47239aec5b3579368a3",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_base/steps.jsonl",
+    "sha256": "ccff21993b5967d5d7a5f11b987e88b167e09f3255c293df07a85741a0378910",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_dapt/config.json",
+    "sha256": "74c21c7312da63278632e6bec3c5f4a30e0a31e537fddc365fadc64e8da873c4",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_dapt/summary.json",
+    "sha256": "8a0ccc29db208b9585df724d7b54fb43ffc49b7452534546c0ae8d190fd228f6",
+    "kind": "frozen artifact"
+  },
+  {
+    "path": "evidence/main/runs/sft_from_dapt/steps.jsonl",
+    "sha256": "09f67075de8afcad7b71dd9f158df38e662093c95101b051ac1b472621c6a145",
+    "kind": "frozen artifact"
+  }
+]
