@@ -1,0 +1,396 @@
+{
+  "sources": {
+    "d2l-ai/d2l-zh": {
+      "domain": "ai",
+      "revision": "e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+      "license": "CC-BY-SA-4.0",
+      "language": "zh",
+      "upstream": "https://github.com/d2l-ai/d2l-zh/tree/e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+      "upstream_archive": "https://codeload.github.com/d2l-ai/d2l-zh/tar.gz/e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "a7357244d2e2d4f9227c7fd63f5015fb1c7ac9c1f2389b2394d406d614ded3de",
+      "files": [
+        "source_notices/d2l.LICENSE"
+      ],
+      "documentation_license_notice": "https://d2l.ai/index.html"
+    },
+    "datawhalechina/self-llm": {
+      "domain": "ai",
+      "revision": "4da223bd0a25eeedc247696b1de51deafb58563e",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/datawhalechina/self-llm/tree/4da223bd0a25eeedc247696b1de51deafb58563e",
+      "upstream_archive": "https://codeload.github.com/datawhalechina/self-llm/tar.gz/4da223bd0a25eeedc247696b1de51deafb58563e",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "5ed4e9bef0339f51705c9f0e0bb5215d66c731f1a14a4bb0686518732fa3a677",
+      "files": [
+        "source_notices/self_llm.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "huggingface/course": {
+      "domain": "ai",
+      "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/huggingface/course/tree/8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "upstream_archive": "https://codeload.github.com/huggingface/course/tar.gz/8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "collection": "pinned Codeload snapshot",
+      "archive_sha256": "3a5d92272b6106cbc1165379319dbafd22f8504d1b5185f14e84f5c82136f083",
+      "files": [
+        "source_notices/hf_course.LICENSE"
+      ],
+      "documentation_license_notice": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1"
+    },
+    "PaddlePaddle/docs": {
+      "domain": "ai",
+      "revision": "5e1bc25e60487bd07cd93e4c6b61624e16f90634",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/PaddlePaddle/docs/tree/5e1bc25e60487bd07cd93e4c6b61624e16f90634",
+      "upstream_archive": "https://codeload.github.com/PaddlePaddle/docs/tar.gz/5e1bc25e60487bd07cd93e4c6b61624e16f90634",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "8a79705a8e1534d7043a1e1c19b45933af70bbeca45ce54da17d7bc4bce20ce2",
+      "files": [
+        "source_notices/paddle.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "PaddlePaddle/PaddleNLP": {
+      "domain": "ai",
+      "revision": "3f87dac9b719f75399f92f8bf634ae2ef0611832",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/PaddlePaddle/PaddleNLP/tree/3f87dac9b719f75399f92f8bf634ae2ef0611832",
+      "upstream_archive": "https://codeload.github.com/PaddlePaddle/PaddleNLP/tar.gz/3f87dac9b719f75399f92f8bf634ae2ef0611832",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "ae17a02b3a661ba9d6cd36798123667eaa7921e9530a4e662ad09e92ad04e182",
+      "files": [
+        "source_notices/paddlenlp.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "open-mmlab/mmdetection": {
+      "domain": "ai",
+      "revision": "cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/open-mmlab/mmdetection/tree/cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+      "upstream_archive": "https://codeload.github.com/open-mmlab/mmdetection/tar.gz/cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "4d5c76e60b53bae6b2d75f3d71951b27f4c7dc826ca63a17cf2399d85c0f7742",
+      "files": [
+        "source_notices/mmdetection.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "open-mmlab/mmengine": {
+      "domain": "ai",
+      "revision": "f8a8b1b3b3051175a8babe5df9c753a981919087",
+      "license": "Apache-2.0",
+      "language": "zh",
+      "upstream": "https://github.com/open-mmlab/mmengine/tree/f8a8b1b3b3051175a8babe5df9c753a981919087",
+      "upstream_archive": "https://codeload.github.com/open-mmlab/mmengine/tar.gz/f8a8b1b3b3051175a8babe5df9c753a981919087",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "b4f55cae4d73e865da8dedf5e1c45369351ac76fe0332041ba0dd3b736dc0317",
+      "files": [
+        "source_notices/mmengine.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "ros2/ros2_documentation": {
+      "domain": "embodied",
+      "revision": "d7c5d3b6d62b9dd071815d204d35bbc29c05dc8b",
+      "license": "CC-BY-4.0",
+      "language": "en",
+      "upstream": "https://github.com/ros2/ros2_documentation/tree/d7c5d3b6d62b9dd071815d204d35bbc29c05dc8b",
+      "upstream_archive": "https://codeload.github.com/ros2/ros2_documentation/tar.gz/d7c5d3b6d62b9dd071815d204d35bbc29c05dc8b",
+      "collection": "pinned Codeload snapshot",
+      "archive_sha256": "2d68142acaf325a3df9bfa0f599b3268af62e16312d539dc57ad98dca46f5427",
+      "files": [
+        "source_notices/ros2.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "moveit/moveit2_tutorials": {
+      "domain": "embodied",
+      "revision": "9ada45f8d1edf8449bdc30ae35920b80c32b9caa",
+      "license": "BSD-3-Clause",
+      "language": "en",
+      "upstream": "https://github.com/moveit/moveit2_tutorials/tree/9ada45f8d1edf8449bdc30ae35920b80c32b9caa",
+      "upstream_archive": "https://codeload.github.com/moveit/moveit2_tutorials/tar.gz/9ada45f8d1edf8449bdc30ae35920b80c32b9caa",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "c7c6a855d4d455f83eb07ef869266ddd5bb22feefcc700cd378fe6d5941d33b1",
+      "files": [
+        "source_notices/moveit.LICENSE.txt"
+      ],
+      "documentation_license_notice": null
+    },
+    "isaac-sim/IsaacLab": {
+      "domain": "embodied",
+      "revision": "d56d381a20f3e974b6fae6925b2ef438828de109",
+      "license": "BSD-3-Clause",
+      "language": "en",
+      "upstream": "https://github.com/isaac-sim/IsaacLab/tree/d56d381a20f3e974b6fae6925b2ef438828de109",
+      "upstream_archive": "https://codeload.github.com/isaac-sim/IsaacLab/tar.gz/d56d381a20f3e974b6fae6925b2ef438828de109",
+      "collection": "Git SHA-1 verified text blobs from pinned tree",
+      "archive_sha256": "0e10b87c097ff0d93bbb186532869a017cc5e87a80d2e13418c357a3a4ce99cf",
+      "files": [
+        "source_notices/isaaclab.LICENSE"
+      ],
+      "documentation_license_notice": null
+    },
+    "datawhalechina/every-embodied": {
+      "domain": "embodied",
+      "revision": "e0e7fc032511155f26339163743f376d71431c55",
+      "license": "CC-BY-4.0",
+      "language": "zh",
+      "upstream": "https://github.com/datawhalechina/every-embodied/tree/e0e7fc032511155f26339163743f376d71431c55",
+      "provenance": "existing processed course_v1 or course_v2 corpus",
+      "files": [
+        "source_notices/every-embodied.LICENSE"
+      ]
+    },
+    "ros-navigation/docs.nav2.org": {
+      "domain": "embodied",
+      "revision": "9ca9a28ae7019f254f4268c0e3a193821f3bc041",
+      "license": "Apache-2.0",
+      "language": "en",
+      "upstream": "https://github.com/ros-navigation/docs.nav2.org/tree/9ca9a28ae7019f254f4268c0e3a193821f3bc041",
+      "provenance": "existing processed course_v1 or course_v2 corpus",
+      "files": [
+        "source_notices/docs.nav2.org.LICENSE"
+      ]
+    },
+    "huggingface/lerobot": {
+      "domain": "embodied",
+      "revision": "712d75a8ae62b1ddb9219992ad10c118241eb13a",
+      "license": "Apache-2.0",
+      "language": "en",
+      "upstream": "https://github.com/huggingface/lerobot/tree/712d75a8ae62b1ddb9219992ad10c118241eb13a",
+      "provenance": "existing processed course_v1 or course_v2 corpus",
+      "files": [
+        "source_notices/lerobot.LICENSE"
+      ]
+    }
+  },
+  "candidate_documents": 1496,
+  "emitted_documents": 1448,
+  "splits": {
+    "ai_train": {
+      "documents": 589,
+      "groups": 60,
+      "characters": 1472094,
+      "utf8_bytes": 2936880,
+      "language_characters": {
+        "zh": 1472094
+      },
+      "source_characters": {
+        "open-mmlab/mmdetection": 66975,
+        "PaddlePaddle/docs": 326595,
+        "datawhalechina/self-llm": 284676,
+        "d2l-ai/d2l-zh": 419301,
+        "open-mmlab/mmengine": 85888,
+        "huggingface/course": 223465,
+        "PaddlePaddle/PaddleNLP": 65194
+      },
+      "sha256": "8e46d4ac8a90daa6b7c785cd8c4aaeea5823f89f50d7b5172bf30fde11a00b94",
+      "independent_content_tokens": 1019526,
+      "tokens_with_one_eos_per_document": 1020115,
+      "language_content_tokens": {
+        "zh": 1019526
+      },
+      "source_content_tokens": {
+        "open-mmlab/mmdetection": 44743,
+        "PaddlePaddle/docs": 226933,
+        "datawhalechina/self-llm": 199009,
+        "d2l-ai/d2l-zh": 298348,
+        "open-mmlab/mmengine": 57678,
+        "huggingface/course": 148692,
+        "PaddlePaddle/PaddleNLP": 44123
+      }
+    },
+    "ai_dev": {
+      "documents": 70,
+      "groups": 10,
+      "characters": 197851,
+      "utf8_bytes": 410110,
+      "language_characters": {
+        "zh": 197851
+      },
+      "source_characters": {
+        "open-mmlab/mmengine": 10383,
+        "huggingface/course": 28319,
+        "datawhalechina/self-llm": 34158,
+        "d2l-ai/d2l-zh": 52992,
+        "PaddlePaddle/docs": 50058,
+        "PaddlePaddle/PaddleNLP": 8674,
+        "open-mmlab/mmdetection": 13267
+      },
+      "sha256": "370d7551386417cb00b64cdda12912f3f2ffd3762594119cf897747f34d1896c",
+      "independent_content_tokens": 138002,
+      "tokens_with_one_eos_per_document": 138072,
+      "language_content_tokens": {
+        "zh": 138002
+      },
+      "source_content_tokens": {
+        "open-mmlab/mmengine": 7103,
+        "huggingface/course": 18827,
+        "datawhalechina/self-llm": 24155,
+        "d2l-ai/d2l-zh": 38085,
+        "PaddlePaddle/docs": 35088,
+        "PaddlePaddle/PaddleNLP": 5955,
+        "open-mmlab/mmdetection": 8789
+      }
+    },
+    "ai_test": {
+      "documents": 54,
+      "groups": 16,
+      "characters": 164934,
+      "utf8_bytes": 319015,
+      "language_characters": {
+        "zh": 164934
+      },
+      "source_characters": {
+        "open-mmlab/mmengine": 10375,
+        "d2l-ai/d2l-zh": 56810,
+        "PaddlePaddle/docs": 49371,
+        "huggingface/course": 30059,
+        "PaddlePaddle/PaddleNLP": 8642,
+        "open-mmlab/mmdetection": 9070,
+        "datawhalechina/self-llm": 607
+      },
+      "sha256": "5b5dd2201cdf08ed0f1a39cd432febd3bcefd146ec8fe0d8abf368af6e3ac9ca",
+      "independent_content_tokens": 114759,
+      "tokens_with_one_eos_per_document": 114813,
+      "language_content_tokens": {
+        "zh": 114759
+      },
+      "source_content_tokens": {
+        "open-mmlab/mmengine": 6977,
+        "d2l-ai/d2l-zh": 41146,
+        "PaddlePaddle/docs": 33987,
+        "huggingface/course": 20022,
+        "PaddlePaddle/PaddleNLP": 6194,
+        "open-mmlab/mmdetection": 5984,
+        "datawhalechina/self-llm": 449
+      }
+    },
+    "embodied_train": {
+      "documents": 608,
+      "groups": 317,
+      "characters": 3140749,
+      "utf8_bytes": 3650802,
+      "language_characters": {
+        "zh": 436877,
+        "en": 2703872
+      },
+      "source_characters": {
+        "datawhalechina/every-embodied": 436877,
+        "isaac-sim/IsaacLab": 830273,
+        "huggingface/lerobot": 680494,
+        "ros-navigation/docs.nav2.org": 184904,
+        "ros2/ros2_documentation": 689762,
+        "moveit/moveit2_tutorials": 318439
+      },
+      "sha256": "3d60094bd1c4ae05e67efe7fd712e87d7ef858b243d22fd470f8c2d679368b2c",
+      "independent_content_tokens": 1817639,
+      "tokens_with_one_eos_per_document": 1818247,
+      "language_content_tokens": {
+        "zh": 313386,
+        "en": 1504253
+      },
+      "source_content_tokens": {
+        "datawhalechina/every-embodied": 313386,
+        "isaac-sim/IsaacLab": 462934,
+        "huggingface/lerobot": 383560,
+        "ros-navigation/docs.nav2.org": 104895,
+        "ros2/ros2_documentation": 377823,
+        "moveit/moveit2_tutorials": 175041
+      }
+    },
+    "embodied_dev": {
+      "documents": 64,
+      "groups": 27,
+      "characters": 416008,
+      "utf8_bytes": 489401,
+      "language_characters": {
+        "en": 352396,
+        "zh": 63612
+      },
+      "source_characters": {
+        "moveit/moveit2_tutorials": 40985,
+        "huggingface/lerobot": 85191,
+        "datawhalechina/every-embodied": 63612,
+        "ros2/ros2_documentation": 94236,
+        "isaac-sim/IsaacLab": 104681,
+        "ros-navigation/docs.nav2.org": 27303
+      },
+      "sha256": "345eecdd4c4651fc12c07af119999b2f1a681793ec642750c44a11fdfe7bd8a5",
+      "independent_content_tokens": 242565,
+      "tokens_with_one_eos_per_document": 242629,
+      "language_content_tokens": {
+        "en": 197097,
+        "zh": 45468
+      },
+      "source_content_tokens": {
+        "moveit/moveit2_tutorials": 22910,
+        "huggingface/lerobot": 47772,
+        "datawhalechina/every-embodied": 45468,
+        "ros2/ros2_documentation": 52149,
+        "isaac-sim/IsaacLab": 58677,
+        "ros-navigation/docs.nav2.org": 15589
+      }
+    },
+    "embodied_test": {
+      "documents": 63,
+      "groups": 30,
+      "characters": 444443,
+      "utf8_bytes": 527148,
+      "language_characters": {
+        "en": 369057,
+        "zh": 75386
+      },
+      "source_characters": {
+        "ros2/ros2_documentation": 108600,
+        "datawhalechina/every-embodied": 75386,
+        "isaac-sim/IsaacLab": 106951,
+        "huggingface/lerobot": 85655,
+        "moveit/moveit2_tutorials": 40313,
+        "ros-navigation/docs.nav2.org": 27538
+      },
+      "sha256": "d5dc542baa1f6bd6d3f49db8ef9a7fe9b0432c42abe31e5b279e014c246aa4d3",
+      "independent_content_tokens": 260029,
+      "tokens_with_one_eos_per_document": 260092,
+      "language_content_tokens": {
+        "en": 206956,
+        "zh": 53073
+      },
+      "source_content_tokens": {
+        "ros2/ros2_documentation": 59659,
+        "datawhalechina/every-embodied": 53073,
+        "isaac-sim/IsaacLab": 60900,
+        "huggingface/lerobot": 48931,
+        "moveit/moveit2_tutorials": 21822,
+        "ros-navigation/docs.nav2.org": 15644
+      }
+    }
+  },
+  "grouping": "whole source chapter before cleaning split-level repeats; seeded split by source and character size",
+  "dedup": {
+    "removed": {
+      "exact_paragraph_removed": 1904,
+      "near_comparisons": 15838,
+      "near_documents_removed": 27,
+      "short_after_paragraph_dedup": 17,
+      "exact_document_removed": 4
+    },
+    "method": "NFKC/casefold/alnum exact whole documents and paragraphs of 48+ chars. Candidate near-duplicates share 8 of the bottom 64 hashes of character 5-grams. Recheck candidates with set Jaccard at 0.72. Held-out docs processed first.",
+    "limitations": "Heuristic cannot find all partial or translated near-duplicates. Older daobook ROS mirror is omitted to reduce bilingual duplicates. Copying attributions, snippets of inline documentation, and conceptual overlap can remain."
+  },
+  "processing": "Pinned sources, UTF-8, Unicode normalization, prose cleanup; no assets, binary content, or code fences. Existing previously prepared corpus from prior experiments is reused where noted.",
+  "tokenizer": {
+    "sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+    "vocab_size": 8192
+  }
+}
