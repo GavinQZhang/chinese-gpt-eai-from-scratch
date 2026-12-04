@@ -1,0 +1,8 @@
+{
+  "vocab": 8192,
+  "context": 512,
+  "width": 384,
+  "heads": 6,
+  "layers": 8,
+  "ffn": 1536
+}
