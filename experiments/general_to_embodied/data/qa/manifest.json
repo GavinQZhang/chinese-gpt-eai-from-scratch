@@ -1,0 +1,933 @@
+{
+  "n": 2962,
+  "balance": {
+    "ai": 1481,
+    "embodied": 1481
+  },
+  "families": {
+    "ai": 158,
+    "embodied": 264
+  },
+  "per_split": {
+    "train": {
+      "n": 2962,
+      "sha256": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427"
+    },
+    "dev": {
+      "n": 50,
+      "sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0"
+    },
+    "test": {
+      "n": 120,
+      "sha256": "61cdc385bc7bad8aa8e2830b6e833adfc9dd88826a529f7e57f33d24d8f7c18e"
+    },
+    "boundary": {
+      "n": 24,
+      "sha256": "fb2333ff6610a040b3d83843ee245b53d6c1ecd6f77b5304d77477d9c4fff94f"
+    },
+    "hard": {
+      "n": 24,
+      "sha256": "2e608a098db70c35708be061c4f9cc3471b6d3e69e42cef8186c9a33c8b411f3"
+    }
+  },
+  "duplicate_or_heldout_exact_dropped": 0,
+  "source_rule": "records contain fact-level source URLs; no exact input overlap and no tested tri-gram similarity >= .8",
+  "overlap": {
+    "dev": {
+      "max": 0.28125,
+      "at_or_above_point8": 0,
+      "examples": [
+        {
+          "id": "aidev01",
+          "max_jaccard": 0.0196078431372549
+        },
+        {
+          "id": "aidev02",
+          "max_jaccard": 0.04878048780487805
+        },
+        {
+          "id": "aidev03",
+          "max_jaccard": 0.029411764705882353
+        },
+        {
+          "id": "aidev04",
+          "max_jaccard": 0.034482758620689655
+        },
+        {
+          "id": "aidev05",
+          "max_jaccard": 0.02702702702702703
+        },
+        {
+          "id": "aidev06",
+          "max_jaccard": 0.07317073170731707
+        },
+        {
+          "id": "aidev07",
+          "max_jaccard": 0.034482758620689655
+        },
+        {
+          "id": "aidev08",
+          "max_jaccard": 0.03225806451612903
+        },
+        {
+          "id": "aidev09",
+          "max_jaccard": 0.1
+        },
+        {
+          "id": "aidev10",
+          "max_jaccard": 0.023809523809523808
+        },
+        {
+          "id": "aidev11",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "aidev12",
+          "max_jaccard": 0.03333333333333333
+        },
+        {
+          "id": "aidev13",
+          "max_jaccard": 0.03636363636363636
+        },
+        {
+          "id": "aidev14",
+          "max_jaccard": 0.044444444444444446
+        },
+        {
+          "id": "aidev15",
+          "max_jaccard": 0.057692307692307696
+        },
+        {
+          "id": "aidev16",
+          "max_jaccard": 0.0625
+        },
+        {
+          "id": "aidev17",
+          "max_jaccard": 0.04081632653061224
+        },
+        {
+          "id": "aidev18",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "aidev19",
+          "max_jaccard": 0.0625
+        },
+        {
+          "id": "aidev20",
+          "max_jaccard": 0.034482758620689655
+        },
+        {
+          "id": "aidev21",
+          "max_jaccard": 0.030303030303030304
+        },
+        {
+          "id": "aidev22",
+          "max_jaccard": 0.10526315789473684
+        },
+        {
+          "id": "aidev23",
+          "max_jaccard": 0.02040816326530612
+        },
+        {
+          "id": "aidev24",
+          "max_jaccard": 0.06
+        },
+        {
+          "id": "aidev25",
+          "max_jaccard": 0.28125
+        },
+        {
+          "id": "aidev26",
+          "max_jaccard": 0.02040816326530612
+        },
+        {
+          "id": "emb_dev_01",
+          "max_jaccard": 0.16129032258064516
+        },
+        {
+          "id": "emb_dev_02",
+          "max_jaccard": 0.03636363636363636
+        },
+        {
+          "id": "emb_dev_03",
+          "max_jaccard": 0.044444444444444446
+        },
+        {
+          "id": "emb_dev_04",
+          "max_jaccard": 0.044444444444444446
+        },
+        {
+          "id": "emb_dev_05",
+          "max_jaccard": 0.08928571428571429
+        },
+        {
+          "id": "emb_dev_06",
+          "max_jaccard": 0.0967741935483871
+        },
+        {
+          "id": "emb_dev_07",
+          "max_jaccard": 0.06060606060606061
+        },
+        {
+          "id": "emb_dev_08",
+          "max_jaccard": 0.030303030303030304
+        },
+        {
+          "id": "emb_dev_09",
+          "max_jaccard": 0.09090909090909091
+        },
+        {
+          "id": "emb_dev_10",
+          "max_jaccard": 0.05263157894736842
+        },
+        {
+          "id": "emb_dev_11",
+          "max_jaccard": 0.1
+        },
+        {
+          "id": "emb_dev_12",
+          "max_jaccard": 0.12903225806451613
+        },
+        {
+          "id": "emb_dev_13",
+          "max_jaccard": 0.06666666666666667
+        },
+        {
+          "id": "emb_dev_14",
+          "max_jaccard": 0.05555555555555555
+        },
+        {
+          "id": "emb_dev_15",
+          "max_jaccard": 0.06451612903225806
+        },
+        {
+          "id": "emb_dev_16",
+          "max_jaccard": 0.05263157894736842
+        },
+        {
+          "id": "emb_dev_17",
+          "max_jaccard": 0.06976744186046512
+        },
+        {
+          "id": "emb_dev_18",
+          "max_jaccard": 0.06896551724137931
+        },
+        {
+          "id": "emb_dev_19",
+          "max_jaccard": 0.05555555555555555
+        },
+        {
+          "id": "emb_dev_20",
+          "max_jaccard": 0.017857142857142856
+        },
+        {
+          "id": "emb_dev_21",
+          "max_jaccard": 0.04878048780487805
+        },
+        {
+          "id": "emb_dev_22",
+          "max_jaccard": 0.030303030303030304
+        },
+        {
+          "id": "emb_dev_23",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "emb_dev_24",
+          "max_jaccard": 0.05555555555555555
+        }
+      ]
+    },
+    "test": {
+      "max": 0.4117647058823529,
+      "at_or_above_point8": 0,
+      "examples": [
+        {
+          "id": "ai01a",
+          "max_jaccard": 0.046511627906976744
+        },
+        {
+          "id": "ai01b",
+          "max_jaccard": 0.02631578947368421
+        },
+        {
+          "id": "ai02a",
+          "max_jaccard": 0.024390243902439025
+        },
+        {
+          "id": "ai02b",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "ai03a",
+          "max_jaccard": 0.05555555555555555
+        },
+        {
+          "id": "ai03b",
+          "max_jaccard": 0.02857142857142857
+        },
+        {
+          "id": "ai04a",
+          "max_jaccard": 0.03508771929824561
+        },
+        {
+          "id": "ai04b",
+          "max_jaccard": 0.04
+        },
+        {
+          "id": "ai05a",
+          "max_jaccard": 0.03278688524590164
+        },
+        {
+          "id": "ai05b",
+          "max_jaccard": 0.038461538461538464
+        },
+        {
+          "id": "ai06a",
+          "max_jaccard": 0.03636363636363636
+        },
+        {
+          "id": "ai06b",
+          "max_jaccard": 0.0392156862745098
+        },
+        {
+          "id": "ai07a",
+          "max_jaccard": 0.03333333333333333
+        },
+        {
+          "id": "ai07b",
+          "max_jaccard": 0.06666666666666667
+        },
+        {
+          "id": "ai08a",
+          "max_jaccard": 0.0784313725490196
+        },
+        {
+          "id": "ai08b",
+          "max_jaccard": 0.05357142857142857
+        },
+        {
+          "id": "ai09a",
+          "max_jaccard": 0.022727272727272728
+        },
+        {
+          "id": "ai09b",
+          "max_jaccard": 0.02631578947368421
+        },
+        {
+          "id": "ai10a",
+          "max_jaccard": 0.023255813953488372
+        },
+        {
+          "id": "ai10b",
+          "max_jaccard": 0.14285714285714285
+        },
+        {
+          "id": "ai11a",
+          "max_jaccard": 0.019230769230769232
+        },
+        {
+          "id": "ai11b",
+          "max_jaccard": 0.10526315789473684
+        },
+        {
+          "id": "ai12a",
+          "max_jaccard": 0.06557377049180328
+        },
+        {
+          "id": "ai12b",
+          "max_jaccard": 0.07692307692307693
+        },
+        {
+          "id": "ai13a",
+          "max_jaccard": 0.03571428571428571
+        },
+        {
+          "id": "ai13b",
+          "max_jaccard": 0.03636363636363636
+        },
+        {
+          "id": "ai14a",
+          "max_jaccard": 0.025
+        },
+        {
+          "id": "ai14b",
+          "max_jaccard": 0.03389830508474576
+        },
+        {
+          "id": "ai15a",
+          "max_jaccard": 0.02631578947368421
+        },
+        {
+          "id": "ai15b",
+          "max_jaccard": 0.02857142857142857
+        },
+        {
+          "id": "ai16a",
+          "max_jaccard": 0.14
+        },
+        {
+          "id": "ai16b",
+          "max_jaccard": 0.04
+        },
+        {
+          "id": "ai17a",
+          "max_jaccard": 0.04081632653061224
+        },
+        {
+          "id": "ai17b",
+          "max_jaccard": 0.017543859649122806
+        },
+        {
+          "id": "ai18a",
+          "max_jaccard": 0.0425531914893617
+        },
+        {
+          "id": "ai18b",
+          "max_jaccard": 0.03333333333333333
+        },
+        {
+          "id": "ai19a",
+          "max_jaccard": 0.025
+        },
+        {
+          "id": "ai19b",
+          "max_jaccard": 0.08333333333333333
+        },
+        {
+          "id": "ai20a",
+          "max_jaccard": 0.1282051282051282
+        },
+        {
+          "id": "ai20b",
+          "max_jaccard": 0.029411764705882353
+        },
+        {
+          "id": "ai21a",
+          "max_jaccard": 0.21428571428571427
+        },
+        {
+          "id": "ai21b",
+          "max_jaccard": 0.14285714285714285
+        },
+        {
+          "id": "ai22a",
+          "max_jaccard": 0.037037037037037035
+        },
+        {
+          "id": "ai22b",
+          "max_jaccard": 0.02857142857142857
+        },
+        {
+          "id": "ai23a",
+          "max_jaccard": 0.025
+        },
+        {
+          "id": "ai23b",
+          "max_jaccard": 0.047619047619047616
+        },
+        {
+          "id": "ai24a",
+          "max_jaccard": 0.08695652173913043
+        },
+        {
+          "id": "ai24b",
+          "max_jaccard": 0.023809523809523808
+        },
+        {
+          "id": "ai25a",
+          "max_jaccard": 0.075
+        },
+        {
+          "id": "ai25b",
+          "max_jaccard": 0.05128205128205128
+        },
+        {
+          "id": "ai26a",
+          "max_jaccard": 0.030303030303030304
+        },
+        {
+          "id": "ai26b",
+          "max_jaccard": 0.045454545454545456
+        },
+        {
+          "id": "ai27a",
+          "max_jaccard": 0.041666666666666664
+        },
+        {
+          "id": "ai27b",
+          "max_jaccard": 0.06896551724137931
+        },
+        {
+          "id": "ai28a",
+          "max_jaccard": 0.038461538461538464
+        },
+        {
+          "id": "ai28b",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "ai29a",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "ai29b",
+          "max_jaccard": 0.030303030303030304
+        },
+        {
+          "id": "ai30a",
+          "max_jaccard": 0.03389830508474576
+        },
+        {
+          "id": "ai30b",
+          "max_jaccard": 0.07317073170731707
+        },
+        {
+          "id": "emb01a",
+          "max_jaccard": 0.10810810810810811
+        },
+        {
+          "id": "emb01b",
+          "max_jaccard": 0.0967741935483871
+        },
+        {
+          "id": "emb02a",
+          "max_jaccard": 0.05128205128205128
+        },
+        {
+          "id": "emb02b",
+          "max_jaccard": 0.07894736842105263
+        },
+        {
+          "id": "emb03a",
+          "max_jaccard": 0.06666666666666667
+        },
+        {
+          "id": "emb03b",
+          "max_jaccard": 0.04918032786885246
+        },
+        {
+          "id": "emb04a",
+          "max_jaccard": 0.3090909090909091
+        },
+        {
+          "id": "emb04b",
+          "max_jaccard": 0.075
+        },
+        {
+          "id": "emb05a",
+          "max_jaccard": 0.05128205128205128
+        },
+        {
+          "id": "emb05b",
+          "max_jaccard": 0.0392156862745098
+        },
+        {
+          "id": "emb06a",
+          "max_jaccard": 0.09090909090909091
+        },
+        {
+          "id": "emb06b",
+          "max_jaccard": 0.1282051282051282
+        },
+        {
+          "id": "emb07a",
+          "max_jaccard": 0.10526315789473684
+        },
+        {
+          "id": "emb07b",
+          "max_jaccard": 0.075
+        },
+        {
+          "id": "emb08a",
+          "max_jaccard": 0.0975609756097561
+        },
+        {
+          "id": "emb08b",
+          "max_jaccard": 0.0625
+        },
+        {
+          "id": "emb09a",
+          "max_jaccard": 0.03571428571428571
+        },
+        {
+          "id": "emb09b",
+          "max_jaccard": 0.075
+        },
+        {
+          "id": "emb10a",
+          "max_jaccard": 0.07894736842105263
+        },
+        {
+          "id": "emb10b",
+          "max_jaccard": 0.031746031746031744
+        },
+        {
+          "id": "emb11a",
+          "max_jaccard": 0.09090909090909091
+        },
+        {
+          "id": "emb11b",
+          "max_jaccard": 0.10344827586206896
+        },
+        {
+          "id": "emb12a",
+          "max_jaccard": 0.038461538461538464
+        },
+        {
+          "id": "emb12b",
+          "max_jaccard": 0.12903225806451613
+        },
+        {
+          "id": "emb13a",
+          "max_jaccard": 0.06060606060606061
+        },
+        {
+          "id": "emb13b",
+          "max_jaccard": 0.125
+        },
+        {
+          "id": "emb14a",
+          "max_jaccard": 0.07407407407407407
+        },
+        {
+          "id": "emb14b",
+          "max_jaccard": 0.13333333333333333
+        },
+        {
+          "id": "emb15a",
+          "max_jaccard": 0.075
+        },
+        {
+          "id": "emb15b",
+          "max_jaccard": 0.08823529411764706
+        },
+        {
+          "id": "emb16a",
+          "max_jaccard": 0.041666666666666664
+        },
+        {
+          "id": "emb16b",
+          "max_jaccard": 0.041666666666666664
+        },
+        {
+          "id": "emb17a",
+          "max_jaccard": 0.02564102564102564
+        },
+        {
+          "id": "emb17b",
+          "max_jaccard": 0.034482758620689655
+        },
+        {
+          "id": "emb18a",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "emb18b",
+          "max_jaccard": 0.03125
+        },
+        {
+          "id": "emb19a",
+          "max_jaccard": 0.03278688524590164
+        },
+        {
+          "id": "emb19b",
+          "max_jaccard": 0.06521739130434782
+        },
+        {
+          "id": "emb20a",
+          "max_jaccard": 0.05084745762711865
+        },
+        {
+          "id": "emb20b",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "emb21a",
+          "max_jaccard": 0.08333333333333333
+        },
+        {
+          "id": "emb21b",
+          "max_jaccard": 0.06060606060606061
+        },
+        {
+          "id": "emb22a",
+          "max_jaccard": 0.046511627906976744
+        },
+        {
+          "id": "emb22b",
+          "max_jaccard": 0.07692307692307693
+        },
+        {
+          "id": "emb23a",
+          "max_jaccard": 0.06896551724137931
+        },
+        {
+          "id": "emb23b",
+          "max_jaccard": 0.05128205128205128
+        },
+        {
+          "id": "emb24a",
+          "max_jaccard": 0.03571428571428571
+        },
+        {
+          "id": "emb24b",
+          "max_jaccard": 0.044444444444444446
+        },
+        {
+          "id": "emb25a",
+          "max_jaccard": 0.10810810810810811
+        },
+        {
+          "id": "emb25b",
+          "max_jaccard": 0.014285714285714285
+        },
+        {
+          "id": "emb26a",
+          "max_jaccard": 0.07894736842105263
+        },
+        {
+          "id": "emb26b",
+          "max_jaccard": 0.23076923076923078
+        },
+        {
+          "id": "emb27a",
+          "max_jaccard": 0.05263157894736842
+        },
+        {
+          "id": "emb27b",
+          "max_jaccard": 0.4117647058823529
+        },
+        {
+          "id": "emb28a",
+          "max_jaccard": 0.05555555555555555
+        },
+        {
+          "id": "emb28b",
+          "max_jaccard": 0.06896551724137931
+        },
+        {
+          "id": "emb29a",
+          "max_jaccard": 0.03508771929824561
+        },
+        {
+          "id": "emb29b",
+          "max_jaccard": 0.06666666666666667
+        },
+        {
+          "id": "emb30a",
+          "max_jaccard": 0.04081632653061224
+        },
+        {
+          "id": "emb30b",
+          "max_jaccard": 0.14285714285714285
+        }
+      ]
+    },
+    "boundary": {
+      "max": 0.09523809523809523,
+      "at_or_above_point8": 0,
+      "examples": [
+        {
+          "id": "aib01",
+          "max_jaccard": 0.07142857142857142
+        },
+        {
+          "id": "aib02",
+          "max_jaccard": 0.06896551724137931
+        },
+        {
+          "id": "aib03",
+          "max_jaccard": 0.09523809523809523
+        },
+        {
+          "id": "aib04",
+          "max_jaccard": 0.03125
+        },
+        {
+          "id": "aib05",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "aib06",
+          "max_jaccard": 0.020833333333333332
+        },
+        {
+          "id": "aib07",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "aib08",
+          "max_jaccard": 0.04
+        },
+        {
+          "id": "aib09",
+          "max_jaccard": 0.03225806451612903
+        },
+        {
+          "id": "aib10",
+          "max_jaccard": 0.018518518518518517
+        },
+        {
+          "id": "aib11",
+          "max_jaccard": 0.021739130434782608
+        },
+        {
+          "id": "aib12",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "emb_boundary_01",
+          "max_jaccard": 0.05128205128205128
+        },
+        {
+          "id": "emb_boundary_02",
+          "max_jaccard": 0.07317073170731707
+        },
+        {
+          "id": "emb_boundary_03",
+          "max_jaccard": 0.05660377358490566
+        },
+        {
+          "id": "emb_boundary_04",
+          "max_jaccard": 0.043478260869565216
+        },
+        {
+          "id": "emb_boundary_05",
+          "max_jaccard": 0.09090909090909091
+        },
+        {
+          "id": "emb_boundary_06",
+          "max_jaccard": 0.061224489795918366
+        },
+        {
+          "id": "emb_boundary_07",
+          "max_jaccard": 0.021739130434782608
+        },
+        {
+          "id": "emb_boundary_08",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "emb_boundary_09",
+          "max_jaccard": 0.021739130434782608
+        },
+        {
+          "id": "emb_boundary_10",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "emb_boundary_11",
+          "max_jaccard": 0.0
+        },
+        {
+          "id": "emb_boundary_12",
+          "max_jaccard": 0.0
+        }
+      ]
+    },
+    "hard": {
+      "max": 0.2857142857142857,
+      "at_or_above_point8": 0,
+      "examples": [
+        {
+          "id": "aih01",
+          "max_jaccard": 0.046153846153846156
+        },
+        {
+          "id": "aih02",
+          "max_jaccard": 0.07692307692307693
+        },
+        {
+          "id": "aih03",
+          "max_jaccard": 0.13725490196078433
+        },
+        {
+          "id": "aih04",
+          "max_jaccard": 0.1111111111111111
+        },
+        {
+          "id": "aih05",
+          "max_jaccard": 0.02040816326530612
+        },
+        {
+          "id": "aih06",
+          "max_jaccard": 0.16981132075471697
+        },
+        {
+          "id": "aih07",
+          "max_jaccard": 0.08108108108108109
+        },
+        {
+          "id": "aih08",
+          "max_jaccard": 0.16666666666666666
+        },
+        {
+          "id": "aih09",
+          "max_jaccard": 0.08888888888888889
+        },
+        {
+          "id": "aih10",
+          "max_jaccard": 0.04878048780487805
+        },
+        {
+          "id": "aih11",
+          "max_jaccard": 0.0410958904109589
+        },
+        {
+          "id": "aih12",
+          "max_jaccard": 0.021739130434782608
+        },
+        {
+          "id": "emb_hard_01",
+          "max_jaccard": 0.2857142857142857
+        },
+        {
+          "id": "emb_hard_02",
+          "max_jaccard": 0.058823529411764705
+        },
+        {
+          "id": "emb_hard_03",
+          "max_jaccard": 0.029411764705882353
+        },
+        {
+          "id": "emb_hard_04",
+          "max_jaccard": 0.09836065573770492
+        },
+        {
+          "id": "emb_hard_05",
+          "max_jaccard": 0.06666666666666667
+        },
+        {
+          "id": "emb_hard_06",
+          "max_jaccard": 0.020833333333333332
+        },
+        {
+          "id": "emb_hard_07",
+          "max_jaccard": 0.09836065573770492
+        },
+        {
+          "id": "emb_hard_08",
+          "max_jaccard": 0.07317073170731707
+        },
+        {
+          "id": "emb_hard_09",
+          "max_jaccard": 0.1111111111111111
+        },
+        {
+          "id": "emb_hard_10",
+          "max_jaccard": 0.023809523809523808
+        },
+        {
+          "id": "emb_hard_11",
+          "max_jaccard": 0.05555555555555555
+        },
+        {
+          "id": "emb_hard_12",
+          "max_jaccard": 0.06451612903225806
+        }
+      ]
+    }
+  }
+}
