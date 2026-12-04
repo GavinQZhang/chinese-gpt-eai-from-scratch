@@ -1,0 +1,19 @@
+{
+  "all_files_hash_verified": true,
+  "full_document_copy_verified": true,
+  "all_BOS_EOS_boundaries_verified": true,
+  "no_new_wikipedia_id_repeats_or_B_heldout_overlap": true,
+  "by_source_document_stream_tokens": {
+    "wikibooks": 18888393,
+    "wikinews": 13614346,
+    "wikisource": 402363,
+    "wikipedia": 61094996
+  },
+  "unique_new_document_ids": 108813,
+  "heldout_ids": 1044,
+  "verified_docs": {
+    "replayed_documents": 45412,
+    "new_documents": 108813
+  },
+  "full_stream_tokens": 94000098
+}

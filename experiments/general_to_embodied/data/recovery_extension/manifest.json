@@ -1,0 +1,83 @@
+{
+  "target_requested": 94000538,
+  "stream_tokens": 94000098,
+  "total_prediction_positions": 94000097,
+  "unique_prediction_positions": 61094996,
+  "additional_unique_prediction_positions": 61094996,
+  "replay_prediction_positions": 32905101,
+  "wikipedia_fraction_prediction_positions": 0.6499460952683911,
+  "source_stream_tokens": {
+    "wikibooks": 18888393,
+    "wikinews": 13614346,
+    "wikisource": 402363,
+    "wikipedia": 61094996
+  },
+  "source_prediction_positions": {
+    "wikibooks": 18888392,
+    "wikinews": 13614346,
+    "wikisource": 402363,
+    "wikipedia": 61094996
+  },
+  "source_documents": {
+    "replayed_documents": 45412,
+    "new_documents": 108813
+  },
+  "original_general_manifest_sha256": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+  "original_general_train_sha256": "74a05156a36ef6abd84799a116b6b4ce79b1df972b737b4028c1576d606d52b6",
+  "tokenizer_sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "supplemental_holdout_manifest_sha256": "4dfdd776f5f5247138691a687e934bc0c0b2b4007ed3ea78e29d793adbb039d0",
+  "original_frozen_holdout_unchanged": true,
+  "original_B_unique_prediction_positions": 25999462,
+  "cumulative_independent_if_main_uses_full_streams": 87094458,
+  "mandatory_replay": true,
+  "replay_plan": {
+    "wikibooks": {
+      "available_original_stream_tokens": 5223481,
+      "intended": 18888400,
+      "full_cycles": 3,
+      "continuation_positions": 18888393
+    },
+    "wikinews": {
+      "available_original_stream_tokens": 3764972,
+      "intended": 13614350,
+      "full_cycles": 3,
+      "continuation_positions": 13614346
+    },
+    "wikisource": {
+      "available_original_stream_tokens": 111390,
+      "intended": 402804,
+      "full_cycles": 3,
+      "continuation_positions": 402363
+    }
+  },
+  "duplicate_screening": {
+    "candidate_documents_seen": 130373,
+    "excluded_existing_B_or_heldout_id": 21548,
+    "independent_token_cache_samples": 107,
+    "excluded_budget_document_boundary": 12,
+    "available_cached_wikipedia_tokens": 78001711,
+    "selected_independent_total_positions": 61094996,
+    "selected_independent_documents": 108813
+  },
+  "reference_document_counts": {
+    "heldout:dev": 360,
+    "heldout:test": 360,
+    "heldout:external": 300,
+    "heldout:wikisource_dev": 12,
+    "heldout:wikisource_test": 12,
+    "original_train:wikibooks": 4759,
+    "original_train:wikinews": 7767,
+    "original_train:wikisource": 18,
+    "original_train:wikipedia": 21548
+  },
+  "train_sha256": "5b337c548d8be7818e8e6197c9000491cdf796b33765d2fad12a145414c1b14d",
+  "train_document_provenance_sha256": "e8c466eb8f4d7416937b5e2949d8b11400612154e33dc13621f75e6673138f2f",
+  "wiki_cache_hashes": {
+    "wikipedia.train.jsonl": "7dec0a0daf53900d924b65cbfdd595025ca7dbd96eaae505e2356ea89cb4a984",
+    "wikipedia.encoded.jsonl": "01d0b0e9f11c5735f3db7bd951c835b097879e0c421a5c022154d72f7b31b44d",
+    "wikipedia.u16": "eca491a59168cc55da305293ec337abb2260830af5bfb5636ff88144253ccba6"
+  },
+  "format": "Unsegmented <u2 stream with BOS/EOS for every document. First BOS excluded from target counts.",
+  "replay_seed": 61204,
+  "policy": "New Wikipedia documents drawn only from original deduplicated training candidate pool. Exclude all original B train IDs, core and supplemental heldout IDs, exact normalized text and anchored >=80% shared long-clause document containment against those reference texts. All replay is licensed non-Wikipedia. Prior exact and anchored candidate dedup does not exhaust semantic paraphrases."
+}
