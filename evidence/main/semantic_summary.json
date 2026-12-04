@@ -1,0 +1,66 @@
+{
+  "test": {
+    "n": 120,
+    "correct": 20,
+    "critical": 5,
+    "topics": {
+      "ai": {
+        "n": 60,
+        "correct": 10
+      },
+      "embodied": {
+        "n": 60,
+        "correct": 10
+      }
+    },
+    "pairs": 60,
+    "pairs_both": 2,
+    "disagreement": [
+      "ai27b",
+      "emb08a",
+      "emb08b",
+      "emb16b",
+      "emb20b"
+    ]
+  },
+  "boundary": {
+    "n": 24,
+    "correct": 10,
+    "critical": 1,
+    "topics": {
+      "ai": {
+        "n": 12,
+        "correct": 5
+      },
+      "embodied": {
+        "n": 12,
+        "correct": 5
+      }
+    },
+    "pairs": 0,
+    "pairs_both": 0,
+    "disagreement": []
+  },
+  "hard": {
+    "n": 24,
+    "correct": 1,
+    "critical": 2,
+    "topics": {
+      "ai": {
+        "n": 12,
+        "correct": 0
+      },
+      "embodied": {
+        "n": 12,
+        "correct": 1
+      }
+    },
+    "pairs": 0,
+    "pairs_both": 0,
+    "disagreement": [
+      "emb_hard_07",
+      "emb_hard_08"
+    ]
+  },
+  "method": "LLM source-based semantic review; 168 frozen outputs; human reviews received 0"
+}

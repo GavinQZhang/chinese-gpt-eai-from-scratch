@@ -1,0 +1,21 @@
+{
+  "checkpoint_lineage": true,
+  "source_mix": true,
+  "pretraining_from_random": true,
+  "tokenizer_sha256": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "qa_train_frozen": true,
+  "trained_continuation_branches": [
+    "general_continuation",
+    "dapt_40_40_20"
+  ],
+  "matched_sft_steps": 1200,
+  "matched_sft_targets": 698555,
+  "tested_weights": [
+    "random",
+    "B",
+    "DAPT",
+    "sft_from_base",
+    "sft_from_dapt"
+  ],
+  "per_model_acceptance_outputs": 168
+}

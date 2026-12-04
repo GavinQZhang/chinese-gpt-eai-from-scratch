@@ -1,0 +1,55 @@
+{
+  "step": 1200,
+  "analysis_only": true,
+  "models": {
+    "sft_from_base": {
+      "n": 120,
+      "correct": 25,
+      "critical": 0,
+      "pairs": 60,
+      "pairs_both": 4,
+      "topics": {
+        "ai": {
+          "n": 60,
+          "correct": 11
+        },
+        "embodied": {
+          "n": 60,
+          "correct": 14
+        }
+      },
+      "reasons": {
+        "missing_fact": 95,
+        "correct": 25
+      }
+    },
+    "sft_from_dapt": {
+      "n": 120,
+      "correct": 25,
+      "critical": 0,
+      "pairs": 60,
+      "pairs_both": 3,
+      "topics": {
+        "ai": {
+          "n": 60,
+          "correct": 11
+        },
+        "embodied": {
+          "n": 60,
+          "correct": 14
+        }
+      },
+      "reasons": {
+        "missing_fact": 94,
+        "correct": 25,
+        "format": 1
+      }
+    }
+  },
+  "both_correct": 17,
+  "base_only": 8,
+  "dapt_only": 8,
+  "both_wrong": 87,
+  "paired_question_discordance_p_unadjusted": 1,
+  "caution": "exploratory question-level p-value; paraphrase-pair dependence precludes an independent-sample inference"
+}
