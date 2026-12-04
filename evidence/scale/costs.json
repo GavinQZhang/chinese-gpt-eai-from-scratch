@@ -1,0 +1,3986 @@
+{
+  "L_25M_seed17": {
+    "base": {
+      "train_s": 97.9467530407419,
+      "data_s": 0.9809724599763285,
+      "validation_s": 1.628409106982872,
+      "checkpoint_s": 2.1326761380478274,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 104.27089364401763,
+      "peak_allocated_mib": 2784.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 255177.34099468915,
+      "processed_positions_per_training_s": 255177.34099468915,
+      "checkpoint_sha256": "7c673081cf65aac9a589a5d672cf00aa1129540fbada6f8fc93ed77ca61c1952",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 140669.97265625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.468645673375967,
+            "ppl": 237.13881177649742,
+            "bpb": 2.6971077407556376
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 141596.521484375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.501457824398749,
+            "ppl": 245.04891027565722,
+            "bpb": 2.2193075206430994
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 124381.50244140625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.075553025438923,
+            "ppl": 160.06068513830004,
+            "bpb": 2.0760638254241375
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16338.16015625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.508482857805125,
+            "ppl": 246.7764479568499,
+            "bpb": 2.884006195359296
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 262499.7333984375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.245169112385356,
+            "ppl": 189.64788432389844,
+            "bpb": 2.1648815746038506
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 71392.1884765625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.394603935058372,
+            "ppl": 220.21491041630048,
+            "bpb": 2.7431527491769496
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 77912.9296875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.996660661033797,
+            "ppl": 147.91838382824207,
+            "bpb": 3.524538984111587
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3300497544520815,
+            "ce": 5.358799953609786,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.1648815746038506,
+            "ce": 5.245169112385356,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.7431527491769496,
+            "ce": 5.394603935058372,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.524538984111587,
+            "ce": 4.996660661033797,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.564432441376702,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.751484615233494,
+      "data_s": 0.2299094123300165,
+      "validation_s": 0.4313933899975382,
+      "checkpoint_s": 0.7272220120066777,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.475342930993065,
+      "peak_allocated_mib": 2784.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 253129.32659978158,
+      "processed_positions_per_training_s": 253129.32659978158,
+      "checkpoint_sha256": "eee0ad088b0d81676426e66a60ef17acfb0a029a60f6112b99a8984769d269c7",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 142258.837890625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.530413944354274,
+            "ppl": 252.2483061773471,
+            "bpb": 2.7275715322935965
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 143044.765625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.55772653760976,
+            "ppl": 259.23280983209895,
+            "bpb": 2.2420065183255464
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 125659.48681640625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.127702881596599,
+            "ppl": 168.62931130206937,
+            "bpb": 2.097394787651777
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16437.98828125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.542140351062036,
+            "ppl": 255.22368355462072,
+            "bpb": 2.9016278203291654
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 265736.5576171875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.3098460939373275,
+            "ppl": 202.31908785763517,
+            "bpb": 2.191576234520961
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 51304.85009765625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.87674551138403,
+            "ppl": 48.26687518396901,
+            "bpb": 1.9713226838213527
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 55214.0576171875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.5409515562872764,
+            "ppl": 34.49973201366453,
+            "bpb": 2.497712501933836
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3543696700495413,
+            "ce": 5.414732477079058,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.191576234520961,
+            "ce": 5.3098460939373275,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.9713226838213527,
+            "ce": 3.87674551138403,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.497712501933836,
+            "ce": 3.5409515562872764,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.067207371052382,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 31.143737573584076,
+      "data_s": 0.3299687091202941,
+      "validation_s": 0.8371059900091495,
+      "checkpoint_s": 1.1682414769893512,
+      "prediction_tokens": 698322,
+      "processed_positions": 1618432,
+      "wall_s": 34.24659779298236,
+      "peak_allocated_mib": 1006.52099609375,
+      "peak_reserved_mib": 1792.0,
+      "estimated_train_flops": 354633604005888,
+      "effective_prediction_tokens_per_training_s": 22422.549584810025,
+      "processed_positions_per_training_s": 51966.53086920254,
+      "checkpoint_sha256": "7ab830d2d71925ae7647fb49fe2482ee53d5fcc59ceb0c1887f0b76c3212ceaf",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 202939.341796875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.889411880296816,
+            "ppl": 2668.8738417332443,
+            "bpb": 3.8910171042809742
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 202108.8759765625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.852547827203454,
+            "ppl": 2572.279699234997,
+            "bpb": 3.1677455331627242
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 192727.1279296875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.864487387973863,
+            "ppl": 2603.175664122215,
+            "bpb": 3.2168273466643487
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 23796.734375,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 8.023174098111935,
+            "ppl": 3050.8456641726516,
+            "bpb": 4.200591052510024
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 399058.150390625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.973827086892559,
+            "ppl": 2903.9497930266375,
+            "bpb": 3.291102911959372
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 87682.638671875,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.625558309798625,
+            "ppl": 754.1251304920661,
+            "bpb": 3.3690922839101107
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 98615.37109375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.32433599010774,
+            "ppl": 557.9871816185819,
+            "bpb": 4.461053142868994
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.42397463720408,
+            "ce": 7.8746795393324085,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.291102911959372,
+            "ce": 7.973827086892559,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.3690922839101107,
+            "ce": 6.625558309798625,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.461053142868994,
+            "ce": 6.32433599010774,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.614774233634822,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "L_25M_seed43": {
+    "base": {
+      "train_s": 97.89056003911537,
+      "data_s": 0.9864776530885138,
+      "validation_s": 1.6214049319678452,
+      "checkpoint_s": 2.0948530299647246,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 104.13859895497444,
+      "peak_allocated_mib": 2794.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 255323.82274667663,
+      "processed_positions_per_training_s": 255323.82274667663,
+      "checkpoint_sha256": "fd850254a0bdee9ad3d01b76b87bc60fda6ac192a608a6406e121423b47e4758",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 141173.119140625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.4882058523743344,
+            "ppl": 241.82295134120946,
+            "bpb": 2.7067547197954216
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 142214.005859375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.525448980471482,
+            "ppl": 250.99900637823086,
+            "bpb": 2.2289856377532598
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 125120.9970703125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.10572908962346,
+            "ppl": 164.9643004568243,
+            "bpb": 2.088406802619568
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16387.279296875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.525043593012475,
+            "ppl": 250.8972751504971,
+            "bpb": 2.892676688518774
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 263528.8369140625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.26573226459782,
+            "ppl": 193.58801454764944,
+            "bpb": 2.1733687727068483
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 71353.42041015625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.391674505830153,
+            "ppl": 219.57075039249588,
+            "bpb": 2.7416631362345267
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 77331.044921875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.959343610714744,
+            "ppl": 142.50022956854548,
+            "bpb": 3.498216324330576
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3405669662045328,
+            "ce": 5.382988121155758,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.1733687727068483,
+            "ce": 5.26573226459782,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.7416631362345267,
+            "ce": 5.391674505830153,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.498216324330576,
+            "ce": 4.959343610714744,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.689490060041604,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.653804246598156,
+      "data_s": 0.22807282689609565,
+      "validation_s": 0.440105974994367,
+      "checkpoint_s": 0.7406782750040293,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.391427113005193,
+      "peak_allocated_mib": 2793.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 254387.39173691455,
+      "processed_positions_per_training_s": 254387.39173691455,
+      "checkpoint_sha256": "10231c265262988dee464544a83645f566fc62c5659b9d4b2c2dcbc50b123347",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 142454.7099609375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.538028611007173,
+            "ppl": 254.17642461571117,
+            "bpb": 2.7313270464737878
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 143465.724609375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.57408208133402,
+            "ppl": 263.50756607703414,
+            "bpb": 2.2486044024410035
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 126660.806640625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.168563071926263,
+            "ppl": 175.66224203970268,
+            "bpb": 2.1141079147963855
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16614.705078125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.601721199637559,
+            "ppl": 270.8922660634499,
+            "bpb": 2.9328218061964533
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 267180.9365234375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.338707119918425,
+            "ppl": 208.2433025526835,
+            "bpb": 2.203488281974894
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 51367.751953125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.8814985607620525,
+            "ppl": 48.496836099905906,
+            "bpb": 1.9737396064768904
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 55233.3369140625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.5421879634491438,
+            "ppl": 34.54241411019629,
+            "bpb": 2.4985846374535083
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3642568281056753,
+            "ce": 5.437471606160446,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.203488281974894,
+            "ce": 5.338707119918425,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.9737396064768904,
+            "ce": 3.8814985607620525,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.4985846374535083,
+            "ce": 3.5421879634491438,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.296013305479387,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 31.300957732193638,
+      "data_s": 0.3388984181219712,
+      "validation_s": 0.9109841210010927,
+      "checkpoint_s": 1.1774362389696762,
+      "prediction_tokens": 698592,
+      "processed_positions": 1620432,
+      "wall_s": 34.39292932400713,
+      "peak_allocated_mib": 1009.77099609375,
+      "peak_reserved_mib": 1418.0,
+      "estimated_train_flops": 355081753264128,
+      "effective_prediction_tokens_per_training_s": 22318.55031328593,
+      "processed_positions_per_training_s": 51769.40635057165,
+      "checkpoint_sha256": "b87158cedddb51b45e3771d48213a6cc6ed95c1825b8c68d5dc1fd422a689491",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 203096.2705078125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.895512596035163,
+            "ppl": 2685.2056495877077,
+            "bpb": 3.8940259457062205
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 196932.1416015625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.6514158676494874,
+            "ppl": 2103.621932109721,
+            "bpb": 3.086608190166082
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 183480.142578125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.487151823150453,
+            "ppl": 1784.9609605789512,
+            "bpb": 3.0624850095338796
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 23878.892578125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 8.050874099165544,
+            "ppl": 3136.535416393515,
+            "bpb": 4.215093589181599
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 383299.44140625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.658942600932143,
+            "ppl": 2119.5150699941414,
+            "bpb": 3.1611380610311817
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 88369.93359375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.677492337445217,
+            "ppl": 794.3247140806818,
+            "bpb": 3.3955007047005124
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 97596.076171875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.258967239907331,
+            "ppl": 522.6788594018324,
+            "bpb": 4.4149434059759685
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.3458375642165867,
+            "ce": 7.694974817448026,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.1611380610311817,
+            "ce": 7.658942600932143,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.3955007047005124,
+            "ce": 6.677492337445217,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.4149434059759685,
+            "ce": 6.258967239907331,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.612712773540918,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "L_25M_seed97": {
+    "base": {
+      "train_s": 98.43068439641502,
+      "data_s": 1.009335523151094,
+      "validation_s": 1.6213246720435563,
+      "checkpoint_s": 2.097293392987922,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 104.82453981999424,
+      "peak_allocated_mib": 2794.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 253922.76964509563,
+      "processed_positions_per_training_s": 253922.76964509563,
+      "checkpoint_sha256": "fb56b730b3dbc5193117aff3547cd68524a54942e34ab0a12122e031968bf457",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 141394.3212890625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.496805243908661,
+            "ppl": 243.91144861439668,
+            "bpb": 2.710995895190262
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 142384.564453125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.532075703361761,
+            "ppl": 252.667830549922,
+            "bpb": 2.2316588811765556
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 125108.1357421875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.105204265983331,
+            "ppl": 164.87774600706464,
+            "bpb": 2.0881921329336173
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16406.619140625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.531564106751517,
+            "ppl": 252.53859960417066,
+            "bpb": 2.8960905508300057
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 263777.5986328125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.270702925964363,
+            "ppl": 194.5526705154793,
+            "bpb": 2.175420354452919
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 71533.63720703125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.405292217548077,
+            "ppl": 222.58125312955025,
+            "bpb": 2.7485877341820713
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 77318.962890625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.958568773848842,
+            "ppl": 142.3898579028161,
+            "bpb": 3.4976697707570077
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.342760695881254,
+            "ce": 5.388033403329406,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.175420354452919,
+            "ce": 5.270702925964363,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.7485877341820713,
+            "ce": 5.405292217548077,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.4976697707570077,
+            "ce": 4.958568773848842,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.90063291887292,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.73327560230973,
+      "data_s": 0.22876250863191672,
+      "validation_s": 0.4281000109913293,
+      "checkpoint_s": 0.7196678330074064,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.476492380024865,
+      "peak_allocated_mib": 2793.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 253362.9033901903,
+      "processed_positions_per_training_s": 253362.9033901903,
+      "checkpoint_sha256": "9534b8a95984957dc840bfafb97776bbc8acfca5b6a50eda32f9a7fb78cd85af",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 142739.1162109375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.549085107139039,
+            "ppl": 257.0023187271215,
+            "bpb": 2.7367800531383213
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 143497.16015625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.575303448451706,
+            "ppl": 263.82960217562,
+            "bpb": 2.249097106250842
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 126739.9130859375,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.1717911158874355,
+            "ppl": 176.23020368871798,
+            "bpb": 2.1154282882140367
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16441.560546875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.5433447561952125,
+            "ppl": 255.53126145622304,
+            "bpb": 2.902258395381402
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 266371.5966796875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.322535201208638,
+            "ppl": 204.90269362568452,
+            "bpb": 2.196813513613634
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 51334.759765625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.879005573947786,
+            "ppl": 48.37608470533143,
+            "bpb": 1.97247192423079
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 55144.404296875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.5364845954514847,
+            "ppl": 34.34596674930366,
+            "bpb": 2.49456160202802
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.365478649846112,
+            "ce": 5.440281631256889,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.196813513613634,
+            "ce": 5.322535201208638,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.97247192423079,
+            "ce": 3.879005573947786,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.49456160202802,
+            "ce": 3.5364845954514847,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.439124587804936,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 31.076031863543903,
+      "data_s": 0.33537082743714564,
+      "validation_s": 0.8322110300068744,
+      "checkpoint_s": 1.1720073280157521,
+      "prediction_tokens": 698865,
+      "processed_positions": 1619024,
+      "wall_s": 34.083145582000725,
+      "peak_allocated_mib": 1005.02099609375,
+      "peak_reserved_mib": 1672.0,
+      "estimated_train_flops": 354764981600256,
+      "effective_prediction_tokens_per_training_s": 22488.875126294894,
+      "processed_positions_per_training_s": 52098.801002302964,
+      "checkpoint_sha256": "5554f7d3eb404a26972a6f1be757cc4965656983feeb1f6d66c868ecb5230775",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 197855.6044921875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.691777961053823,
+            "ppl": 2190.265308821974,
+            "bpb": 3.7935450782506086
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 192879.564453125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.493960853723094,
+            "ppl": 1797.1562863861209,
+            "bpb": 3.0230902813274376
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 183014.4453125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.468148425385619,
+            "ppl": 1751.360906206555,
+            "bpb": 3.0547120109144235
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 22597.203125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.618746839177343,
+            "ppl": 2036.009083648373,
+            "bpb": 3.988850224690822
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 379007.646484375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.573185598936479,
+            "ppl": 1945.3274544707895,
+            "bpb": 3.1257428717559117
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 88405.7958984375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.6802021987636016,
+            "ppl": 796.4801430353754,
+            "bpb": 3.3968786674972073
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 99372.50390625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.372891932678125,
+            "ppl": 585.7493294866301,
+            "bpb": 4.4953034800660365
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.285019458144711,
+            "ce": 7.555101381967143,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.1257428717559117,
+            "ce": 7.573185598936479,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.3968786674972073,
+            "ce": 6.6802021987636016,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.4953034800660365,
+            "ce": 6.372891932678125,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.6904450155422657,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "L_50M_seed17": {
+    "base": {
+      "train_s": 195.85144575554295,
+      "data_s": 1.971005339146359,
+      "validation_s": 2.815641451976262,
+      "checkpoint_s": 3.433433009980945,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 207.18492585798958,
+      "peak_allocated_mib": 2784.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 12265292726009856,
+      "effective_prediction_tokens_per_training_s": 255232.14192859875,
+      "processed_positions_per_training_s": 255232.14192859875,
+      "checkpoint_sha256": "0d64708a17568df87d90f876ff50ad1f485e273d8ccef68f8db629abece58d98",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 122548.0859375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.764144381973331,
+            "ppl": 117.23076960453331,
+            "bpb": 2.349651350288601
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 120837.1552734375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.694892970449821,
+            "ppl": 109.38710036311083,
+            "bpb": 1.893936409313915
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 105015.46533203125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.285296063495929,
+            "ppl": 72.62404486580071,
+            "bpb": 1.7528234054626983
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 14917.97265625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.029660369605529,
+            "ppl": 152.88108081550695,
+            "bpb": 2.6333152051008235
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 223490.291015625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.465697378724074,
+            "ppl": 86.9816675578023,
+            "bpb": 1.8431638267159438
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 61371.04541015625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.637376863394004,
+            "ppl": 103.27309253984703,
+            "bpb": 2.3581032537194395
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 69665.07421875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.467714629561342,
+            "ppl": 87.15730849586357,
+            "bpb": 3.1514316160338707
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.0013671506034405,
+            "ce": 4.602874326317494,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.8431638267159438,
+            "ce": 4.465697378724074,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.3581032537194395,
+            "ce": 4.637376863394004,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.1514316160338707,
+            "ce": 4.467714629561342,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 5.969728778602496,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.842250263725873,
+      "data_s": 0.2346220058389008,
+      "validation_s": 0.47955072901095264,
+      "checkpoint_s": 0.7084672529890668,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.602685434016166,
+      "peak_allocated_mib": 2784.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 251971.42126263992,
+      "processed_positions_per_training_s": 251971.42126263992,
+      "checkpoint_sha256": "2a79f7b54693172af92ee5943230a35862d94929c0f0983818e45b2252141dc6",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 124350.15478515625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.834201095718083,
+            "ppl": 125.73809037134183,
+            "bpb": 2.3842029588985305
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 122744.73828125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.769008403187893,
+            "ppl": 117.80237156998604,
+            "bpb": 1.9238348366983506
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 106712.4189453125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.3545425179675386,
+            "ppl": 77.83121081043576,
+            "bpb": 1.7811474242340233
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15002.439453125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.058138723238368,
+            "ppl": 157.29746956264503,
+            "bpb": 2.6482252539166
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 227272.8994140625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.541280010671432,
+            "ppl": 93.81080212898375,
+            "bpb": 1.874359664973385
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 42332.2490234375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.198749359485983,
+            "ppl": 24.501867998623904,
+            "bpb": 1.6265620618368961
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 44258.404296875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 2.838350817474187,
+            "ppl": 17.087561778671315,
+            "bpb": 2.0021127679907296
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.031615118250558,
+            "ce": 4.672440569404986,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.874359664973385,
+            "ce": 4.541280010671432,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.6265620618368961,
+            "ce": 3.198749359485983,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.0021127679907296,
+            "ce": 2.838350817474187,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 5.692511900470405,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 30.980896701163147,
+      "data_s": 0.3278775006183423,
+      "validation_s": 0.8265940839773975,
+      "checkpoint_s": 1.1637318929715548,
+      "prediction_tokens": 698322,
+      "processed_positions": 1618432,
+      "wall_s": 33.932592427998316,
+      "peak_allocated_mib": 1006.52099609375,
+      "peak_reserved_mib": 1792.0,
+      "estimated_train_flops": 354633604005888,
+      "effective_prediction_tokens_per_training_s": 22540.40632638571,
+      "processed_positions_per_training_s": 52239.67581090826,
+      "checkpoint_sha256": "7f10a8f153e9ee58dec075d94a019b5aac301f82357147aa1b24e0804f5600f1",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 186574.6943359375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.253224520310131,
+            "ppl": 1412.6526391682075,
+            "bpb": 3.57725279119983
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 181431.125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.0491539746678065,
+            "ppl": 1151.8838075506558,
+            "bpb": 2.8436536150054392
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 166314.029296875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 6.78666568582694,
+            "ppl": 885.9545805707858,
+            "bpb": 2.775963733405025
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 22652.4765625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.637382522757923,
+            "ppl": 2074.307252607278,
+            "bpb": 3.9986070721365747
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 346566.62109375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 6.924961457334253,
+            "ppl": 1017.355057292322,
+            "bpb": 2.8581960166784666
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 82161.0751953125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.208332718400522,
+            "ppl": 496.87213452612554,
+            "bpb": 3.1569333299167064
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 90292.37890625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.790571340104534,
+            "ppl": 327.19991341501964,
+            "bpb": 4.084546822968585
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.0681222278414375,
+            "ce": 7.056267026406098,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.8581960166784666,
+            "ce": 6.924961457334253,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.1569333299167064,
+            "ce": 6.208332718400522,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.084546822968585,
+            "ce": 5.790571340104534,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.575097099915936,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "L_50M_seed43": {
+    "base": {
+      "train_s": 196.32147963912576,
+      "data_s": 1.9919717955926899,
+      "validation_s": 2.8232702479872387,
+      "checkpoint_s": 3.4669846469769254,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 207.68517514198902,
+      "peak_allocated_mib": 2794.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 12265292726009856,
+      "effective_prediction_tokens_per_training_s": 254621.06383818106,
+      "processed_positions_per_training_s": 254621.06383818106,
+      "checkpoint_sha256": "b08e32a5474fba6b929b5a81271185525471b3365154eb1c78d9feadf701dfae",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 123677.2578125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.808041745228006,
+            "ppl": 122.49151291131129,
+            "bpb": 2.3713013026359167
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 121835.1826171875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.733669384458291,
+            "ppl": 113.71205098548747,
+            "bpb": 1.909578951705299
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 105581.98046875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.308413468895372,
+            "ppl": 74.32248042604024,
+            "bpb": 1.7622791650315384
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 14950.89453125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.040760125168577,
+            "ppl": 154.5874762090477,
+            "bpb": 2.6391265627172764
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 225278.232421875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.501423338965652,
+            "ppl": 90.14534741692928,
+            "bpb": 1.857909294670331
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 63329.818359375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.7853875139319175,
+            "ppl": 119.74775801848459,
+            "bpb": 2.433366577555308
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 70731.70703125,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.536119222166998,
+            "ppl": 93.32791153963059,
+            "bpb": 3.199682772093171
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.016387022951686,
+            "ce": 4.637418005519713,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.857909294670331,
+            "ce": 4.501423338965652,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.433366577555308,
+            "ce": 4.7853875139319175,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.199682772093171,
+            "ce": 4.536119222166998,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.430812541367247,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.5905891925795,
+      "data_s": 0.22594334694440477,
+      "validation_s": 0.4333015870070085,
+      "checkpoint_s": 0.7221380450064316,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.291758614999708,
+      "peak_allocated_mib": 2794.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 255208.25080104137,
+      "processed_positions_per_training_s": 255208.25080104137,
+      "checkpoint_sha256": "de2fdcda47d989563af276cde50c10f07223e1b4fe862620b14b6b3d6fa3f148",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 125390.7333984375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.87465433263762,
+            "ppl": 130.92888754462072,
+            "bpb": 2.40415428596393
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 123610.5966796875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.8026496495332776,
+            "ppl": 121.83280445738893,
+            "bpb": 1.9374058343141103
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 107745.65185546875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.396704964313586,
+            "ppl": 81.18292682741209,
+            "bpb": 1.7983932158180542
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15118.48046875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.097262464177343,
+            "ppl": 163.57350549100593,
+            "bpb": 2.6687087725489143
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 229201.060546875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.579807787772749,
+            "ppl": 97.49565254940002,
+            "bpb": 1.8902615497305675
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 42739.1484375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.2294958770968716,
+            "ppl": 25.26691612864564,
+            "bpb": 1.642196646938465
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 44964.9091796875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 2.88365992302235,
+            "ppl": 17.879591505258833,
+            "bpb": 2.0340728548713716
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.0484477223586968,
+            "ce": 4.711153286994588,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.8902615497305675,
+            "ce": 4.579807787772749,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.642196646938465,
+            "ce": 3.2294958770968716,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.0340728548713716,
+            "ce": 2.88365992302235,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.181838781498204,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 31.060911768494407,
+      "data_s": 0.3347790896950755,
+      "validation_s": 0.8306721840053797,
+      "checkpoint_s": 1.1650332779972814,
+      "prediction_tokens": 698592,
+      "processed_positions": 1620432,
+      "wall_s": 34.05264761901344,
+      "peak_allocated_mib": 1009.77099609375,
+      "peak_reserved_mib": 1418.0,
+      "estimated_train_flops": 355081753264128,
+      "effective_prediction_tokens_per_training_s": 22491.033270587806,
+      "processed_positions_per_training_s": 52169.49238572033,
+      "checkpoint_sha256": "70bbaf1668ee0cf98a2ac6536ad00de4bcb86593a1e385d309d359b008ef1084",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 189774.171875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.377606495159974,
+            "ppl": 1599.756157674212,
+            "bpb": 3.6385973374027816
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 183722.482421875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.138180216872912,
+            "ppl": 1259.1349504132172,
+            "bpb": 2.8795671156023426
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 169885.275390625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 6.932395143663797,
+            "ppl": 1024.9459348194957,
+            "bpb": 2.8355717513288665
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 21845.0078125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.365140867329737,
+            "ppl": 1579.9379724853525,
+            "bpb": 3.8560729767862982
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 353261.837890625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.058742714515146,
+            "ppl": 1162.9820457404976,
+            "bpb": 2.913412649830366
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 81156.337890625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.132411809779734,
+            "ppl": 460.5455706105154,
+            "bpb": 3.1183275950545655
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 89625.76171875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.7478202859456164,
+            "ppl": 313.50656032971307,
+            "bpb": 4.054391131554513
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.1135933551283164,
+            "ce": 7.160844482029063,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.913412649830366,
+            "ce": 7.058742714515146,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.1183275950545655,
+            "ce": 6.132411809779734,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.054391131554513,
+            "ce": 5.7478202859456164,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.5833743350769134,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "L_50M_seed97": {
+    "base": {
+      "train_s": 196.29258069660864,
+      "data_s": 1.9949040620122105,
+      "validation_s": 2.967825146042742,
+      "checkpoint_s": 3.468699537042994,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 207.88837972999318,
+      "peak_allocated_mib": 2794.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 12265292726009856,
+      "effective_prediction_tokens_per_training_s": 254658.55012248887,
+      "processed_positions_per_training_s": 254658.55012248887,
+      "checkpoint_sha256": "b34f992d9fe50d32660ae0c8d6336a884c0b21b45b95d4199ea11c3b3a6ca4cc",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 123546.04736328125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.80294084528559,
+            "ppl": 121.86828681844496,
+            "bpb": 2.368785565186243
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 121828.279296875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.733401169355622,
+            "ppl": 113.68155578587704,
+            "bpb": 1.9094707527853938
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 105577.11376953125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.308214876745746,
+            "ppl": 74.30772203038613,
+            "bpb": 1.762197934478772
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 14901.28125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.024032788267026,
+            "ppl": 152.0231464101313,
+            "bpb": 2.630368844031163
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 224779.9501953125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.491466854400202,
+            "ppl": 89.25226999020254,
+            "bpb": 1.8537998733110324
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 63292.9267578125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.782599875911478,
+            "ppl": 119.41440945879825,
+            "bpb": 2.431949065353942
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 70799.828125,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.540487919258641,
+            "ppl": 93.73652481928347,
+            "bpb": 3.2027643588275576
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.015326106387993,
+            "ce": 4.634978040612767,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.8537998733110324,
+            "ce": 4.491466854400202,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.431949065353942,
+            "ce": 4.782599875911478,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.2027643588275576,
+            "ce": 4.540487919258641,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.494009136251891,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 19.744847581285285,
+      "data_s": 0.23107978299958631,
+      "validation_s": 0.4622153459931724,
+      "checkpoint_s": 0.7409592159965541,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 21.506348288006848,
+      "peak_allocated_mib": 2793.849609375,
+      "peak_reserved_mib": 3118.0,
+      "estimated_train_flops": 1226755402629120,
+      "effective_prediction_tokens_per_training_s": 253214.4135029351,
+      "processed_positions_per_training_s": 253214.4135029351,
+      "checkpoint_sha256": "23f5a2b9e8bcaa8406ffa0fac55054ddf196120afa194a4642f00bde969a4ac8",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 125113.33349609375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.863870213275813,
+            "ppl": 129.5245208328582,
+            "bpb": 2.3988356141125857
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 123561.1103515625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.800726954369512,
+            "ppl": 121.59878216233183,
+            "bpb": 1.9366302122929937
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 107707.43798828125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.3951455965184545,
+            "ppl": 81.05643143785373,
+            "bpb": 1.797755384422386
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 14990.87109375,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.05423839978085,
+            "ppl": 156.6851534440013,
+            "bpb": 2.64618321125154
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 228570.5478515625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.567209124636585,
+            "ppl": 96.27504283618559,
+            "bpb": 1.8850616003859941
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 42594.9130859375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.2185970293136994,
+            "ppl": 24.993031082634197,
+            "bpb": 1.6366545896124443
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 45179.4365234375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 2.897417849255275,
+            "ppl": 18.12727752240663,
+            "bpb": 2.043777405698012
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.0457335966893564,
+            "ce": 4.704911164274606,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.8850616003859941,
+            "ce": 4.567209124636585,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.6366545896124443,
+            "ce": 3.2185970293136994,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.043777405698012,
+            "ce": 2.897417849255275,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.338269393851645,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 31.235640489438083,
+      "data_s": 0.333724658441497,
+      "validation_s": 0.8580039210210089,
+      "checkpoint_s": 1.1938900329987518,
+      "prediction_tokens": 698865,
+      "processed_positions": 1619024,
+      "wall_s": 34.26756473802379,
+      "peak_allocated_mib": 1005.02099609375,
+      "peak_reserved_mib": 1672.0,
+      "estimated_train_flops": 354764981600256,
+      "effective_prediction_tokens_per_training_s": 22373.96093210613,
+      "processed_positions_per_training_s": 51832.58529779312,
+      "checkpoint_sha256": "f470979217080d2968aba8b33dd47a25192548986dcf7f208e8a0d8e49b16c03",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 177234.439453125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 6.890115439611437,
+            "ppl": 982.5148318022793,
+            "bpb": 3.398169272028157
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 172964.5439453125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 6.720201412126525,
+            "ppl": 828.9844621913429,
+            "bpb": 2.7109529892285846
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 158390.7041015625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 6.4633438383074555,
+            "ppl": 641.2015501490771,
+            "bpb": 2.643714737435477
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 19766.76171875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 6.664451017784896,
+            "ppl": 784.0329266800518,
+            "bpb": 3.4892217185946937
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 331451.353515625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 6.622933971059125,
+            "ppl": 752.1486453153573,
+            "bpb": 2.7335377404530155
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 80441.658203125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.078408508623621,
+            "ppl": 436.3342196938391,
+            "bpb": 3.0908669499702626
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 86403.0625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.541144263451549,
+            "ppl": 254.9695849787601,
+            "bpb": 3.90860622683962
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.910489610956824,
+            "ce": 6.6937332828949865,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.7335377404530155,
+            "ce": 6.622933971059125,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.0908669499702626,
+            "ce": 6.078408508623621,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.90860622683962,
+            "ce": 5.541144263451549,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.604412084628522,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_25M_seed17": {
+    "base": {
+      "train_s": 64.91904743463965,
+      "data_s": 0.9625389863504097,
+      "validation_s": 1.4607405259739608,
+      "checkpoint_s": 1.0387960569933057,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 69.87958839398925,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2128.0,
+      "estimated_train_flops": 3066323181502464,
+      "effective_prediction_tokens_per_training_s": 384999.36440323916,
+      "processed_positions_per_training_s": 384999.36440323916,
+      "checkpoint_sha256": "0a01862a47c4776c6e6d2ccb7a6e5a38a56dcecd5f8602f638861e14a96ce4ff",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 143536.279296875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.580075391551335,
+            "ppl": 265.0915906991394,
+            "bpb": 2.7520643010067745
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 144452.369140625,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.6124162382712335,
+            "ppl": 273.80501754511727,
+            "bpb": 2.2640685367675384
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 127680.22021484375,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.210161601846232,
+            "ppl": 183.12364892245014,
+            "bpb": 2.131123046492345
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16698.11328125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.62984264371207,
+            "ppl": 278.6182718464182,
+            "bpb": 2.9475449924215726
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 268017.357421875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.355420161888563,
+            "ppl": 211.75292817471333,
+            "bpb": 2.2103863925679916
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 72295.28271484375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.4628443943511975,
+            "ppl": 235.76708609060267,
+            "bpb": 2.7778529803278738
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 78634.796875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.04295497178221,
+            "ppl": 154.92714463139995,
+            "bpb": 3.557194013949375
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3817247066808847,
+            "ce": 5.4776453692827305,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.2103863925679916,
+            "ce": 5.355420161888563,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.7778529803278738,
+            "ce": 5.4628443943511975,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.557194013949375,
+            "ce": 5.04295497178221,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.9258905777231465,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.026307127351174,
+      "data_s": 0.22212224209215492,
+      "validation_s": 0.4681991779943928,
+      "checkpoint_s": 0.36521675798576325,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.42022027799976,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 383814.0734070544,
+      "processed_positions_per_training_s": 383814.0734070544,
+      "checkpoint_sha256": "6312d659945f6decdc11d1edfc8ad6a47366045b9e86e6b8fe8d0a8fd05f76f4",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 145513.1435546875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.656927401729483,
+            "ppl": 286.2677042114402,
+            "bpb": 2.789967314645644
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 146208.638671875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.680652679768242,
+            "ppl": 293.14069449904895,
+            "bpb": 2.2915953583173856
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 129345.7939453125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.278127558365808,
+            "ppl": 196.00252824682312,
+            "bpb": 2.1589233005697697
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16774.853515625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.655715952671949,
+            "ppl": 285.9211154506727,
+            "bpb": 2.9610911511845077
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 271468.548828125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.424380546459757,
+            "ppl": 226.87076687883763,
+            "bpb": 2.23884897646891
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 54387.142578125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.109652605268626,
+            "ppl": 60.92554867823755,
+            "bpb": 2.0897557963507585
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 58409.283203125,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.7458656578673124,
+            "ppl": 42.345648200784,
+            "bpb": 2.64225458481837
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.4118866055782013,
+            "ce": 5.547013665862187,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.23884897646891,
+            "ce": 5.424380546459757,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.0897557963507585,
+            "ce": 4.109652605268626,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.64225458481837,
+            "ce": 3.7458656578673124,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.514895902278744,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 24.931599206407554,
+      "data_s": 0.32071067721699364,
+      "validation_s": 0.756955332995858,
+      "checkpoint_s": 0.5867008560162503,
+      "prediction_tokens": 698322,
+      "processed_positions": 1618432,
+      "wall_s": 27.19315884698881,
+      "peak_allocated_mib": 637.69580078125,
+      "peak_reserved_mib": 1176.0,
+      "estimated_train_flops": 173069216907264,
+      "effective_prediction_tokens_per_training_s": 28009.51492195204,
+      "processed_positions_per_training_s": 64914.88919748294,
+      "checkpoint_sha256": "c34672d001f601ee9354ab37cb8bd714e8c6a099878726f2b5a355ffe9249b47",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 203915.642578125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.927366270579832,
+            "ppl": 2772.116177703047,
+            "bpb": 3.909736013119108
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 199533.6220703125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.752491338499981,
+            "ppl": 2327.3634480650708,
+            "bpb": 3.1273823921632693
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 187246.0380859375,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.640824209823615,
+            "ppl": 2081.4586684573965,
+            "bpb": 3.125341939870284
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 23279.82421875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.848895555883344,
+            "ppl": 2562.902170925001,
+            "bpb": 4.109346256351085
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 389492.3828125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.782687583673021,
+            "ppl": 2398.712906859027,
+            "bpb": 3.2122123404958467
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 89655.7939453125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.774655731095096,
+            "ppl": 875.3779457463633,
+            "bpb": 3.4449082300014675
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 100051.35546875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.416427593711922,
+            "ppl": 611.8135588588589,
+            "bpb": 4.526012616611831
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.382126272945572,
+            "ce": 7.7784339497184325,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.2122123404958467,
+            "ce": 7.782687583673021,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.4449082300014675,
+            "ce": 6.774655731095096,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.526012616611831,
+            "ce": 6.416427593711922,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.708382633919074,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_25M_seed43": {
+    "base": {
+      "train_s": 64.73562872112961,
+      "data_s": 0.9448509340872988,
+      "validation_s": 1.513854080985766,
+      "checkpoint_s": 1.0543005349754822,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 69.71868659200845,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2128.0,
+      "estimated_train_flops": 3066323181502464,
+      "effective_prediction_tokens_per_training_s": 386090.202470561,
+      "processed_positions_per_training_s": 386090.202470561,
+      "checkpoint_sha256": "3f77160cf814b73dc2e2bbe9dd9f253bf25be1e3f986066c4724836c90d9913f",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 142923.8583984375,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.556267091647067,
+            "ppl": 258.8547495008092,
+            "bpb": 2.740322170724197
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 144307.2158203125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.606776587936611,
+            "ppl": 272.2651990863833,
+            "bpb": 2.261793481900097
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 127243.2763671875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.192331525634028,
+            "ppl": 179.88747663940353,
+            "bpb": 2.1238299739851363
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16621.513671875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.604016747092043,
+            "ppl": 271.51482640026563,
+            "bpb": 2.934023656733411
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 268144.42578125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.357959193167286,
+            "ppl": 212.29125861241633,
+            "bpb": 2.2114343477272773
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 71723.57958984375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.419644823170905,
+            "ppl": 225.7989097172487,
+            "bpb": 2.755886025223652
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 78153.890625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.012113809080998,
+            "ppl": 150.2219412790343,
+            "bpb": 3.5354393086311915
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3747226632779226,
+            "ce": 5.461541614506132,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.2114343477272773,
+            "ce": 5.357959193167286,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.755886025223652,
+            "ce": 5.419644823170905,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.5354393086311915,
+            "ce": 5.012113809080998,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.42901749834531,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.089241106121335,
+      "data_s": 0.21872476077987812,
+      "validation_s": 0.38554162002401426,
+      "checkpoint_s": 0.3665626519941725,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.363058542978251,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 381968.6687306754,
+      "processed_positions_per_training_s": 381968.6687306754,
+      "checkpoint_sha256": "bf48d8eab42e325e9702bb839cc460965331cfa8be3cd3f997b88558c5bf0504",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 144416.9921875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.614313734303931,
+            "ppl": 274.3250547078358,
+            "bpb": 2.768950474436925
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 145713.9609375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.661432937194032,
+            "ppl": 287.56040346949663,
+            "bpb": 2.2838420462678783
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 128806.8017578125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.256133263601261,
+            "ppl": 191.73865321384514,
+            "bpb": 2.1499269292388954
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16763.453125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.651872260620364,
+            "ppl": 284.8242321231415,
+            "bpb": 2.9590787583032054
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 271622.037109375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.4274474904962435,
+            "ppl": 227.56763490575278,
+            "bpb": 2.240114821381184
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 54126.44287109375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.089953367923058,
+            "ppl": 59.73710597387144,
+            "bpb": 2.079738746400158
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 58408.8349609375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.745836911494741,
+            "ppl": 42.344430934500124,
+            "bpb": 2.642234307733803
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.4000915315089797,
+            "ce": 5.519886587457876,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.240114821381184,
+            "ce": 5.4274474904962435,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.079738746400158,
+            "ce": 4.089953367923058,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.642234307733803,
+            "ce": 3.745836911494741,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.171127988783566,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 25.375865014648298,
+      "data_s": 0.3174889092624653,
+      "validation_s": 0.7447229370009154,
+      "checkpoint_s": 0.5873744710115716,
+      "prediction_tokens": 698592,
+      "processed_positions": 1620432,
+      "wall_s": 27.655946074984968,
+      "peak_allocated_mib": 639.64111328125,
+      "peak_reserved_mib": 1014.0,
+      "estimated_train_flops": 173289033105408,
+      "effective_prediction_tokens_per_training_s": 27529.780742320923,
+      "processed_positions_per_training_s": 63857.21231826385,
+      "checkpoint_sha256": "096550fb66b942da58f0050f1d8aba3cec0d17d7328866acd8111a4eabf01c9f",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 200120.28515625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.779819039624072,
+            "ppl": 2391.841952753669,
+            "bpb": 3.8369664825065732
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 203565.865234375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.909156314957456,
+            "ppl": 2722.092908198284,
+            "bpb": 3.1905815970960907
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 191386.98828125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.809801203021709,
+            "ppl": 2464.640423511992,
+            "bpb": 3.1944589446871468
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 23579.84765625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.950049782956844,
+            "ppl": 2835.7161172937194,
+            "bpb": 4.162306286380659
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 397334.57421875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.939387248106742,
+            "ppl": 2805.6408197590877,
+            "bpb": 3.276888275439133
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 90072.3251953125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.806130058584895,
+            "ppl": 903.3680521531061,
+            "bpb": 3.460912905974256
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 102982.78125,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.604423860065414,
+            "ppl": 738.354351216898,
+            "bpb": 4.658621215550229
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.4078945987275056,
+            "ce": 7.8376976211232945,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.276888275439133,
+            "ce": 7.939387248106742,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.460912905974256,
+            "ce": 6.806130058584895,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.658621215550229,
+            "ce": 6.604423860065414,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.7131119813212106,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_25M_seed97": {
+    "base": {
+      "train_s": 65.04776923955069,
+      "data_s": 0.9713136158825364,
+      "validation_s": 1.4732960399996955,
+      "checkpoint_s": 1.0451169320149347,
+      "prediction_tokens": 24993792,
+      "processed_positions": 24993792,
+      "wall_s": 70.0075241450104,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2128.0,
+      "estimated_train_flops": 3066323181502464,
+      "effective_prediction_tokens_per_training_s": 384237.4964152213,
+      "processed_positions_per_training_s": 384237.4964152213,
+      "checkpoint_sha256": "6bc9af6b5a0aea32c0711dd1fa416304441a3d7ff6cb1dab348c80cd5b258d64",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 143195.9013671875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.566842956388737,
+            "ppl": 261.60688979909673,
+            "bpb": 2.745538132474803
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 144841.54296875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.6275368314845755,
+            "ppl": 277.97657053407227,
+            "bpb": 2.2701682374843433
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 127919.9892578125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.21994569729097,
+            "ppl": 184.92414191615669,
+            "bpb": 2.1351250550450116
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16649.283203125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.613379367203304,
+            "ppl": 274.0688541131822,
+            "bpb": 2.9389255244713515
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 268992.0029296875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.374895155051103,
+            "ppl": 215.91723329255097,
+            "bpb": 2.2184244658807404
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 71971.466796875,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 5.43837591029734,
+            "ppl": 230.06822843387678,
+            "bpb": 2.7654107713893588
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 78166.90625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.012948518566024,
+            "ppl": 150.34738530565483,
+            "bpb": 3.536028095086778
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.3830453034673837,
+            "ce": 5.4806825636536685,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.2184244658807404,
+            "ce": 5.374895155051103,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.7654107713893588,
+            "ce": 5.43837591029734,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.536028095086778,
+            "ce": 5.012948518566024,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.725832663577912,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.049823600886157,
+      "data_s": 0.21433435517246835,
+      "validation_s": 0.3940049450029619,
+      "checkpoint_s": 0.3703786410042085,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.329613084992161,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 383122.420111525,
+      "processed_positions_per_training_s": 383122.420111525,
+      "checkpoint_sha256": "35959ace6b798ed248cc33d3a80c24d7b908adc5463ce4e0466268442c5a4ece",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 144680.7265625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.624566596528399,
+            "ppl": 277.1521397898958,
+            "bpb": 2.7740071330178866
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 146137.45703125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.6778870553753205,
+            "ppl": 292.33109748044484,
+            "bpb": 2.2904796956675213
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 129530.85205078125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 5.285679101068361,
+            "ppl": 197.4882524030151,
+            "bpb": 2.1620121235122824
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16723.49609375,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.638400571055294,
+            "ppl": 281.01289867978846,
+            "bpb": 2.9520255574182155
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 271755.1005859375,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 5.430106313909953,
+            "ppl": 228.17350215172868,
+            "bpb": 2.2412122193287303
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 54124.056640625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.089773057323939,
+            "ppl": 59.726335711529046,
+            "bpb": 2.0796470585725375
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 57941.0234375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.7158355311678317,
+            "ppl": 41.09290714935426,
+            "bpb": 2.6210719671802476
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.407645567192067,
+            "ce": 5.537259849977592,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.2412122193287303,
+            "ce": 5.430106313909953,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.0796470585725375,
+            "ce": 4.089773057323939,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.6210719671802476,
+            "ce": 3.7158355311678317,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.480270962852212,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 25.091206919110846,
+      "data_s": 0.31657575658755377,
+      "validation_s": 0.7441084530146327,
+      "checkpoint_s": 0.5793953890097328,
+      "prediction_tokens": 698865,
+      "processed_positions": 1619024,
+      "wall_s": 27.423415555007523,
+      "peak_allocated_mib": 639.78955078125,
+      "peak_reserved_mib": 1006.0,
+      "estimated_train_flops": 173133517750272,
+      "effective_prediction_tokens_per_training_s": 27852.984603451096,
+      "processed_positions_per_training_s": 64525.55292455311,
+      "checkpoint_sha256": "00c623a61f3cb9f34ba34fbc51d4ae7ee010e1d33df6d39d835a5573256b9ec7",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 194217.9140625,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.55036014704739,
+            "ppl": 1901.4274015056876,
+            "bpb": 3.7237985443520185
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 187586.83984375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.288322318896185,
+            "ppl": 1463.1139982938716,
+            "bpb": 2.940134969945901
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 178748.4892578125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.294070401445055,
+            "ppl": 1471.548315687991,
+            "bpb": 2.9835085210694774
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 21968.236328125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.406687905638908,
+            "ppl": 1646.9624084137142,
+            "bpb": 3.877825230351488
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 369187.8203125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.376969594223315,
+            "ppl": 1598.737595874877,
+            "bpb": 3.0447570342844616
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 88981.9931640625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.723741360439965,
+            "ppl": 831.9242245736854,
+            "bpb": 3.4190183041576856
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 99393.91796875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.374265245222215,
+            "ppl": 586.5542989993578,
+            "bpb": 4.496272185753169
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.2088615871503663,
+            "ce": 7.379948557538514,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 3.0447570342844616,
+            "ce": 7.376969594223315,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.4190183041576856,
+            "ce": 6.723741360439965,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.496272185753169,
+            "ce": 6.374265245222215,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.6602376802245353,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_50M_seed17": {
+    "base": {
+      "train_s": 134.92083679916686,
+      "data_s": 1.9728977627237327,
+      "validation_s": 2.693208712997148,
+      "checkpoint_s": 1.7540363750013057,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 144.34870819200296,
+      "peak_allocated_mib": 1962.4033203125,
+      "peak_reserved_mib": 2102.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 370495.6564597046,
+      "processed_positions_per_training_s": 370495.6564597046,
+      "checkpoint_sha256": "59a997a44ca7575924f30b583e8be9339c1cf29a129c812029335ac3f4093446",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 128750.4580078125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.005266026816954,
+            "ppl": 149.196768220858,
+            "bpb": 2.4685712974955654
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 127993.6220703125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.972943588092024,
+            "ppl": 144.4514677898764,
+            "bpb": 2.006103010703836
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 111100.70703125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.53361246352934,
+            "ppl": 93.09425397515858,
+            "bpb": 1.854392769980239
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15403.638671875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.193404811825691,
+            "ppl": 180.0806510312936,
+            "bpb": 2.7190447967159574
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 235793.2080078125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.71152955296752,
+            "ppl": 111.22215003774649,
+            "bpb": 1.9446281519000008
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 66140.6513671875,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.9977823309042995,
+            "ppl": 148.084392508738,
+            "bpb": 2.541369210019635
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 72663.560546875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.660011578713204,
+            "ppl": 105.63730529363998,
+            "bpb": 3.2870738258595105
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.111151597186374,
+            "ce": 4.855363736095803,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.9446281519000008,
+            "ce": 4.71152955296752,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.541369210019635,
+            "ce": 4.9977823309042995,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.2870738258595105,
+            "ce": 4.660011578713204,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.504664895754539,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.67757107084617,
+      "data_s": 0.221078245958779,
+      "validation_s": 0.39823886498925276,
+      "checkpoint_s": 0.36950306699145585,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.97997509900597,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 365538.58679315145,
+      "processed_positions_per_training_s": 365538.58679315145,
+      "checkpoint_sha256": "153695a02ff518d12e4132d34fe96a273290a4522eb377198b6dd3e876af3fbf",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 130915.45703125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.089431910401197,
+            "ppl": 162.29763626064272,
+            "bpb": 2.5100814756421896
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 130009.8427734375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.0512799274783395,
+            "ppl": 156.22228977959148,
+            "bpb": 2.0377041667408187
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 113006.78369140625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.611392462719589,
+            "ppl": 100.62416753089273,
+            "bpb": 1.8862072819853486
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15504.671875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.227468602494943,
+            "ppl": 186.32055466034709,
+            "bpb": 2.7368791416460403
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 239621.421875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.788023455920553,
+            "ppl": 120.06382254275943,
+            "bpb": 1.976200106497523
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 47600.173828125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.596809266142134,
+            "ppl": 36.481645319247846,
+            "bpb": 1.8289752770471295
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 51766.6201171875,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.319862766445681,
+            "ppl": 27.656554890748335,
+            "bpb": 2.341761135289391
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.145240457097233,
+            "ce": 4.933763512993219,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.976200106497523,
+            "ce": 4.788023455920553,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.8289752770471295,
+            "ce": 3.596809266142134,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.341761135289391,
+            "ce": 3.319862766445681,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.14932560307536,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 26.384397294023074,
+      "data_s": 0.3455534520908259,
+      "validation_s": 0.7586547830142081,
+      "checkpoint_s": 0.5918735020095482,
+      "prediction_tokens": 698322,
+      "processed_positions": 1618432,
+      "wall_s": 28.723409118014388,
+      "peak_allocated_mib": 637.69580078125,
+      "peak_reserved_mib": 1176.0,
+      "estimated_train_flops": 173069216907264,
+      "effective_prediction_tokens_per_training_s": 26467.233350757368,
+      "processed_positions_per_training_s": 61340.495367943375,
+      "checkpoint_sha256": "8e6d9d8cacef6bb61472b55dc56f33774d02c170432aa663b677debc87c27eb3",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 185659.267578125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.217636651173074,
+            "ppl": 1363.2633835911267,
+            "bpb": 3.559701038341924
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 186584.23828125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.249368182502526,
+            "ppl": 1407.215463917185,
+            "bpb": 2.9244207337165147
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 169187.072265625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 6.90390403434363,
+            "ppl": 996.1561618929535,
+            "bpb": 2.82391797466466
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 20426.486328125,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 6.88688008365644,
+            "ppl": 979.3411832999794,
+            "bpb": 3.6056760710109077
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 349285.369140625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 6.979286439288355,
+            "ppl": 1074.151621073275,
+            "bpb": 2.8806180110800232
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 84015.375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.348449070575789,
+            "ppl": 571.60550140215,
+            "bpb": 3.228182407940091
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 93556.943359375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 5.999932236219778,
+            "ppl": 403.40145655887517,
+            "bpb": 4.23222558087608
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.0950301663801225,
+            "ce": 7.118151653340491,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.8806180110800232,
+            "ce": 6.979286439288355,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.228182407940091,
+            "ce": 6.348449070575789,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.23222558087608,
+            "ce": 5.999932236219778,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.612180666555615,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_50M_seed43": {
+    "base": {
+      "train_s": 130.1809169097396,
+      "data_s": 1.9163760110677686,
+      "validation_s": 2.5527424280007835,
+      "checkpoint_s": 1.7174048380111344,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 139.238495202997,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2128.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 383985.49638929556,
+      "processed_positions_per_training_s": 383985.49638929556,
+      "checkpoint_sha256": "e0202b8edb27ce12ccbfaa679caced41aaa86f5c5ab274408bdd8e6cf7cecaf9",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 128484.69482421875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.994934293209142,
+            "ppl": 147.66324258690838,
+            "bpb": 2.463475739956572
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 127994.037109375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.972959713628681,
+            "ppl": 144.45379716609656,
+            "bpb": 2.006109515802289
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 110983.294921875,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.528821305879172,
+            "ppl": 92.64929152185283,
+            "bpb": 1.8524330329762981
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15375.728515625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.183994779374578,
+            "ppl": 178.39403426614456,
+            "bpb": 2.714118105903244
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 235641.712890625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.708502435571774,
+            "ppl": 110.88597660750301,
+            "bpb": 1.9433787449631033
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 65858.49853515625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.976462032277184,
+            "ppl": 144.96060738113783,
+            "bpb": 2.5305278514145737
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 72746.947265625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.665359280807093,
+            "ppl": 106.20373533200997,
+            "bpb": 3.2908459820622142
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.108889389610306,
+            "ce": 4.850160963995968,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.9433787449631033,
+            "ce": 4.708502435571774,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.5305278514145737,
+            "ce": 4.976462032277184,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.2908459820622142,
+            "ce": 4.665359280807093,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.297272790398071,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.357500317913946,
+      "data_s": 0.2268328173959162,
+      "validation_s": 0.398588545009261,
+      "checkpoint_s": 0.36969384099938907,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.662436749000335,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 374297.57671761786,
+      "processed_positions_per_training_s": 374297.57671761786,
+      "checkpoint_sha256": "1a0a03556c0f47ffc2c407544311b413684b8098e13a20197844d7887bbdac82",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 130268.13671875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.064266870845158,
+            "ppl": 158.26437130667102,
+            "bpb": 2.4976702083857547
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 129976.33203125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.049977932677364,
+            "ppl": 156.0190215263213,
+            "bpb": 2.037178937438718
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 113112.5986328125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.61571038247011,
+            "ppl": 101.05959400301298,
+            "bpb": 1.8879734495241782
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15532.3193359375,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.236790066061194,
+            "ppl": 188.0654547993266,
+            "bpb": 2.7417594615760175
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 239903.1572265625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.793652983786167,
+            "ppl": 120.74163125887513,
+            "bpb": 1.9785236276059668
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 47608.9892578125,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.5974753859613497,
+            "ppl": 36.505954561767844,
+            "bpb": 1.829313998561324
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 51522.4306640625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.3042025693620536,
+            "ppl": 27.226821428210563,
+            "bpb": 2.330714762748916
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.1422252373940087,
+            "ce": 4.926828914633297,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.9785236276059668,
+            "ce": 4.793652983786167,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.829313998561324,
+            "ce": 3.5974753859613497,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.330714762748916,
+            "ce": 3.3042025693620536,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.062145792951021,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 25.150912622833857,
+      "data_s": 0.32573366214637645,
+      "validation_s": 0.761061872006394,
+      "checkpoint_s": 0.5968548959936015,
+      "prediction_tokens": 698592,
+      "processed_positions": 1620432,
+      "wall_s": 27.484324095014017,
+      "peak_allocated_mib": 639.64111328125,
+      "peak_reserved_mib": 1014.0,
+      "estimated_train_flops": 173289033105408,
+      "effective_prediction_tokens_per_training_s": 27776.009979286657,
+      "processed_positions_per_training_s": 64428.35790097144,
+      "checkpoint_sha256": "1d8aeec983f48273702f17e044135f3ca26cc815553525aa4e562c40980bf216",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 188246.6796875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.318224145220231,
+            "ppl": 1507.524446751199,
+            "bpb": 3.6093102697716715
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 190318.080078125,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.394439353412269,
+            "ppl": 1626.912544906931,
+            "bpb": 2.9829429565354606
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 174483.259765625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.120022025855913,
+            "ppl": 1236.4776676446513,
+            "bpb": 2.912317158350298
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 22162.6171875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.472224270903574,
+            "ppl": 1758.513749746855,
+            "bpb": 3.912137270222288
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 359373.98828125,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.180873362131838,
+            "ppl": 1314.0554034646716,
+            "bpb": 2.963820631547389
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 86590.248046875,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.543014058249584,
+            "ppl": 694.376317824795,
+            "bpb": 3.3271185832841987
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 95214.666015625,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.106244213148528,
+            "ppl": 448.65051119410293,
+            "bpb": 4.307215805864828
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.168589282400625,
+            "ce": 7.287327692077458,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.963820631547389,
+            "ce": 7.180873362131838,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.3271185832841987,
+            "ce": 6.543014058249584,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.307215805864828,
+            "ce": 6.106244213148528,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.6001036351098596,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  },
+  "S_50M_seed97": {
+    "base": {
+      "train_s": 130.13194274919806,
+      "data_s": 1.95155936080846,
+      "validation_s": 2.641312464955263,
+      "checkpoint_s": 1.7075195299985353,
+      "prediction_tokens": 49987584,
+      "processed_positions": 49987584,
+      "wall_s": 139.42684210199513,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 6132646363004928,
+      "effective_prediction_tokens_per_training_s": 384130.006391594,
+      "processed_positions_per_training_s": 384130.006391594,
+      "checkpoint_sha256": "e05144a8202313fb63deff38282f38fba1bcf7f64ca35db065ba650312c7ffee",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 128171.328125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 4.982751938926253,
+            "ppl": 145.875269623861,
+            "bpb": 2.4574674658793225
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 127232.6748046875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 4.943378460046915,
+            "ppl": 140.24325633122015,
+            "bpb": 1.994176333609578
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 110644.8095703125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.51500895985932,
+            "ppl": 91.37838475619269,
+            "bpb": 1.846783340859531
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15286.275390625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.153835263191167,
+            "ppl": 173.09408025588363,
+            "bpb": 2.6983278722277855
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 234452.982421875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.684749678733065,
+            "ppl": 108.28316333671518,
+            "bpb": 1.933575075238758
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 65261.083984375,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 4.931319630072163,
+            "ppl": 138.56224264750256,
+            "bpb": 2.507572967941406
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 71990.08984375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 4.6168209994067855,
+            "ppl": 101.1718948497942,
+            "bpb": 3.256608102681834
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.1006118374064977,
+            "ce": 4.831123711130009,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.933575075238758,
+            "ce": 4.684749678733065,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 2.507572967941406,
+            "ce": 4.931319630072163,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 3.256608102681834,
+            "ce": 4.6168209994067855,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.425520857956695,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "dapt": {
+      "train_s": 13.325674782070564,
+      "data_s": 0.2291757639613934,
+      "validation_s": 0.4184266079973895,
+      "checkpoint_s": 0.3725516769918613,
+      "prediction_tokens": 4999680,
+      "processed_positions": 4999680,
+      "wall_s": 14.6742589569767,
+      "peak_allocated_mib": 1962.2783203125,
+      "peak_reserved_mib": 2126.0,
+      "estimated_train_flops": 613377701314560,
+      "effective_prediction_tokens_per_training_s": 375191.5067540874,
+      "processed_positions_per_training_s": 375191.5067540874,
+      "checkpoint_sha256": "2b5ddf6dcf2e007130816cf322a7431fb2b4bcb9782eda0b6d1e98b2fccb7764",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 129652.263671875,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 5.04032436620437,
+            "ppl": 154.52012800539285,
+            "bpb": 2.4858618890217605
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 128992.615234375,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 5.011757527172858,
+            "ppl": 150.16842945236476,
+            "bpb": 2.0217606908419716
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 112820.3408203125,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 4.603784412809618,
+            "ppl": 99.86151865617988,
+            "bpb": 1.883095345784318
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15396.8857421875,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 5.191128031755731,
+            "ppl": 179.6711133845271,
+            "bpb": 2.717852771979431
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 238309.0009765625,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 4.761799164300094,
+            "ppl": 116.9561600672434,
+            "bpb": 1.9653763399954831
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 46228.05419921875,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 3.493127867554689,
+            "ppl": 32.88865835722872,
+            "bpb": 1.776253350285219
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 49620.630859375,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 3.1822375975998844,
+            "ppl": 24.10062075418331,
+            "bpb": 2.2446832455349988
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.1310578124002624,
+            "ce": 4.901145344390179,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 1.9653763399954831,
+            "ce": 4.761799164300094,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 1.776253350285219,
+            "ce": 3.493127867554689,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.2446832455349988,
+            "ce": 3.1822375975998844,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 6.301910723572239,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    },
+    "sft": {
+      "train_s": 25.660779095836915,
+      "data_s": 0.3296882290451322,
+      "validation_s": 0.7673409830022138,
+      "checkpoint_s": 0.5936546410084702,
+      "prediction_tokens": 698865,
+      "processed_positions": 1619024,
+      "wall_s": 27.97084755601827,
+      "peak_allocated_mib": 639.78955078125,
+      "peak_reserved_mib": 1004.0,
+      "estimated_train_flops": 173133517750272,
+      "effective_prediction_tokens_per_training_s": 27234.753761368866,
+      "processed_positions_per_training_s": 63093.32986162774,
+      "checkpoint_sha256": "716310a1939108d039be08558c0663178ad9dbd83bdf74309c39f0b796459ef3",
+      "lm": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 190774.3125,
+            "target_tokens": 25723,
+            "bytes": 75245,
+            "ce": 7.416487676398554,
+            "ppl": 1663.1816048681483,
+            "bpb": 3.6577733347431907
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 187568.9794921875,
+            "target_tokens": 25738,
+            "bytes": 92047,
+            "ce": 7.287628389625748,
+            "ppl": 1462.0990528553716,
+            "bpb": 2.9398550364268536
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 171608.556640625,
+            "target_tokens": 24506,
+            "bytes": 86435,
+            "ce": 7.002715932450216,
+            "ppl": 1099.6155882150645,
+            "bpb": 2.8643352072602823
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 22568.25390625,
+            "target_tokens": 2966,
+            "bytes": 8173,
+            "ce": 7.608986482215104,
+            "ppl": 2016.2335732258923,
+            "bpb": 3.983740118936725
+          },
+          "external/wikivoyage": {
+            "docs": 220,
+            "nats": 357815.71875,
+            "target_tokens": 50046,
+            "bytes": 174932,
+            "ce": 7.149736617312073,
+            "ppl": 1273.7704219110426,
+            "bpb": 2.9509693080325214
+          },
+          "ai": {
+            "docs": 54,
+            "nats": 85759.8291015625,
+            "target_tokens": 13234,
+            "bytes": 37547,
+            "ce": 6.48026515804462,
+            "ppl": 652.1438445341042,
+            "bpb": 3.295210806517411
+          },
+          "embodied": {
+            "docs": 63,
+            "nats": 94759.33203125,
+            "target_tokens": 15593,
+            "bytes": 31892,
+            "ce": 6.077043034133906,
+            "ppl": 435.7388230398394,
+            "bpb": 4.2866179104300475
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 3.153768280803155,
+            "ce": 7.2532413887608795,
+            "source_groups": 4
+          },
+          "external": {
+            "bpb": 2.9509693080325214,
+            "ce": 7.149736617312073,
+            "source_groups": 1
+          },
+          "ai": {
+            "bpb": 3.295210806517411,
+            "ce": 6.48026515804462,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 4.2866179104300475,
+            "ce": 6.077043034133906,
+            "source_groups": 1
+          }
+        }
+      },
+      "instruction_dev": {
+        "ce": 3.716242214554918,
+        "targets": 1322,
+        "split_sha256": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+        "teacher_forced": true
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "protocol_sha256": "679422b08d170f243b701a63b71363bc86aaa86a3115f3d93e9536215fe468f3",
+  "checks": [
+    {
+      "run": "S_25M_seed17",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698322,
+      "final_sft_positions": 1618432
+    },
+    {
+      "run": "S_50M_seed17",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698322,
+      "final_sft_positions": 1618432
+    },
+    {
+      "run": "S_25M_seed43",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698592,
+      "final_sft_positions": 1620432
+    },
+    {
+      "run": "S_50M_seed43",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698592,
+      "final_sft_positions": 1620432
+    },
+    {
+      "run": "S_25M_seed97",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698865,
+      "final_sft_positions": 1619024
+    },
+    {
+      "run": "S_50M_seed97",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698865,
+      "final_sft_positions": 1619024
+    },
+    {
+      "run": "L_25M_seed17",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698322,
+      "final_sft_positions": 1618432
+    },
+    {
+      "run": "L_50M_seed17",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698322,
+      "final_sft_positions": 1618432
+    },
+    {
+      "run": "L_25M_seed43",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698592,
+      "final_sft_positions": 1620432
+    },
+    {
+      "run": "L_50M_seed43",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698592,
+      "final_sft_positions": 1620432
+    },
+    {
+      "run": "L_25M_seed97",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698865,
+      "final_sft_positions": 1619024
+    },
+    {
+      "run": "L_50M_seed97",
+      "parentage": true,
+      "finite_losses": true,
+      "final_sft_targets": 698865,
+      "final_sft_positions": 1619024
+    }
+  ],
+  "short_long_same_initialization": true,
+  "sft_supervised_and_processed_equal_within_seed": true,
+  "full_chain_retraining_reproduced": false,
+  "resume_scope": "8-step BF16 smoke resumed at step4; parameters exactly equal per architecture",
+  "no_release_exam_used": true
+}

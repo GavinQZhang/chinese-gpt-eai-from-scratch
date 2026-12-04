@@ -1,0 +1,10 @@
+{
+  "train_s": 2009.9049512091733,
+  "data_s": 24.321231462672586,
+  "validation_s": 40.5791122999799,
+  "checkpoint_s": 42.160347294964595,
+  "wall_s": 2156.212553979014,
+  "prediction_tokens": 518267532.0,
+  "processed_positions": 529315968.0,
+  "estimated_train_flops": 9.699946873749504e+16
+}

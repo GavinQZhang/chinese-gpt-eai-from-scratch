@@ -1,0 +1,214 @@
+{
+  "primary_L50_minus_S50": {
+    "name": "primary_L50_minus_S50",
+    "mean_delta_pp": 3.3333333333333335,
+    "ci95_family_only": [
+      -1.1111111111111114,
+      7.777777777777778
+    ],
+    "per_seed": [
+      {
+        "seed": 17,
+        "a": 32,
+        "b": 29,
+        "delta_pp": 2.5,
+        "both": 19,
+        "a_only": 13,
+        "b_only": 10,
+        "neither": 78
+      },
+      {
+        "seed": 43,
+        "a": 30,
+        "b": 27,
+        "delta_pp": 2.5,
+        "both": 16,
+        "a_only": 14,
+        "b_only": 11,
+        "neither": 79
+      },
+      {
+        "seed": 97,
+        "a": 32,
+        "b": 26,
+        "delta_pp": 5.0,
+        "both": 18,
+        "a_only": 14,
+        "b_only": 8,
+        "neither": 80
+      }
+    ],
+    "meets_preregistered_gain": false
+  },
+  "L25_minus_S25": {
+    "name": "L25_minus_S25",
+    "mean_delta_pp": 8.61111111111111,
+    "ci95_family_only": [
+      4.722222222222221,
+      12.777777777777777
+    ],
+    "per_seed": [
+      {
+        "seed": 17,
+        "a": 33,
+        "b": 25,
+        "delta_pp": 6.666666666666667,
+        "both": 18,
+        "a_only": 15,
+        "b_only": 7,
+        "neither": 80
+      },
+      {
+        "seed": 43,
+        "a": 30,
+        "b": 17,
+        "delta_pp": 10.833333333333334,
+        "both": 10,
+        "a_only": 20,
+        "b_only": 7,
+        "neither": 83
+      },
+      {
+        "seed": 97,
+        "a": 32,
+        "b": 22,
+        "delta_pp": 8.333333333333332,
+        "both": 13,
+        "a_only": 19,
+        "b_only": 9,
+        "neither": 79
+      }
+    ],
+    "meets_preregistered_gain": true
+  },
+  "S50_minus_S25": {
+    "name": "S50_minus_S25",
+    "mean_delta_pp": 5.000000000000001,
+    "ci95_family_only": [
+      1.1111111111111107,
+      9.166666666666664
+    ],
+    "per_seed": [
+      {
+        "seed": 17,
+        "a": 29,
+        "b": 25,
+        "delta_pp": 3.3333333333333335,
+        "both": 17,
+        "a_only": 12,
+        "b_only": 8,
+        "neither": 83
+      },
+      {
+        "seed": 43,
+        "a": 27,
+        "b": 17,
+        "delta_pp": 8.333333333333332,
+        "both": 12,
+        "a_only": 15,
+        "b_only": 5,
+        "neither": 88
+      },
+      {
+        "seed": 97,
+        "a": 26,
+        "b": 22,
+        "delta_pp": 3.3333333333333335,
+        "both": 16,
+        "a_only": 10,
+        "b_only": 6,
+        "neither": 88
+      }
+    ],
+    "meets_preregistered_gain": true
+  },
+  "L50_minus_L25": {
+    "name": "L50_minus_L25",
+    "mean_delta_pp": -0.27777777777777746,
+    "ci95_family_only": [
+      -4.444444444444444,
+      3.888888888888889
+    ],
+    "per_seed": [
+      {
+        "seed": 17,
+        "a": 32,
+        "b": 33,
+        "delta_pp": -0.8333333333333334,
+        "both": 20,
+        "a_only": 12,
+        "b_only": 13,
+        "neither": 75
+      },
+      {
+        "seed": 43,
+        "a": 30,
+        "b": 30,
+        "delta_pp": 0.0,
+        "both": 18,
+        "a_only": 12,
+        "b_only": 12,
+        "neither": 78
+      },
+      {
+        "seed": 97,
+        "a": 32,
+        "b": 32,
+        "delta_pp": 0.0,
+        "both": 20,
+        "a_only": 12,
+        "b_only": 12,
+        "neither": 76
+      }
+    ],
+    "meets_preregistered_gain": false
+  },
+  "equal_pretrain_L25_minus_S50": {
+    "name": "equal_pretrain_L25_minus_S50",
+    "mean_delta_pp": 3.6111111111111107,
+    "ci95_family_only": [
+      -0.8333333333333337,
+      8.611111111111109
+    ],
+    "per_seed": [
+      {
+        "seed": 17,
+        "a": 33,
+        "b": 29,
+        "delta_pp": 3.3333333333333335,
+        "both": 21,
+        "a_only": 12,
+        "b_only": 8,
+        "neither": 79
+      },
+      {
+        "seed": 43,
+        "a": 30,
+        "b": 27,
+        "delta_pp": 2.5,
+        "both": 16,
+        "a_only": 14,
+        "b_only": 11,
+        "neither": 79
+      },
+      {
+        "seed": 97,
+        "a": 32,
+        "b": 26,
+        "delta_pp": 5.0,
+        "both": 14,
+        "a_only": 18,
+        "b_only": 12,
+        "neither": 76
+      }
+    ],
+    "meets_preregistered_gain": false
+  },
+  "size_budget_interaction": {
+    "delta_pp": -5.277777777777777,
+    "ci95_family_only": [
+      -10.833333333333332,
+      0.2777777777777771
+    ]
+  }
+}

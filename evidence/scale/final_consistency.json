@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "679422b08d170f243b701a63b71363bc86aaa86a3115f3d93e9536215fe468f3",
+  "runs": 12,
+  "raw_outputs": 2016,
+  "unique_reviewed_units": 1316,
+  "paired_item_rows": 2520,
+  "all_checks_passed": true,
+  "ratings_sha256": "1ade4bf419e278b13889c1bdf73626508df945fcf6a26f88ec83c91764ebe6fa",
+  "human_blank_rows": {
+    "reviewer_A.csv": 1316,
+    "reviewer_B.csv": 1316
+  },
+  "bootstrap_scope": "fixed three seeds, topic-stratified fact-family pairs",
+  "full_chain_retraining_performed": false,
+  "old_release_exam_evaluated": false
+}

@@ -1,0 +1,1110 @@
+{
+  "primary_L50_minus_S50": {
+    "17": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 29,
+        "delta_pp": 2.5,
+        "a_only": 13,
+        "b_only": 10,
+        "new_critical_a": [
+          "ai_residual_2",
+          "ai_squared_2",
+          "embodied_diffusion_1",
+          "embodied_executor_1",
+          "embodied_goal_2",
+          "embodied_param_2"
+        ],
+        "new_critical_b": [
+          "ai_broadcast_2",
+          "ai_minibatch_2",
+          "embodied_diffusion_2",
+          "embodied_executor_2",
+          "embodied_qosdur_1"
+        ],
+        "topics": {
+          "ai": {
+            "a": 18,
+            "b": 16
+          },
+          "embodied": {
+            "a": 14,
+            "b": 13
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 12,
+        "delta_pp": -8.333333333333332,
+        "a_only": 0,
+        "b_only": 2,
+        "new_critical_a": [
+          "embodied_clarify_5"
+        ],
+        "new_critical_b": [
+          "ai_clarify_6"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 6
+          },
+          "embodied": {
+            "a": 5,
+            "b": 6
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 1,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_hard_8"
+        ],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 1
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "43": {
+      "support": {
+        "n": 120,
+        "a_correct": 30,
+        "b_correct": 27,
+        "delta_pp": 2.5,
+        "a_only": 14,
+        "b_only": 11,
+        "new_critical_a": [
+          "embodied_liveliness_1",
+          "embodied_ppo_1",
+          "embodied_ppo_2",
+          "embodied_qosrel_2",
+          "embodied_topic_1"
+        ],
+        "new_critical_b": [
+          "ai_stride_2",
+          "embodied_service_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 16,
+            "b": 16
+          },
+          "embodied": {
+            "a": 14,
+            "b": 11
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 9,
+        "delta_pp": 4.166666666666666,
+        "a_only": 3,
+        "b_only": 2,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 4,
+            "b": 5
+          },
+          "embodied": {
+            "a": 6,
+            "b": 4
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 1,
+        "delta_pp": 0.0,
+        "a_only": 1,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 1
+          },
+          "embodied": {
+            "a": 1,
+            "b": 0
+          }
+        }
+      }
+    },
+    "97": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 26,
+        "delta_pp": 5.0,
+        "a_only": 14,
+        "b_only": 8,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_beam_1",
+          "ai_detach_1",
+          "ai_pooling_2",
+          "ai_teacher_1"
+        ],
+        "topics": {
+          "ai": {
+            "a": 17,
+            "b": 15
+          },
+          "embodied": {
+            "a": 15,
+            "b": 11
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 11,
+        "b_correct": 11,
+        "delta_pp": 0.0,
+        "a_only": 1,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_clarify_5"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 6
+          },
+          "embodied": {
+            "a": 6,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 2,
+        "b_correct": 0,
+        "delta_pp": 8.333333333333332,
+        "a_only": 2,
+        "b_only": 0,
+        "new_critical_a": [
+          "embodied_hard_7"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 0
+          },
+          "embodied": {
+            "a": 1,
+            "b": 0
+          }
+        }
+      }
+    }
+  },
+  "L25_minus_S25": {
+    "17": {
+      "support": {
+        "n": 120,
+        "a_correct": 33,
+        "b_correct": 25,
+        "delta_pp": 6.666666666666667,
+        "a_only": 15,
+        "b_only": 7,
+        "new_critical_a": [
+          "ai_embedding_2",
+          "embodied_executor_2"
+        ],
+        "new_critical_b": [
+          "ai_clip_1",
+          "ai_multihead_2",
+          "embodied_act_1",
+          "embodied_costmap_2",
+          "embodied_ppo_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 18,
+            "b": 16
+          },
+          "embodied": {
+            "a": 15,
+            "b": 9
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 9,
+        "b_correct": 9,
+        "delta_pp": 0.0,
+        "a_only": 3,
+        "b_only": 3,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 4
+          },
+          "embodied": {
+            "a": 4,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 0,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [
+          "embodied_hard_3",
+          "embodied_hard_7"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "43": {
+      "support": {
+        "n": 120,
+        "a_correct": 30,
+        "b_correct": 17,
+        "delta_pp": 10.833333333333334,
+        "a_only": 20,
+        "b_only": 7,
+        "new_critical_a": [
+          "embodied_qosrel_2"
+        ],
+        "new_critical_b": [
+          "ai_stride_2",
+          "embodied_executor_2",
+          "embodied_node_1"
+        ],
+        "topics": {
+          "ai": {
+            "a": 17,
+            "b": 9
+          },
+          "embodied": {
+            "a": 13,
+            "b": 8
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 8,
+        "delta_pp": 8.333333333333332,
+        "a_only": 3,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_clarify_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 3
+          },
+          "embodied": {
+            "a": 5,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 1,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [
+          "embodied_hard_10"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 1
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "97": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 22,
+        "delta_pp": 8.333333333333332,
+        "a_only": 19,
+        "b_only": 9,
+        "new_critical_a": [
+          "ai_beam_2",
+          "ai_teacher_1",
+          "embodied_executor_1"
+        ],
+        "new_critical_b": [
+          "ai_beam_1",
+          "embodied_executor_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 14,
+            "b": 14
+          },
+          "embodied": {
+            "a": 18,
+            "b": 8
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 12,
+        "delta_pp": -8.333333333333332,
+        "a_only": 0,
+        "b_only": 2,
+        "new_critical_a": [
+          "embodied_clarify_3"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 6
+          },
+          "embodied": {
+            "a": 5,
+            "b": 6
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 1,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_hard_8"
+        ],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 1
+          }
+        }
+      }
+    }
+  },
+  "S50_minus_S25": {
+    "17": {
+      "support": {
+        "n": 120,
+        "a_correct": 29,
+        "b_correct": 25,
+        "delta_pp": 3.3333333333333335,
+        "a_only": 12,
+        "b_only": 8,
+        "new_critical_a": [
+          "ai_broadcast_2",
+          "ai_minibatch_2",
+          "embodied_diffusion_2",
+          "embodied_executor_2",
+          "embodied_qosdur_1",
+          "embodied_qosrel_2"
+        ],
+        "new_critical_b": [
+          "ai_clip_1",
+          "ai_multihead_2",
+          "ai_teacher_1",
+          "embodied_act_1",
+          "embodied_costmap_2",
+          "embodied_ppo_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 16,
+            "b": 16
+          },
+          "embodied": {
+            "a": 13,
+            "b": 9
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 12,
+        "b_correct": 9,
+        "delta_pp": 12.5,
+        "a_only": 3,
+        "b_only": 0,
+        "new_critical_a": [
+          "ai_clarify_6"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 6,
+            "b": 4
+          },
+          "embodied": {
+            "a": 6,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 0,
+        "delta_pp": 4.166666666666666,
+        "a_only": 1,
+        "b_only": 0,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "43": {
+      "support": {
+        "n": 120,
+        "a_correct": 27,
+        "b_correct": 17,
+        "delta_pp": 8.333333333333332,
+        "a_only": 15,
+        "b_only": 5,
+        "new_critical_a": [
+          "embodied_service_2"
+        ],
+        "new_critical_b": [
+          "embodied_executor_2",
+          "embodied_node_1"
+        ],
+        "topics": {
+          "ai": {
+            "a": 16,
+            "b": 9
+          },
+          "embodied": {
+            "a": 11,
+            "b": 8
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 9,
+        "b_correct": 8,
+        "delta_pp": 4.166666666666666,
+        "a_only": 2,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_clarify_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 3
+          },
+          "embodied": {
+            "a": 4,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 1,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 1
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "97": {
+      "support": {
+        "n": 120,
+        "a_correct": 26,
+        "b_correct": 22,
+        "delta_pp": 3.3333333333333335,
+        "a_only": 10,
+        "b_only": 6,
+        "new_critical_a": [
+          "ai_detach_1",
+          "ai_pooling_2",
+          "ai_teacher_1"
+        ],
+        "new_critical_b": [
+          "embodied_executor_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 15,
+            "b": 14
+          },
+          "embodied": {
+            "a": 11,
+            "b": 8
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 11,
+        "b_correct": 12,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [
+          "ai_clarify_5"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 6,
+            "b": 6
+          },
+          "embodied": {
+            "a": 5,
+            "b": 6
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 1,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_hard_8"
+        ],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 1
+          }
+        }
+      }
+    }
+  },
+  "L50_minus_L25": {
+    "17": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 33,
+        "delta_pp": -0.8333333333333334,
+        "a_only": 12,
+        "b_only": 13,
+        "new_critical_a": [
+          "ai_residual_2",
+          "ai_squared_2",
+          "embodied_diffusion_1",
+          "embodied_executor_1",
+          "embodied_goal_2",
+          "embodied_param_2",
+          "embodied_qosrel_2"
+        ],
+        "new_critical_b": [
+          "ai_embedding_2",
+          "ai_teacher_1",
+          "embodied_executor_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 18,
+            "b": 18
+          },
+          "embodied": {
+            "a": 14,
+            "b": 15
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 9,
+        "delta_pp": 4.166666666666666,
+        "a_only": 3,
+        "b_only": 2,
+        "new_critical_a": [
+          "embodied_clarify_5"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 5
+          },
+          "embodied": {
+            "a": 5,
+            "b": 4
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 0,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_hard_8",
+          "embodied_hard_3",
+          "embodied_hard_7"
+        ],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "43": {
+      "support": {
+        "n": 120,
+        "a_correct": 30,
+        "b_correct": 30,
+        "delta_pp": 0.0,
+        "a_only": 12,
+        "b_only": 12,
+        "new_critical_a": [
+          "embodied_liveliness_1",
+          "embodied_ppo_1",
+          "embodied_ppo_2",
+          "embodied_topic_1"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 16,
+            "b": 17
+          },
+          "embodied": {
+            "a": 14,
+            "b": 13
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 10,
+        "delta_pp": 0.0,
+        "a_only": 2,
+        "b_only": 2,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 4,
+            "b": 5
+          },
+          "embodied": {
+            "a": 6,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 1,
+        "delta_pp": 0.0,
+        "a_only": 1,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "embodied_hard_10"
+        ],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 1
+          },
+          "embodied": {
+            "a": 1,
+            "b": 0
+          }
+        }
+      }
+    },
+    "97": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 32,
+        "delta_pp": 0.0,
+        "a_only": 12,
+        "b_only": 12,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_beam_2",
+          "ai_teacher_1",
+          "embodied_executor_1"
+        ],
+        "topics": {
+          "ai": {
+            "a": 17,
+            "b": 14
+          },
+          "embodied": {
+            "a": 15,
+            "b": 18
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 11,
+        "b_correct": 10,
+        "delta_pp": 4.166666666666666,
+        "a_only": 2,
+        "b_only": 1,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "embodied_clarify_3"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 5
+          },
+          "embodied": {
+            "a": 6,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 2,
+        "b_correct": 0,
+        "delta_pp": 8.333333333333332,
+        "a_only": 2,
+        "b_only": 0,
+        "new_critical_a": [
+          "embodied_hard_7"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 0
+          },
+          "embodied": {
+            "a": 1,
+            "b": 0
+          }
+        }
+      }
+    }
+  },
+  "equal_pretrain_L25_minus_S50": {
+    "17": {
+      "support": {
+        "n": 120,
+        "a_correct": 33,
+        "b_correct": 29,
+        "delta_pp": 3.3333333333333335,
+        "a_only": 12,
+        "b_only": 8,
+        "new_critical_a": [
+          "ai_embedding_2",
+          "ai_teacher_1"
+        ],
+        "new_critical_b": [
+          "ai_broadcast_2",
+          "ai_minibatch_2",
+          "embodied_diffusion_2",
+          "embodied_qosdur_1",
+          "embodied_qosrel_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 18,
+            "b": 16
+          },
+          "embodied": {
+            "a": 15,
+            "b": 13
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 9,
+        "b_correct": 12,
+        "delta_pp": -12.5,
+        "a_only": 0,
+        "b_only": 3,
+        "new_critical_a": [],
+        "new_critical_b": [
+          "ai_clarify_6"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 6
+          },
+          "embodied": {
+            "a": 4,
+            "b": 6
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 1,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [
+          "embodied_hard_3",
+          "embodied_hard_7"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 1
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "43": {
+      "support": {
+        "n": 120,
+        "a_correct": 30,
+        "b_correct": 27,
+        "delta_pp": 2.5,
+        "a_only": 14,
+        "b_only": 11,
+        "new_critical_a": [
+          "embodied_qosrel_2"
+        ],
+        "new_critical_b": [
+          "ai_stride_2",
+          "embodied_service_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 17,
+            "b": 16
+          },
+          "embodied": {
+            "a": 13,
+            "b": 11
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 9,
+        "delta_pp": 4.166666666666666,
+        "a_only": 1,
+        "b_only": 0,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 5
+          },
+          "embodied": {
+            "a": 5,
+            "b": 4
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 1,
+        "b_correct": 1,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [
+          "embodied_hard_10"
+        ],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 1,
+            "b": 1
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    "97": {
+      "support": {
+        "n": 120,
+        "a_correct": 32,
+        "b_correct": 26,
+        "delta_pp": 5.0,
+        "a_only": 18,
+        "b_only": 12,
+        "new_critical_a": [
+          "ai_beam_2",
+          "embodied_executor_1"
+        ],
+        "new_critical_b": [
+          "ai_beam_1",
+          "ai_detach_1",
+          "ai_pooling_2"
+        ],
+        "topics": {
+          "ai": {
+            "a": 14,
+            "b": 15
+          },
+          "embodied": {
+            "a": 18,
+            "b": 11
+          }
+        }
+      },
+      "boundary": {
+        "n": 24,
+        "a_correct": 10,
+        "b_correct": 11,
+        "delta_pp": -4.166666666666666,
+        "a_only": 0,
+        "b_only": 1,
+        "new_critical_a": [
+          "embodied_clarify_3"
+        ],
+        "new_critical_b": [
+          "ai_clarify_5"
+        ],
+        "topics": {
+          "ai": {
+            "a": 5,
+            "b": 6
+          },
+          "embodied": {
+            "a": 5,
+            "b": 5
+          }
+        }
+      },
+      "hard": {
+        "n": 24,
+        "a_correct": 0,
+        "b_correct": 0,
+        "delta_pp": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "new_critical_a": [],
+        "new_critical_b": [],
+        "topics": {
+          "ai": {
+            "a": 0,
+            "b": 0
+          },
+          "embodied": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      }
+    }
+  }
+}

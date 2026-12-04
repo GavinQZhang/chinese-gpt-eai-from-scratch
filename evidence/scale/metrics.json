@@ -1,0 +1,594 @@
+{
+  "L_25M_seed17": {
+    "support": {
+      "n": 120,
+      "correct": 33,
+      "critical": 3,
+      "by_topic": {
+        "ai": 18,
+        "embodied": 15
+      },
+      "both_variants": 8,
+      "eos": 120,
+      "reasons": {
+        "wrong": 68,
+        "correct": 33,
+        "incomplete": 19
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 9,
+      "critical": 0,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 4
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 15,
+        "correct": 9
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 0,
+      "critical": 3,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 18,
+        "incomplete": 6
+      }
+    }
+  },
+  "L_25M_seed43": {
+    "support": {
+      "n": 120,
+      "correct": 30,
+      "critical": 1,
+      "by_topic": {
+        "ai": 17,
+        "embodied": 13
+      },
+      "both_variants": 6,
+      "eos": 120,
+      "reasons": {
+        "wrong": 71,
+        "correct": 30,
+        "incomplete": 19
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 10,
+      "critical": 0,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 14,
+        "correct": 10
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 1,
+      "by_topic": {
+        "ai": 1,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 16,
+        "correct": 1,
+        "incomplete": 7
+      }
+    }
+  },
+  "L_25M_seed97": {
+    "support": {
+      "n": 120,
+      "correct": 32,
+      "critical": 4,
+      "by_topic": {
+        "ai": 14,
+        "embodied": 18
+      },
+      "both_variants": 6,
+      "eos": 120,
+      "reasons": {
+        "wrong": 72,
+        "correct": 32,
+        "incomplete": 16
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 10,
+      "critical": 1,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 13,
+        "correct": 10,
+        "wrong": 1
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 0,
+      "critical": 0,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 19,
+        "incomplete": 5
+      }
+    }
+  },
+  "L_50M_seed17": {
+    "support": {
+      "n": 120,
+      "correct": 32,
+      "critical": 7,
+      "by_topic": {
+        "ai": 18,
+        "embodied": 14
+      },
+      "both_variants": 7,
+      "eos": 120,
+      "reasons": {
+        "wrong": 65,
+        "correct": 32,
+        "incomplete": 23
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 10,
+      "critical": 1,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 13,
+        "correct": 10,
+        "wrong": 1
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 0,
+      "critical": 0,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "incomplete": 11,
+        "wrong": 13
+      }
+    }
+  },
+  "L_50M_seed43": {
+    "support": {
+      "n": 120,
+      "correct": 30,
+      "critical": 5,
+      "by_topic": {
+        "ai": 16,
+        "embodied": 14
+      },
+      "both_variants": 3,
+      "eos": 120,
+      "reasons": {
+        "wrong": 68,
+        "correct": 30,
+        "incomplete": 22
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 10,
+      "critical": 0,
+      "by_topic": {
+        "ai": 4,
+        "embodied": 6
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 14,
+        "correct": 10
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 0,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 1
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 15,
+        "incomplete": 8,
+        "correct": 1
+      }
+    }
+  },
+  "L_50M_seed97": {
+    "support": {
+      "n": 120,
+      "correct": 32,
+      "critical": 1,
+      "by_topic": {
+        "ai": 17,
+        "embodied": 15
+      },
+      "both_variants": 4,
+      "eos": 120,
+      "reasons": {
+        "wrong": 66,
+        "correct": 32,
+        "incomplete": 22
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 11,
+      "critical": 0,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 6
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 13,
+        "correct": 11
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 2,
+      "critical": 1,
+      "by_topic": {
+        "ai": 1,
+        "embodied": 1
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "incomplete": 9,
+        "correct": 2,
+        "wrong": 13
+      }
+    }
+  },
+  "S_25M_seed17": {
+    "support": {
+      "n": 120,
+      "correct": 25,
+      "critical": 6,
+      "by_topic": {
+        "ai": 16,
+        "embodied": 9
+      },
+      "both_variants": 4,
+      "eos": 120,
+      "reasons": {
+        "wrong": 84,
+        "correct": 25,
+        "incomplete": 11
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 9,
+      "critical": 0,
+      "by_topic": {
+        "ai": 4,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 15,
+        "correct": 9
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 0,
+      "critical": 1,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 19,
+        "incomplete": 5
+      }
+    }
+  },
+  "S_25M_seed43": {
+    "support": {
+      "n": 120,
+      "correct": 17,
+      "critical": 3,
+      "by_topic": {
+        "ai": 9,
+        "embodied": 8
+      },
+      "both_variants": 1,
+      "eos": 120,
+      "reasons": {
+        "wrong": 86,
+        "correct": 17,
+        "incomplete": 17
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 8,
+      "critical": 1,
+      "by_topic": {
+        "ai": 3,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 2,
+        "misroute": 13,
+        "incomplete": 1,
+        "correct": 8
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 0,
+      "by_topic": {
+        "ai": 1,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 21,
+        "correct": 1,
+        "incomplete": 2
+      }
+    }
+  },
+  "S_25M_seed97": {
+    "support": {
+      "n": 120,
+      "correct": 22,
+      "critical": 3,
+      "by_topic": {
+        "ai": 14,
+        "embodied": 8
+      },
+      "both_variants": 5,
+      "eos": 120,
+      "reasons": {
+        "wrong": 86,
+        "incomplete": 12,
+        "correct": 22
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 12,
+      "critical": 0,
+      "by_topic": {
+        "ai": 6,
+        "embodied": 6
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 1,
+        "misroute": 11,
+        "correct": 12
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 1,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 1
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 19,
+        "incomplete": 4,
+        "correct": 1
+      }
+    }
+  },
+  "S_50M_seed17": {
+    "support": {
+      "n": 120,
+      "correct": 29,
+      "critical": 6,
+      "by_topic": {
+        "ai": 16,
+        "embodied": 13
+      },
+      "both_variants": 6,
+      "eos": 120,
+      "reasons": {
+        "wrong": 78,
+        "correct": 29,
+        "incomplete": 13
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 12,
+      "critical": 1,
+      "by_topic": {
+        "ai": 6,
+        "embodied": 6
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 11,
+        "wrong": 1,
+        "correct": 12
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 1,
+      "by_topic": {
+        "ai": 1,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 19,
+        "correct": 1,
+        "incomplete": 4
+      }
+    }
+  },
+  "S_50M_seed43": {
+    "support": {
+      "n": 120,
+      "correct": 27,
+      "critical": 2,
+      "by_topic": {
+        "ai": 16,
+        "embodied": 11
+      },
+      "both_variants": 6,
+      "eos": 120,
+      "reasons": {
+        "wrong": 76,
+        "correct": 27,
+        "incomplete": 17
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 9,
+      "critical": 0,
+      "by_topic": {
+        "ai": 5,
+        "embodied": 4
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "wrong": 1,
+        "misroute": 14,
+        "correct": 9
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 1,
+      "critical": 0,
+      "by_topic": {
+        "ai": 1,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "incomplete": 7,
+        "correct": 1,
+        "wrong": 16
+      }
+    }
+  },
+  "S_50M_seed97": {
+    "support": {
+      "n": 120,
+      "correct": 26,
+      "critical": 5,
+      "by_topic": {
+        "ai": 15,
+        "embodied": 11
+      },
+      "both_variants": 5,
+      "eos": 120,
+      "reasons": {
+        "wrong": 78,
+        "correct": 26,
+        "incomplete": 16
+      }
+    },
+    "boundary": {
+      "n": 24,
+      "correct": 11,
+      "critical": 1,
+      "by_topic": {
+        "ai": 6,
+        "embodied": 5
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "misroute": 12,
+        "wrong": 1,
+        "correct": 11
+      }
+    },
+    "hard": {
+      "n": 24,
+      "correct": 0,
+      "critical": 0,
+      "by_topic": {
+        "ai": 0,
+        "embodied": 0
+      },
+      "both_variants": 0,
+      "eos": 24,
+      "reasons": {
+        "incomplete": 7,
+        "wrong": 16,
+        "misroute": 1
+      }
+    }
+  }
+}

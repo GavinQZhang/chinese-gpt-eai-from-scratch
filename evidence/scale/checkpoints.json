@@ -1,0 +1,422 @@
+[
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/base/final.pt",
+    "sha256": "7c673081cf65aac9a589a5d672cf00aa1129540fbada6f8fc93ed77ca61c1952",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/base/random.pt",
+    "sha256": "ce07cff5e62bc7610f6dde904963cabca9f220bccbf6a5db90601b4973fa9fb3",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/base/resume.pt",
+    "sha256": "5c5d86fa46f3506dc7e9b512557b63d56efa27c60aac12a4a61b32e019ed71fe",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/dapt/final.pt",
+    "sha256": "eee0ad088b0d81676426e66a60ef17acfb0a029a60f6112b99a8984769d269c7",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/dapt/resume.pt",
+    "sha256": "f25c696fa9b62f03bc8a6c537920ded182926752cffbf82ebdbcc8d923434c6f",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/sft/final.pt",
+    "sha256": "7ab830d2d71925ae7647fb49fe2482ee53d5fcc59ceb0c1887f0b76c3212ceaf",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed17/sft/resume.pt",
+    "sha256": "c938e8c5181baed9a1f28d7fd25d5fd7a5d3c40def2ca5cda0ec6fe049fb0ede",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/base/final.pt",
+    "sha256": "fd850254a0bdee9ad3d01b76b87bc60fda6ac192a608a6406e121423b47e4758",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/base/random.pt",
+    "sha256": "22c96af964f9504065033a5ca3cd766e840a76d64255f7436ea2865e92b138ce",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/base/resume.pt",
+    "sha256": "945fecc9e4127c5789519e37dc7e914c3ac346fb45e15c1045ba2b3d2b610df7",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/dapt/final.pt",
+    "sha256": "10231c265262988dee464544a83645f566fc62c5659b9d4b2c2dcbc50b123347",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/dapt/resume.pt",
+    "sha256": "ac70c1e7511cdece32b109180420c6397a8c663c8379e09147218968f989b3a6",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/sft/final.pt",
+    "sha256": "b87158cedddb51b45e3771d48213a6cc6ed95c1825b8c68d5dc1fd422a689491",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed43/sft/resume.pt",
+    "sha256": "ea94671b46756c225f04222772621988bf5f114129eaadf171370caddbf449f6",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/base/final.pt",
+    "sha256": "fb56b730b3dbc5193117aff3547cd68524a54942e34ab0a12122e031968bf457",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/base/random.pt",
+    "sha256": "e90b689c999fcf2ced3fbc4018c1a8577a089f4fbfdf6ee665349ff61913099b",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/base/resume.pt",
+    "sha256": "3b7237c472a05a4696119ef0a0a51ffcd4c4ba90d73618ca57d2986048204638",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/dapt/final.pt",
+    "sha256": "9534b8a95984957dc840bfafb97776bbc8acfca5b6a50eda32f9a7fb78cd85af",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/dapt/resume.pt",
+    "sha256": "dd6f210643af768ddd3d733fca01f42c71135577f7afb3e1001e30744e10c44e",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/sft/final.pt",
+    "sha256": "5554f7d3eb404a26972a6f1be757cc4965656983feeb1f6d66c868ecb5230775",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_25M_seed97/sft/resume.pt",
+    "sha256": "aed04c5aa0122fc1ccdde7b00dab8cecf7bc1c7cf8ae2573bb3e77bc186e7bb8",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/base/final.pt",
+    "sha256": "0d64708a17568df87d90f876ff50ad1f485e273d8ccef68f8db629abece58d98",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/base/random.pt",
+    "sha256": "cbdc1e49f55ea6f7b8b9250469cbc462aee7a139cb7da4551cde42606d477b79",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/base/resume.pt",
+    "sha256": "b69f84573867f0c77265fb3fe21ebd3a55adf7a47130b1a33afa1a08174bcb39",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/dapt/final.pt",
+    "sha256": "2a79f7b54693172af92ee5943230a35862d94929c0f0983818e45b2252141dc6",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/dapt/resume.pt",
+    "sha256": "a435ddd6a8c5fd8bec0e2d58eeb30828ab13baf0fcdee87b07d83290f9df8ef2",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/sft/final.pt",
+    "sha256": "7f10a8f153e9ee58dec075d94a019b5aac301f82357147aa1b24e0804f5600f1",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed17/sft/resume.pt",
+    "sha256": "433f5a4f3e2b027d49055b026c9a8218f3c15915da3d58b8424139e2d7cd7cd0",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/base/final.pt",
+    "sha256": "b08e32a5474fba6b929b5a81271185525471b3365154eb1c78d9feadf701dfae",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/base/random.pt",
+    "sha256": "3198e59484b269e605dd2136a77dbe412892c1fda42aed6790e5b870ef54d3a7",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/base/resume.pt",
+    "sha256": "6ad5410ca1e40cfe99ba41671c5a45257a8637a9197f7ac9955e162eb36db83b",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/dapt/final.pt",
+    "sha256": "de2fdcda47d989563af276cde50c10f07223e1b4fe862620b14b6b3d6fa3f148",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/dapt/resume.pt",
+    "sha256": "acae9c5c90bca191fe5003498430f03291773550a310ac2ebd912ab12bfb7ecd",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/sft/final.pt",
+    "sha256": "70bbaf1668ee0cf98a2ac6536ad00de4bcb86593a1e385d309d359b008ef1084",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed43/sft/resume.pt",
+    "sha256": "9004f273cd82514bad4eacb9523275dda130dfd458d84c2d7795ead83593a4d1",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/base/final.pt",
+    "sha256": "b34f992d9fe50d32660ae0c8d6336a884c0b21b45b95d4199ea11c3b3a6ca4cc",
+    "bytes": 431902643
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/base/random.pt",
+    "sha256": "d0372cfc6fa69202866f914082080980280bf30c1555117924eca9cc1e1c4457",
+    "bytes": 143964101
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/base/resume.pt",
+    "sha256": "587dad7e10b8dcbf0d34011ed3edc118481c29cf266ef1faafbeba01590caade",
+    "bytes": 431920553
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/dapt/final.pt",
+    "sha256": "23f5a2b9e8bcaa8406ffa0fac55054ddf196120afa194a4642f00bde969a4ac8",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/dapt/resume.pt",
+    "sha256": "326a4ee7e7f57236945c85412a54c3acbaf2513044f8fa08b00f0d58eabfa376",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/sft/final.pt",
+    "sha256": "f470979217080d2968aba8b33dd47a25192548986dcf7f208e8a0d8e49b16c03",
+    "bytes": 431902707
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/L_50M_seed97/sft/resume.pt",
+    "sha256": "3b322f8258aace322ba2410fd19172640eb28e7b321aad3eaf582bf368124551",
+    "bytes": 431920617
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/base/final.pt",
+    "sha256": "0a01862a47c4776c6e6d2ccb7a6e5a38a56dcecd5f8602f638861e14a96ce4ff",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/base/random.pt",
+    "sha256": "273eb175292cbf6e81d9855974c5e9e2d5e125fce845ea8b3c664199fe54a05e",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/base/resume.pt",
+    "sha256": "3946227d9e10d938d820efe05ac0f92988dae38ed4573ab10082deaea5f24d2d",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/dapt/final.pt",
+    "sha256": "6312d659945f6decdc11d1edfc8ad6a47366045b9e86e6b8fe8d0a8fd05f76f4",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/dapt/resume.pt",
+    "sha256": "27e095a23b727c3a39a4d38fbdd0be59b663443e34834d90c48a41fd311e7497",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/sft/final.pt",
+    "sha256": "c34672d001f601ee9354ab37cb8bd714e8c6a099878726f2b5a355ffe9249b47",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed17/sft/resume.pt",
+    "sha256": "fd22e89873843065d3cf1ad83415d245683e75e032a5ed44f2c45d459631973b",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/base/final.pt",
+    "sha256": "3f77160cf814b73dc2e2bbe9dd9f253bf25be1e3f986066c4724836c90d9913f",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/base/random.pt",
+    "sha256": "691810fcfe4848757589bdd47eba451cc1ceeafbdb1b268a31943ffcdfa82766",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/base/resume.pt",
+    "sha256": "fa0acd0bf8827cfe0cf5d353e13cc2a16807c057f0cd35698a1ec950817dce6c",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/dapt/final.pt",
+    "sha256": "bf48d8eab42e325e9702bb839cc460965331cfa8be3cd3f997b88558c5bf0504",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/dapt/resume.pt",
+    "sha256": "5cc4a1fe0ae9799033d08b49b4eaea1ef2c6eca57a1fc06d8279f7f5c1fc1556",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/sft/final.pt",
+    "sha256": "096550fb66b942da58f0050f1d8aba3cec0d17d7328866acd8111a4eabf01c9f",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed43/sft/resume.pt",
+    "sha256": "3140ef410e1ed57102c68915e29e9090db2dadcfccc163cb05c6dcd42d9e2dd7",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/base/final.pt",
+    "sha256": "6bc9af6b5a0aea32c0711dd1fa416304441a3d7ff6cb1dab348c80cd5b258d64",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/base/random.pt",
+    "sha256": "4c97eabe9b403173807ab24b26db4457da30a5597c8fdb8e3a714cd413634e4c",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/base/resume.pt",
+    "sha256": "5d9d5b571d68ced3e9fff976b23f6cbe2e0c1fdcdc0a58c2e90e50b55f04f76b",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/dapt/final.pt",
+    "sha256": "35959ace6b798ed248cc33d3a80c24d7b908adc5463ce4e0466268442c5a4ece",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/dapt/resume.pt",
+    "sha256": "57464f8bc02d37ac87d87c1c67dc970cd20977be350beda5337f7250863b4216",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/sft/final.pt",
+    "sha256": "00c623a61f3cb9f34ba34fbc51d4ae7ee010e1d33df6d39d835a5573256b9ec7",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_25M_seed97/sft/resume.pt",
+    "sha256": "9ed188a02b33ae98de9e3dd81f06e3e59127fa5e47e68c6213bc8c6ac28a6696",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/base/final.pt",
+    "sha256": "59a997a44ca7575924f30b583e8be9339c1cf29a129c812029335ac3f4093446",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/base/random.pt",
+    "sha256": "77f311097212867408e1d2dd2fb60b28f61ab3febe93fdeae94e03b59203c1cf",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/base/resume.pt",
+    "sha256": "2ac20d2bc1871dd46b6ecd76e80777bff2680e39532e011edc65067d8fd71f70",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/dapt/final.pt",
+    "sha256": "153695a02ff518d12e4132d34fe96a273290a4522eb377198b6dd3e876af3fbf",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/dapt/resume.pt",
+    "sha256": "2d4ec1cd45895baeef0b6197c227b8f35a63170525fe806cafe81fef775c0464",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/sft/final.pt",
+    "sha256": "8e6d9d8cacef6bb61472b55dc56f33774d02c170432aa663b677debc87c27eb3",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed17/sft/resume.pt",
+    "sha256": "42697590d93e8b731a20defd5452841928d8f84148b2424e12d8d5dcbb17b819",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/base/final.pt",
+    "sha256": "e0202b8edb27ce12ccbfaa679caced41aaa86f5c5ab274408bdd8e6cf7cecaf9",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/base/random.pt",
+    "sha256": "04b44501f35df9dad11993b2aec20c6a594ac737cfd09e394cca23b0a1f16c38",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/base/resume.pt",
+    "sha256": "7a3cc02b847e29708967deacec3a8b1477b28e2ea71c18e57a053a4a583c2ae8",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/dapt/final.pt",
+    "sha256": "1a0a03556c0f47ffc2c407544311b413684b8098e13a20197844d7887bbdac82",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/dapt/resume.pt",
+    "sha256": "97172ab8f22c24acec4ad5f537dccb97db97310f017f49aec7f14cc85af63777",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/sft/final.pt",
+    "sha256": "1d8aeec983f48273702f17e044135f3ca26cc815553525aa4e562c40980bf216",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed43/sft/resume.pt",
+    "sha256": "cff57c2c76858fa9b2654760a7c09cc424e9043741c2131b058ca8aa34f8ae12",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/base/final.pt",
+    "sha256": "e05144a8202313fb63deff38282f38fba1bcf7f64ca35db065ba650312c7ffee",
+    "bytes": 210568755
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/base/random.pt",
+    "sha256": "b1fceab59f593d68679fa4a467d70e3341b0d4eac64ae35285f8c41f91eb95a1",
+    "bytes": 70185869
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/base/resume.pt",
+    "sha256": "4be48da29b03f17d09093b13c15685ecb5cb519481fc3c6a6aa46d9a082b4481",
+    "bytes": 210581961
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/dapt/final.pt",
+    "sha256": "2b5ddf6dcf2e007130816cf322a7431fb2b4bcb9782eda0b6d1e98b2fccb7764",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/dapt/resume.pt",
+    "sha256": "88f00508def4aca75e009d430f729f38cf2395cd4de5136df3a0abb7b422b7d0",
+    "bytes": 210582025
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/sft/final.pt",
+    "sha256": "716310a1939108d039be08558c0663178ad9dbd83bdf74309c39f0b796459ef3",
+    "bytes": 210568819
+  },
+  {
+    "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/scale_attribution/runs/S_50M_seed97/sft/resume.pt",
+    "sha256": "9c1733148f63814d5e5597a68bad345dd7493215309ebb795389130e971ca0f8",
+    "bytes": 210582025
+  }
+]
