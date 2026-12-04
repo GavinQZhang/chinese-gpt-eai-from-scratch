@@ -1,0 +1,121 @@
+{
+  "name": "dapt_40_40_20",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "seed": 20261202,
+  "steps": 611,
+  "lr": 0.0001,
+  "batch": 16,
+  "context": 512,
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+  "parent": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/base/final.pt",
+  "general_manifest": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+  "requested_windows": {
+    "ai": 3906,
+    "embodied": 3906,
+    "general": 1953
+  },
+  "domain_manifest": "7dac3e1995c5ddaf5951f261403414858ca86bc1830fa14e4dc193df0b5edbaf",
+  "prediction_targets": 4999680,
+  "unique_targets": {
+    "ai": 1020416,
+    "embodied": 1818624,
+    "general": 999936
+  },
+  "precision": "bf16",
+  "clip": 1.0,
+  "device": "7",
+  "checkpoints": [
+    {
+      "step": 611,
+      "targets": 4999680,
+      "tag": "final",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/dapt_40_40_20/final.pt",
+      "sha256": "97c8fa7b1d27b03850850293d3d56ca474ffee4bb413848e405507a4e6a8c990",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 134124.99365234375,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 5.31925416031504,
+            "ppl": 204.23150121569083,
+            "bpb": 2.322082576730149
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 140304.0390625,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 5.40670670761079,
+            "ppl": 222.89631487357053,
+            "bpb": 2.1908146869585376
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 135227.52490234375,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 5.162735269054471,
+            "ppl": 174.6414943681778,
+            "bpb": 2.10955968391328
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 17801.51953125,
+            "target_tokens": 3006,
+            "bytes": 8014,
+            "ce": 5.921995852045908,
+            "ppl": 373.15573478809256,
+            "bpb": 3.204662334417569
+          },
+          "ai": {
+            "docs": 70,
+            "nats": 69918.90234375,
+            "target_tokens": 17180,
+            "bytes": 50938,
+            "ce": 4.069784769717695,
+            "ppl": 58.54436071650405,
+            "bpb": 1.9802829650894782
+          },
+          "embodied": {
+            "docs": 64,
+            "nats": 54980.552734375,
+            "target_tokens": 15926,
+            "bytes": 32811,
+            "ce": 3.452251207734208,
+            "ppl": 31.571386116465806,
+            "bpb": 2.417487146847611
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.2326265778840724,
+            "ce": 5.319024403320361,
+            "source_groups": 4
+          },
+          "ai": {
+            "bpb": 1.9802829650894782,
+            "ce": 4.069784769717695,
+            "source_groups": 1
+          },
+          "embodied": {
+            "bpb": 2.417487146847611,
+            "ce": 3.452251207734208,
+            "source_groups": 1
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_s": 21.866354054771364,
+  "peak_mib": 3078.62060546875
+}
