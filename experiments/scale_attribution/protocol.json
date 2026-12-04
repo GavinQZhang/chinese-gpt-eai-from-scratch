@@ -1,0 +1,116 @@
+{
+  "run_id": "scale_attribution_20261204_v1",
+  "frozen_utc": "2026-12-04T12:24:17.914336+00:00",
+  "architectures": {
+    "S": {
+      "vocab": 8192,
+      "context": 512,
+      "width": 384,
+      "heads": 6,
+      "layers": 8,
+      "ffn": 1536
+    },
+    "L": {
+      "vocab": 8192,
+      "context": 512,
+      "width": 512,
+      "heads": 8,
+      "layers": 10,
+      "ffn": 2048
+    }
+  },
+  "parameters": {
+    "S": 17538816,
+    "L": 35981312
+  },
+  "seeds": [
+    17,
+    43,
+    97
+  ],
+  "base_steps": {
+    "25M": 3051,
+    "50M": 6102
+  },
+  "batch": 16,
+  "context": 512,
+  "dapt_targets": {
+    "ai": 1999872,
+    "embodied": 1999872,
+    "general": 999936
+  },
+  "sft_steps": 1200,
+  "source_mix": "frozen pool; 25M=one pass; 50M=two independently shuffled passes",
+  "checkpoint_selection": "last step in each phase, SFT step1200 primary; no research-based selection",
+  "primary": {
+    "comparison": "L50M-S50M",
+    "metric": "source-assisted complete semantic correctness",
+    "meaningful_gain_pp": 5,
+    "bootstrap": 10000,
+    "resampling": "30 families per topic, all variants and seeds"
+  },
+  "equal_pretraining_compute": {
+    "S50M_tokens": 49987584,
+    "L25M_tokens": 24993792,
+    "flops_per_token": {
+      "S": 122683392,
+      "L": 245366784
+    },
+    "ratio": 1.0,
+    "tolerance": 0.05
+  },
+  "flop_convention": "multiply and add=2; dense projections+FFN and full square QK/AV plus vocabulary head; backward=2*forward; omits LN/activation/optimizer, same convention every arm",
+  "generation": {
+    "temperature": 0.0,
+    "maximum": 112,
+    "parser": "shared original runtime.parse"
+  },
+  "scoring": "SCORING.md; anonymous source-assisted AI provisional, actual human scores only when received",
+  "estimates": {
+    "pretraining_training_only_gpu_h": 0.4110420887910095,
+    "storage_gib_approx": 40,
+    "annotation_hours_estimate": "4-12 for one evaluator across unique question+answer; actual human availability unknown"
+  },
+  "assets": {
+    "experiments/scale_attribution/frozen/ai.u16": "3b47a5819d7ede437bacec60b797f3491cb19ce27cea3a8e29f54173cf721719",
+    "experiments/scale_attribution/frozen/dapt_17.npy": "2bea2bdf55b81b0d699917173d80ec2284785a803bf6d3c9271dee3b0f8d17ee",
+    "experiments/scale_attribution/frozen/dapt_43.npy": "b2f96d9c36f6ffd9de8bf5e71b8321e0fdce22783909ff2cf045390640f1f1bf",
+    "experiments/scale_attribution/frozen/dapt_97.npy": "3e885d002326f926f14cdf8278e11553c1ca69b7003fa81ef0cc1487b3d75a53",
+    "experiments/scale_attribution/frozen/embodied.u16": "f520715eb2a26b90aa99829137bd71bd9cd1d1edfb1e64da08443457c6a0ecfb",
+    "experiments/scale_attribution/frozen/general_17.npy": "ba158bbe5dde76e338611ec101888888c48e8688f3039ffae18ab703a62461df",
+    "experiments/scale_attribution/frozen/general_43.npy": "011ab8010023706092c5b410ddf3ad26a841a9b3317d7fdcd233790a67e33007",
+    "experiments/scale_attribution/frozen/general_97.npy": "c27f1b39c3d3f3a57f47dc5577ab502c3216f448b8cecb479e96ccfebb2d504f",
+    "experiments/scale_attribution/frozen/general_pool.npy": "ffb8f29ebdaeb5b543f8507b6173fb202d192e70b6ef38a37ee2fcde33250407",
+    "experiments/scale_attribution/frozen/lm_dev.json": "7f842b37666014421ace356e4836d41de0b5fb6957df70da08c0465d547ba3d6",
+    "experiments/scale_attribution/frozen/lm_test.json": "f734d513f48614f3d16f816218dfb9b330a495afe2b55b3fc8d35c894323ae06",
+    "experiments/scale_attribution/frozen/sft_17.npy": "553ccfa0e00b636463eb6e1454d8ea10293f055b951d189c8343241542e44827",
+    "experiments/scale_attribution/frozen/sft_43.npy": "927f29c36c59d9fba1e5ecd428dfe8b5de8b2a7926401ae280c2e5c7de8ebd61",
+    "experiments/scale_attribution/frozen/sft_97.npy": "4b0231234e0bb1acce46dfa933eb2481efa54ecb109d4d6166e38723e9d91a05",
+    "experiments/scale_attribution/frozen/training_manifest.json": "d6a91eb9e815c96ed3939d7d60b6769c95b5c902d4da271c1ce2ffc66c53f0ec",
+    "experiments/scale_attribution/research/SCORING.md": "9fd1f33f12f2b5872aba515833aa711b811adbd0139f544423348c30b26ea549",
+    "experiments/scale_attribution/research/overlap.json": "bd4ddad1d1adc4d811ab8b9c736b2eb406eb70565778ffe265e0e06c4d30f047",
+    "experiments/scale_attribution/research/questions.jsonl": "69789f760cdae16b4e5d699b927e6fdfdc7fb3cf2188446acb54ac00ab1a043d",
+    "experiments/scale_attribution/research/sources.json": "6d3824440a5a2435e0937976e18c7afce5ac44de9e4b2b1bff1a30fccffe0511",
+    "experiments/general_to_embodied/data/general/train.u16": "74a05156a36ef6abd84799a116b6b4ce79b1df972b737b4028c1576d606d52b6",
+    "experiments/general_to_embodied/data/general/train_sources.json": "db099e2f4c68da57c3debdde0f10d364f8b494067958c4c9f29a3fda6c404386",
+    "experiments/general_to_embodied/data/general/manifest.json": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+    "experiments/general_to_embodied/data/domain/ai_train.jsonl": "8e46d4ac8a90daa6b7c785cd8c4aaeea5823f89f50d7b5172bf30fde11a00b94",
+    "experiments/general_to_embodied/data/domain/embodied_train.jsonl": "3d60094bd1c4ae05e67efe7fd712e87d7ef858b243d22fd470f8c2d679368b2c",
+    "experiments/general_to_embodied/data/domain/manifest.json": "7dac3e1995c5ddaf5951f261403414858ca86bc1830fa14e4dc193df0b5edbaf",
+    "experiments/general_to_embodied/data/qa/train.jsonl": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427",
+    "experiments/general_to_embodied/data/tokenizer.json": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22"
+  },
+  "training_code": {
+    "experiments/general_to_embodied/lm_eval.py": "2778e5a26de644462ea7b2c71368bbc8d44c65377bfc214b52672fb820eacc13",
+    "experiments/general_to_embodied/runtime.py": "0fdbfd407fb35544e7863737107ebc5ea59925003fd6f1db259ea0ed702eb362",
+    "experiments/scale_attribution/build_exam.py": "ec41ce0ccc8abe0a3d96dae77fc8b52c82f442e9296bb224d6c1c3632f3bb1c8",
+    "experiments/scale_attribution/cases.py": "ffd9b173a2dae1ff59cb78f847b98de02eab041fcd8c2d1ac8f21b020c07bcc7",
+    "experiments/scale_attribution/freeze.py": "d15ea23bab3928134bbecc02fdd627e8f19a36e695284a5cb4e7d2660e144a30",
+    "experiments/scale_attribution/infer.py": "30dab480cd5d122841bc796f9a2319121f3d00380541b1384eef1e73f788de67",
+    "experiments/scale_attribution/prepare.py": "3b67935bf2a7ea26ab9d7bbbf4cf435b466aa3f1ebe5e5c2350825abc1e84e46",
+    "experiments/scale_attribution/shared.py": "29602dcb1385ff32a1b4c038a91c29f91b1a7447b29d07b9bf3582d02dbf55de",
+    "experiments/scale_attribution/train.py": "7e387853013eadf7b8394c6a7e310fabc14dfcb824d3d802bdd32e670d4ee2f4",
+    "model/gpt.py": "231de0377466429b3c974bca2e17da567928c0da949542805cb1812b9c67fde8",
+    "model/transformer.py": "7bb86624ebb5d81aa0fa99fc50ca5aab89c6dca1f948601081d37e10970ab9e0"
+  }
+}
