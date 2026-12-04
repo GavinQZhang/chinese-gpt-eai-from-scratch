@@ -739,5 +739,20 @@
     "path": "evidence/main/runs/sft_from_dapt/steps.jsonl",
     "sha256": "09f67075de8afcad7b71dd9f158df38e662093c95101b051ac1b472621c6a145",
     "kind": "frozen artifact"
+  },
+  {
+    "path": "experiments/robotics_qa/data/cards.jsonl",
+    "sha256": "e80d49507ef38f309fb2ee5a011ac1f1d4ade7098eb1a1d562f73bca8fa4280c",
+    "kind": "frozen training-data construction input"
+  },
+  {
+    "path": "experiments/robotics_qa/data/train.jsonl",
+    "sha256": "b921ddc76a866b9a1b872bb2529d40205ab470abca2b0c043b195ca11d5ec7f6",
+    "kind": "frozen training-data construction input"
+  },
+  {
+    "path": "experiments/robotics_qa/data/train_natural.jsonl",
+    "sha256": "b1477d480ed384deaf2cfe191871dc54b3beaaa5be8541420126dc709de7bfdf",
+    "kind": "frozen training-data construction input"
   }
 ]

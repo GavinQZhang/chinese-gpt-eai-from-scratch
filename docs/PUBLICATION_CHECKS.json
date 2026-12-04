@@ -9,7 +9,7 @@
     "passed": 7,
     "failed": 0
   },
-  "source_manifest_files_verified": 148,
+  "source_manifest_files_verified": 151,
   "frozen_protocol_sha256": "679422b08d170f243b701a63b71363bc86aaa86a3115f3d93e9536215fe468f3",
   "frozen_protocol_assets_and_training_code": "all hashes matched after artifact import",
   "staged_byte_hash_mismatches": 0,
@@ -19,5 +19,24 @@
   "clean_directory_unit_tests": {
     "passed": 7,
     "failed": 0
+  },
+  "dependency_entry_imports": {
+    "passed": 14,
+    "failed": 0
+  },
+  "isolated_environment": {
+    "torch": "2.7.1+cpu",
+    "numpy": "1.26.0",
+    "tokenizers": "0.22.2",
+    "pyarrow": "18.1.0",
+    "unit_tests_passed": 7
+  },
+  "qa_rebuild": {
+    "train": 2962,
+    "dev": 50,
+    "test": 120,
+    "boundary": 24,
+    "hard": 24,
+    "split_hash_mismatches": 0
   }
 }

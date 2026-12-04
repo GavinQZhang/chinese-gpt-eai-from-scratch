@@ -20,7 +20,7 @@
 
 ## 指令数据与研究题
 
-`ai_qa.py`、`embodied_qa.py` 保存知识点、问法构造和事实来源；`build_qa.py` 生成平衡的 2,962 条训练数据及独立分区。每条数据保留来源 URL 和题目族。规模实验题与评分规则位于 `experiments/scale_attribution/research/`，协议内记录其哈希。
+`ai_qa.py`、`embodied_qa.py` 保存知识点、问法构造和事实来源；`build_qa.py` 生成平衡的 2,962 条训练数据及独立分区。每条数据保留来源 URL 和题目族。具身训练数据继承的知识卡片与候选问法保存在 xperiments/robotics_qa/data/，供 mbodied_qa.py 重新构建训练样本。规模实验题与评分规则位于 `experiments/scale_attribution/research/`，协议内记录其哈希。
 
 ## 许可与使用记录
 
