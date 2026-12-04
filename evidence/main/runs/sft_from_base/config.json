@@ -1,0 +1,20 @@
+{
+  "name": "sft_from_base",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+  "seed": 413,
+  "steps": 1200,
+  "lr": 0.00015,
+  "batch": 16,
+  "train": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427",
+  "dev": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+  "precision": "bf16"
+}

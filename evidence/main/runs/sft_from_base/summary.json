@@ -1,0 +1,134 @@
+{
+  "name": "sft_from_base",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+  "seed": 413,
+  "steps": 1200,
+  "lr": 0.00015,
+  "batch": 16,
+  "train": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427",
+  "dev": "e3a2db9f6951a0d15de03bd36d127289989bdf735ffb15df9fd4ec579384ffb0",
+  "precision": "bf16",
+  "options": [
+    {
+      "step": 300,
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/sft_from_base/step300.pt",
+      "sha256": "71220d1f7828af3c78969794da8e96c925bfccc7610727572216803835bc9930",
+      "dev": {
+        "n": 50,
+        "correct": 2,
+        "critical": 0,
+        "pairs": 0,
+        "pairs_both": 0,
+        "topics": {
+          "ai": {
+            "n": 26,
+            "correct": 2
+          },
+          "embodied": {
+            "n": 24,
+            "correct": 0
+          }
+        },
+        "reasons": {
+          "missing_fact": 45,
+          "correct": 2,
+          "misroute": 2,
+          "truncated": 1
+        }
+      }
+    },
+    {
+      "step": 600,
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/sft_from_base/step600.pt",
+      "sha256": "441104990940aa66910df5047f30c18a19f149ff0e468466f759c1a616cfcd23",
+      "dev": {
+        "n": 50,
+        "correct": 4,
+        "critical": 0,
+        "pairs": 0,
+        "pairs_both": 0,
+        "topics": {
+          "ai": {
+            "n": 26,
+            "correct": 2
+          },
+          "embodied": {
+            "n": 24,
+            "correct": 2
+          }
+        },
+        "reasons": {
+          "missing_fact": 44,
+          "correct": 4,
+          "misroute": 2
+        }
+      }
+    },
+    {
+      "step": 900,
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/sft_from_base/step900.pt",
+      "sha256": "60edb26bd4c94812f796f31b3cb93b5314f2f068c1945a706ad15b8d44c7569f",
+      "dev": {
+        "n": 50,
+        "correct": 8,
+        "critical": 0,
+        "pairs": 0,
+        "pairs_both": 0,
+        "topics": {
+          "ai": {
+            "n": 26,
+            "correct": 4
+          },
+          "embodied": {
+            "n": 24,
+            "correct": 4
+          }
+        },
+        "reasons": {
+          "missing_fact": 40,
+          "correct": 8,
+          "misroute": 2
+        }
+      }
+    },
+    {
+      "step": 1200,
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/sft_from_base/step1200.pt",
+      "sha256": "55a8750c07a8ae850b2afe9805cbf36d0c943c70408e6ed4ae3845afe92c0b72",
+      "dev": {
+        "n": 50,
+        "correct": 7,
+        "critical": 0,
+        "pairs": 0,
+        "pairs_both": 0,
+        "topics": {
+          "ai": {
+            "n": 26,
+            "correct": 4
+          },
+          "embodied": {
+            "n": 24,
+            "correct": 3
+          }
+        },
+        "reasons": {
+          "missing_fact": 41,
+          "correct": 7,
+          "misroute": 2
+        }
+      }
+    }
+  ],
+  "supervised_targets": 698555,
+  "elapsed_s": 37.79990240000188,
+  "peak_mib": 989.02099609375
+}
