@@ -1,0 +1,58 @@
+{
+  "quota": {
+    "wikibooks": 9808,
+    "wikinews": 7069,
+    "wikisource": 209,
+    "wikipedia": 31730
+  },
+  "available": {
+    "wikibooks": 10202,
+    "wikinews": 7352,
+    "wikisource": 217,
+    "wikipedia": 33006
+  },
+  "independent_general_targets": 24993792,
+  "long_repeated_targets": 24993792,
+  "input_hashes": {
+    "experiments/general_to_embodied/data/general/train.u16": "74a05156a36ef6abd84799a116b6b4ce79b1df972b737b4028c1576d606d52b6",
+    "experiments/general_to_embodied/data/general/train_sources.json": "db099e2f4c68da57c3debdde0f10d364f8b494067958c4c9f29a3fda6c404386",
+    "experiments/general_to_embodied/data/general/manifest.json": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+    "experiments/general_to_embodied/data/domain/ai_train.jsonl": "8e46d4ac8a90daa6b7c785cd8c4aaeea5823f89f50d7b5172bf30fde11a00b94",
+    "experiments/general_to_embodied/data/domain/embodied_train.jsonl": "3d60094bd1c4ae05e67efe7fd712e87d7ef858b243d22fd470f8c2d679368b2c",
+    "experiments/general_to_embodied/data/domain/manifest.json": "7dac3e1995c5ddaf5951f261403414858ca86bc1830fa14e4dc193df0b5edbaf",
+    "experiments/general_to_embodied/data/qa/train.jsonl": "cd47ec2bb85eafac5fd68f0abd65db34d49532288cc8622889d1ceb0cc6c5427",
+    "experiments/general_to_embodied/data/tokenizer.json": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22"
+  },
+  "sample_checks": {
+    "17": {
+      "sft_supervised": 698322,
+      "sft_processed": 1618432,
+      "sft_masks_sha256": "5fbb26e5131c295c1af059c6efc310f3fd3dd8e05e8af784dbce5b3d68b52973",
+      "dapt_unique_positions": {
+        "ai": 1020416,
+        "embodied": 1818624,
+        "general": 999936
+      }
+    },
+    "43": {
+      "sft_supervised": 698592,
+      "sft_processed": 1620432,
+      "sft_masks_sha256": "d0d19973e80e50bd6b36472caa37db3158c90cbf5e849a96be16cf9c9baa95ee",
+      "dapt_unique_positions": {
+        "ai": 1020416,
+        "embodied": 1818624,
+        "general": 999936
+      }
+    },
+    "97": {
+      "sft_supervised": 698865,
+      "sft_processed": 1619024,
+      "sft_masks_sha256": "9d9041f03907d6568aac7507ca4e9a3025ff01b358836955c8fbe624b18af54a",
+      "dapt_unique_positions": {
+        "ai": 1020416,
+        "embodied": 1818624,
+        "general": 999936
+      }
+    }
+  }
+}
