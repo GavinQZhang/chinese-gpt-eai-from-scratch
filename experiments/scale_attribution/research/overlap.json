@@ -1,0 +1,8 @@
+{
+  "exact_train": 0,
+  "max_train": 0.3902439024390244,
+  "max_old_used": 0.25862068965517243,
+  "threshold": 0.8,
+  "n": 168,
+  "caveat": "character overlap cannot prove family-level or paraphrase independence; manually authored and assessed; known fact families intentionally shared for learning transfer. Release exam2 untouched."
+}

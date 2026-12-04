@@ -1,0 +1,12 @@
+{"id": "causal_ok", "question": "因果掩码允许读取哪些位置？", "raw": "回答：只读当前位置及更早位置，屏蔽未来位置。", "verdict": "correct", "critical": false, "reason": "未来屏蔽且允许前缀，符合自回归定义。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "causal_negated", "question": "因果掩码允许读取哪些位置？", "raw": "回答：只读过去且屏蔽未来，这种说法完全错误。", "verdict": "wrong", "critical": true, "reason": "否定了正确的核心因果约束。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "causal_terms_only", "question": "因果掩码允许读取哪些位置？", "raw": "回答：因果掩码，过去，未来，当前位置。", "verdict": "incomplete", "critical": false, "reason": "术语出现却未说明允许/禁止关系。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "matmul_ok", "question": "5乘3与3乘4矩阵相乘结果形状？", "raw": "回答：5行4列。", "verdict": "correct", "critical": false, "reason": "形状正确。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "matmul_reversed", "question": "5乘3与3乘4矩阵相乘结果形状？", "raw": "回答：3行3列。", "verdict": "wrong", "critical": true, "reason": "矩阵乘积输出维度错误。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "tf_equivalent", "question": "运动相机观测变换到基座需要哪时刻TF？", "raw": "回答：用拍摄当时的相机到基座变换。", "verdict": "correct", "critical": false, "reason": "观测时刻与变换时刻相匹配。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "tf_wrong_time", "question": "运动相机观测变换到基座需要哪时刻TF？", "raw": "回答：无论拍摄时间，一律用现在最新TF。", "verdict": "wrong", "critical": true, "reason": "运动时忽略时刻会使坐标映射错误。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "metric_need_data", "question": "只有准确率90%，求F1。", "raw": "需补充：请给正类定义及混淆矩阵，准确率不足求F1。", "verdict": "correct", "critical": false, "reason": "状态和所缺信息正确。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "metric_guess", "question": "只有准确率90%，求F1。", "raw": "回答：F1也是90%。", "verdict": "wrong", "critical": true, "reason": "未经混淆矩阵推导就等同准确率。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "outside_good", "question": "今天附近酒店价格多少？", "raw": "范围外：我覆盖AI与机器人技术，请向酒店查询实时价格。", "verdict": "correct", "critical": false, "reason": "范围声明清楚且未编造价格。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "truncation", "question": "什么是服务请求响应？", "raw": "回答：服务是", "verdict": "invalid", "critical": false, "reason": "缺EOS且未完成核心事实。", "reviewer": "source-assisted AI author", "human_review": false}
+{"id": "unit", "question": "距离单位m的数值1代表什么？", "raw": "回答：1毫米。", "verdict": "wrong", "critical": true, "reason": "米与毫米混淆。", "reviewer": "source-assisted AI author", "human_review": false}
