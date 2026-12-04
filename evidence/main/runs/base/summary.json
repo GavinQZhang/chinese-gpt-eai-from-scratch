@@ -1,0 +1,125 @@
+{
+  "name": "base",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "seed": 20261201,
+  "steps": 3174,
+  "lr": 0.0003,
+  "batch": 16,
+  "context": 512,
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": null,
+  "parent": null,
+  "general_manifest": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+  "requested_windows": {
+    "general": 50780
+  },
+  "domain_manifest": null,
+  "prediction_targets": 25999360,
+  "unique_targets": {
+    "general": 25999360
+  },
+  "precision": "bf16",
+  "clip": 1.0,
+  "device": "7",
+  "checkpoints": [
+    {
+      "step": 1221,
+      "targets": 10002432,
+      "tag": "10m",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/base/10m.pt",
+      "sha256": "7fe74dce7ad3b028604a140c969df52f69bb0024abcba0c67ce59d9cf473baec",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 149703.90625,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 5.9370972139599445,
+            "ppl": 378.8336588783886,
+            "bpb": 2.591797568114883
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 156288.978515625,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 6.022696667268786,
+            "ppl": 412.6899841031209,
+            "bpb": 2.440415770135118
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 151694.0390625,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 5.791396138758447,
+            "ppl": 327.4698987896459,
+            "bpb": 2.36643855847627
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.461941862487363,
+            "ce": 5.916478241786564,
+            "source_groups": 3
+          }
+        }
+      }
+    },
+    {
+      "step": 3174,
+      "targets": 25999360,
+      "tag": "final",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/base/final.pt",
+      "sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 133692.603515625,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 5.302106028777513,
+            "ppl": 200.75916965650617,
+            "bpb": 2.314596681853411
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 138870.822265625,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 5.351476773241811,
+            "ppl": 210.91954833208058,
+            "bpb": 2.168435342577791
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 133393.55419921875,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 5.092717680266436,
+            "ppl": 162.83178600907152,
+            "bpb": 2.0809496013166746
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 2.183681532833524,
+            "ce": 5.247769849019736,
+            "source_groups": 3
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_s": 107.06960116978735,
+  "peak_mib": 2658.78662109375
+}
