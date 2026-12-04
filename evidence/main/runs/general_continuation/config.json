@@ -1,0 +1,31 @@
+{
+  "name": "general_continuation",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "seed": 20261202,
+  "steps": 611,
+  "lr": 0.0001,
+  "batch": 16,
+  "context": 512,
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+  "parent": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/base/final.pt",
+  "general_manifest": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+  "requested_windows": {
+    "general": 9765
+  },
+  "domain_manifest": null,
+  "prediction_targets": 4999680,
+  "unique_targets": {
+    "general": 4999680
+  },
+  "precision": "bf16",
+  "clip": 1.0,
+  "device": "7"
+}
