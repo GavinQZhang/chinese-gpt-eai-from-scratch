@@ -1,0 +1,2 @@
+# Frozen experiment hashes are byte-specific, including original line endings.
+* -text
