@@ -1,0 +1,204 @@
+{
+  "name": "recovery_base_extension",
+  "architecture": {
+    "vocab": 8192,
+    "context": 512,
+    "width": 512,
+    "heads": 8,
+    "layers": 10,
+    "ffn": 2048
+  },
+  "seed": 20261205,
+  "steps": 11475,
+  "lr": 0.00016,
+  "batch": 16,
+  "context": 512,
+  "tokenizer": "0c2dac9f5aba0ef64de9bcff36fa32e978daa4ed8babd85441ddbbefb7c42f22",
+  "parent_sha256": "d923d987cde61219afbbcb5351b7de5d47dc223aa2a2db67ba1cf04faf9ba81f",
+  "parent": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/base/final.pt",
+  "general_manifest": "efefda1dcfc3834adfd62905c917b3cb8231e2fe4d7b5ffc37722a29b128cc28",
+  "requested_windows": {
+    "extension": 183593
+  },
+  "domain_manifest": null,
+  "prediction_targets": 93999616,
+  "unique_targets": {
+    "extension": 93999616
+  },
+  "precision": "bf16",
+  "clip": 1.0,
+  "device": "7",
+  "additional_input": {
+    "manifest": "0427f70d68bdf3afe854484ab5707dba300b161bf73fdca268b70a84e7db226a",
+    "data": "5b337c548d8be7818e8e6197c9000491cdf796b33765d2fad12a145414c1b14d",
+    "unique_positions_in_full_stream": 61094996,
+    "replay_positions_in_full_stream": 32905101,
+    "excluded_complete_block_tail": 481
+  },
+  "checkpoints": [
+    {
+      "step": 3663,
+      "targets": 30007296,
+      "tag": "30m",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/recovery_base_extension/30m.pt",
+      "sha256": "45e15379cd362646cc5abf65d947e253c0ac846e7689f183c73e2eabd800ea50",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 116317.92529296875,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 4.613044826213316,
+            "ppl": 100.79057267493862,
+            "bpb": 2.0137919140135
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 119014.6767578125,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 4.586307389511079,
+            "ppl": 98.13139927436669,
+            "bpb": 1.8583862841503043
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 118846.029296875,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 4.537320249565724,
+            "ppl": 93.44006825661873,
+            "bpb": 1.8540071052762328
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16857.4375,
+            "target_tokens": 3006,
+            "bytes": 8014,
+            "ce": 5.60792997338656,
+            "ppl": 272.57940697210626,
+            "bpb": 3.0347069482587528
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 1.9379327072002899,
+            "ce": 4.616943766458318,
+            "source_groups": 4
+          }
+        }
+      }
+    },
+    {
+      "step": 7325,
+      "targets": 60006400,
+      "tag": "60m",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/recovery_base_extension/60m.pt",
+      "sha256": "89e125683e468e1135eaad72de07716ae3ebfd5de1076a8a24ac36077fedf988",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 106969.07177734375,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 4.242279269377107,
+            "ppl": 69.56623145632211,
+            "bpb": 1.8519368468117439
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 108905.90478515625,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 4.1967593366148845,
+            "ppl": 66.47057287824455,
+            "bpb": 1.7005401789861847
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 109810.79248046875,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 4.19237172070663,
+            "ppl": 66.17956441878064,
+            "bpb": 1.7130567230499496
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 16148.66015625,
+            "target_tokens": 3006,
+            "bytes": 8014,
+            "ce": 5.372142433882235,
+            "ppl": 215.32369065722776,
+            "bpb": 2.9071115453485237
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 1.785411652429684,
+            "ce": 4.2535765914989145,
+            "source_groups": 4
+          }
+        }
+      }
+    },
+    {
+      "step": 11475,
+      "targets": 93999616,
+      "tag": "final",
+      "path": "/home/jizishang/ZXQ/gpt_robotics/experiments/general_to_embodied/runs/recovery_base_extension/final.pt",
+      "sha256": "9c086c5a9a32dc496492f94cb5b50d1c212576fcba23b1b60ac965dd8540a8b0",
+      "dev": {
+        "partitions": {
+          "general/wikibooks": {
+            "docs": 120,
+            "nats": 103868.7900390625,
+            "target_tokens": 25215,
+            "bytes": 83331,
+            "ce": 4.119325403095876,
+            "ppl": 61.51772859424773,
+            "bpb": 1.7982622108518131
+          },
+          "general/wikinews": {
+            "docs": 120,
+            "nats": 105290.14697265625,
+            "target_tokens": 25950,
+            "bytes": 92393,
+            "ce": 4.057423775439547,
+            "ppl": 57.82514845558778,
+            "bpb": 1.6440809681677322
+          },
+          "general/wikipedia": {
+            "docs": 120,
+            "nats": 106284.09716796875,
+            "target_tokens": 26193,
+            "bytes": 92480,
+            "ce": 4.057729056158849,
+            "ppl": 57.84280405332172,
+            "bpb": 1.658040007672894
+          },
+          "general/wikisource": {
+            "docs": 12,
+            "nats": 15844.822265625,
+            "target_tokens": 3006,
+            "bytes": 8014,
+            "ce": 5.271065291292415,
+            "ppl": 194.62318243251946,
+            "bpb": 2.852414088642902
+          }
+        },
+        "summary": {
+          "general": {
+            "bpb": 1.730326581180036,
+            "ce": 4.122341551507049,
+            "source_groups": 4
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_s": 380.5280658528209,
+  "peak_mib": 2658.78662109375
+}
